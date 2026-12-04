@@ -1,0 +1,80 @@
+# Messages Teams & mails
+1|Bonjour Sarah,|Hi Sarah,
+1|Bonjour à tous,|Hi all,
+1|Merci pour votre mail.|Thanks for your email.
+1|Voir le document en pièce jointe.|Please find the document attached.
+1|Je joins le rapport.|I've attached the report.
+1|J'ai oublié la pièce jointe, la voici.|I forgot the attachment, here it is.
+1|Dites-moi si vous avez des questions.|Let me know if you have any questions.
+1|Bonne journée,|Have a good day,
+1|Cordialement,|Kind regards,
+1|Bien à vous,|Regards,
+1|Merci d'avance.|Thanks in advance.
+1|Je suis absent jusqu'à lundi.|I'm out of the office until Monday.
+1|Petite question :|Quick question:
+1|Tu as cinq minutes ?|Got five minutes?
+1|Je t'appelle ?|Shall I give you a call?
+1|C'est noté, merci.|Noted, thanks.
+1|Super, merci !|Great, thanks!
+1|Je regarde.|I'll take a look.
+2|Je reviens vers vous au sujet de notre échange de ce matin.|Following up on our conversation this morning.
+2|Pour faire suite à notre réunion, voici les actions convenues.|Following our meeting, here are the agreed actions.
+2|Je vous écris au sujet du projet de migration.|I'm writing about the migration project.
+2|Je me permets de vous relancer.|Just following up on this.
+2|Avez-vous eu le temps de regarder mon mail ?|Have you had a chance to look at my email?
+2|Je vous renvoie ce mail au cas où il vous aurait échappé.|Resending in case this got buried.
+2|Pouvez-vous me confirmer d'ici jeudi ?|Could you confirm by Thursday?
+2|Pouvez-vous valider ce document avant vendredi ?|Could you sign off this document before Friday?
+2|Je vous mets en copie pour information.|Copying you in for visibility.
+2|Je transfère à Tom, qui est mieux placé pour répondre.|Forwarding to Tom, who's better placed to answer.
+2|Je retire Mark de la conversation pour ne pas encombrer sa boîte.|Moving Mark to bcc to save his inbox.
+2|Vous trouverez ci-dessous un résumé des points clés.|Here's a summary of the key points below.
+2|Pour résumer : la date est maintenue, le budget est validé.|In short, the date stands and the budget's approved.
+2|Action requise : merci de valider avant vendredi.|Action required: please approve by Friday.
+2|Pour information, aucune action n'est requise.|For your information, no action needed.
+2|Ce mail est un peu long, désolé.|Sorry, this is a bit of a long one.
+2|Je reste disponible pour en discuter.|Happy to discuss.
+2|N'hésitez pas à m'appeler si c'est plus simple.|Feel free to give me a call if that's easier.
+2|Je vous remercie pour votre retour rapide.|Thanks for the quick turnaround.
+2|Toutes mes excuses pour le délai de réponse.|Apologies for the slow reply.
+2|Désolé, ce mail m'avait échappé.|Sorry, this one slipped through the cracks.
+2|Je n'ai pas encore la réponse, mais je vous tiens au courant.|I don't have an answer yet, but I'll keep you posted.
+2|Je vous réponds en détail demain.|I'll get back to you in more detail tomorrow.
+2|Je suis en réunion, je te réponds dans une heure.|In a meeting, I'll reply in an hour.
+2|Je suis sur un autre appel, je te rappelle.|On another call, I'll call you back.
+2|Je regarde ça dès que possible.|I'll look at it as soon as I can.
+2|C'est fait, j'ai mis à jour le document.|Done, I've updated the document.
+2|J'ai ajouté mes commentaires dans le document.|I've added my comments to the document.
+2|J'ai modifié en mode suivi des modifications.|I've made the changes with track changes on.
+2|Merci de relire la section trois.|Could you please review section three?
+2|Le lien ne fonctionne pas, peux-tu me le renvoyer ?|The link isn't working, could you resend it?
+2|Je n'ai pas accès au fichier.|I don't have access to the file.
+2|Je t'ai donné les droits de modification.|I've given you edit access.
+2|Peux-tu partager ton écran pendant la réunion ?|Could you share your screen in the meeting?
+2|L'invitation est mise à jour avec le nouveau lien.|The invite's been updated with the new link.
+2|Désolé, je dois annuler notre point de demain.|Sorry, I need to cancel our catch-up tomorrow.
+2|Pouvons-nous décaler à jeudi ?|Could we move it to Thursday?
+2|Est-ce que 14 h te convient ?|Does 2 pm work for you?
+2|J'ai accepté l'invitation.|I've accepted the invite.
+2|Je serai en retard de dix minutes.|Running ten minutes late.
+2|Bonne nouvelle : le comité a validé le budget.|Good news: the committee has approved the budget.
+2|Mauvaise nouvelle : le fournisseur annonce un retard.|Some bad news: the vendor's announced a delay.
+2|Je souhaite la bienvenue à Priya, qui rejoint l'équipe aujourd'hui.|Please welcome Priya, who's joining the team today.
+2|Merci à tous pour votre travail sur ce lot.|Thanks, everyone, for your work on this release.
+2|Je serai en congé à partir de demain.|I'll be on leave from tomorrow.
+2|Rappel : la réunion de demain est avancée à 9 h.|Reminder: tomorrow's meeting has moved to 9 am.
+3|Je me permets d'insister, car sans votre réponse nous ne pourrons pas tenir la date.|Just following up again, as we can't meet the deadline without your response.
+3|Je comprends que vous soyez très sollicité, et je vous remercie de prendre le temps de répondre.|I know you're really busy, so thanks for taking the time to reply.
+3|Je préfère clarifier un point de notre dernier échange pour éviter tout malentendu.|I just want to clarify one point from our last conversation to avoid any confusion.
+3|Je pense qu'il y a eu une incompréhension, je vous propose qu'on en parle de vive voix.|I think there may have been a misunderstanding. Shall we talk it through?
+3|Je vous transmets la décision du comité, qui ne correspond pas à ce que nous espérions.|I'm passing on the committee's decision, which isn't what we were hoping for.
+3|Je vous écris pour vous informer d'un changement important dans le planning.|I'm writing to let you know about a significant change to the schedule.
+3|Je tenais à vous prévenir avant l'annonce officielle.|I wanted to give you a heads-up before the official announcement.
+3|Merci de traiter cette information de manière confidentielle à ce stade.|Please keep this confidential for now.
+3|Je vous remercie de ne pas transférer ce message.|Please don't forward this message.
+3|Votre retour est attendu d'ici vendredi midi, faute de quoi nous considérerons le document validé.|Please send any feedback by midday Friday. If we don't hear from you, we'll take the document as approved.
+3|Je vous propose de poursuivre cet échange par téléphone, il devient difficile à suivre par mail.|Let's pick this up on the phone, as the email thread's getting hard to follow.
+3|Je réponds à tous, car la question concerne l'ensemble de l'équipe.|Replying all, as this affects the whole team.
+3|Je vous retire de la boucle, je reprends le sujet avec Tom.|Taking you off this thread, I'll pick it up with Tom.
+3|Je vous remercie pour ce message, que je transmets à la direction pour décision.|Thanks for this. I'm passing it to the executive for a decision.
+3|Je reconnais que ma réponse précédente n'était pas claire, je reformule.|I realise my last reply wasn't very clear, so let me rephrase.

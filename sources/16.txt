@@ -1,0 +1,93 @@
+# Management d'équipe & feedback
+1|Bravo pour ton travail.|Well done on your work.
+1|Merci pour ton aide.|Thanks for your help.
+1|Tu as fait du très bon travail.|You did a really good job.
+1|Comment ça se passe pour toi ?|How are things going for you?
+1|Tu as besoin de quelque chose ?|Do you need anything?
+1|Tu as des questions ?|Have you got any questions?
+1|On fait un point toutes les semaines.|We'll catch up every week.
+1|Ma porte est toujours ouverte.|My door's always open.
+1|Je te fais confiance.|I trust you.
+1|C'est toi qui décides.|It's your call.
+1|Je peux te donner un retour ?|Can I give you some feedback?
+1|Tu peux me donner ton avis ?|Can I get your feedback?
+1|Il faut améliorer ce point.|This needs some work.
+1|Ce n'est pas assez.|It's not enough.
+1|C'est beaucoup mieux.|That's much better.
+1|Je suis content du résultat.|I'm happy with the result.
+1|L'équipe est fatiguée.|The team is tired.
+1|L'équipe est motivée.|The team is motivated.
+1|On a une nouvelle personne dans l'équipe.|We've got a new person on the team.
+1|Elle commence lundi.|She starts on Monday.
+1|Il quitte l'équipe vendredi.|He's leaving the team on Friday.
+2|J'ai remarqué que tu avais l'air sous pression ces derniers temps.|I've noticed you seem to be under a lot of pressure lately.
+2|Est-ce que ta charge de travail est raisonnable ?|Is your workload manageable?
+2|Qu'est-ce qui t'aiderait à avancer ?|What would help you move forward?
+2|Qu'est-ce qui te bloque ?|What's getting in your way?
+2|On peut revoir tes priorités ensemble.|We can go over your priorities together.
+2|Je préfère que tu me signales les problèmes tôt.|I'd rather you flag problems early.
+2|Je ne veux pas de surprise en comité.|I don't want any surprises at the steering committee.
+2|Je compte sur toi pour ce livrable.|I'm counting on you for this deliverable.
+2|Je te délègue ce sujet.|I'm handing this over to you.
+2|Tu as toute ma confiance pour gérer ça.|I trust you completely to handle this.
+2|Tiens-moi au courant si tu as besoin d'aide.|Let me know if you need a hand.
+2|Je voudrais te faire un retour sur la présentation d'hier.|I'd like to give you some feedback on yesterday's presentation.
+2|Ce qui a très bien marché, c'est ton introduction.|What worked really well was your introduction.
+2|Ce que tu pourrais améliorer, c'est la durée.|One thing you could work on is the timing.
+2|La prochaine fois, je te conseille de commencer par la conclusion.|Next time, I'd suggest starting with the conclusion.
+2|Tes slides étaient très claires.|Your slides were really clear.
+2|Ton analyse était très solide.|Your analysis was really solid.
+2|Tu as très bien géré cette situation difficile.|You handled that tricky situation really well.
+2|Le client a été très content de ton travail.|The client was really happy with your work.
+2|Je voulais te remercier publiquement pour ton travail.|I wanted to give you a public shout-out for your work.
+2|Je vais le mentionner à la direction.|I'll mention it to the leadership team.
+2|On a fixé tes objectifs pour l'année.|We've set your objectives for the year.
+2|On fait ton entretien annuel la semaine prochaine.|Your performance review is next week.|En AU, on parle aussi de "performance and development agreement".
+2|Quels sont tes objectifs de développement ?|What are your development goals?
+2|Quelle formation t'intéresserait ?|What training would you be interested in?
+2|Tu aimerais prendre plus de responsabilités ?|Would you like to take on more responsibility?
+2|Je te propose de piloter le prochain atelier.|How about you run the next workshop?
+2|Je pense que tu es prête pour un rôle de cheffe de projet.|I think you're ready for a project manager role.
+2|On organise l'accueil du nouveau collègue.|We're organising the new starter's onboarding.
+2|Je te présente ton binôme pour les premières semaines.|This is your buddy for the first few weeks.
+2|Prends le temps de t'installer.|Take your time to settle in.
+2|L'équipe travaille trop d'heures en ce moment.|The team is working too many hours at the moment.
+2|Ce rythme n'est pas tenable.|This pace isn't sustainable.
+2|Prends ton vendredi, tu l'as mérité.|Take Friday off, you've earned it.
+2|Il y a des tensions dans l'équipe.|There's some tension in the team.
+2|Je vais parler aux deux personnes séparément.|I'll talk to both of them separately.
+2|On doit répartir le travail plus équitablement.|We need to share the work out more fairly.
+2|Qui a de la capacité cette semaine ?|Who's got some capacity this week?
+2|Tu peux reprendre ce ticket ?|Could you pick up this ticket?
+2|Je sais que ce n'est pas la tâche la plus intéressante.|I know it's not the most exciting task.
+2|J'ai besoin de toi sur ce sujet urgent.|I need you on this urgent piece of work.
+2|On fait un repas d'équipe pour fêter la mise en production.|We're having a team lunch to celebrate go-live.
+3|Je voudrais qu'on parle de quelque chose qui me préoccupe.|There's something I'd like to talk to you about that's been on my mind.
+3|Je veux être clair, ce n'est pas une critique de toi en tant que personne.|I want to be clear, this isn't a criticism of you as a person.
+3|Quand les délais ne sont pas tenus sans prévenir, ça met toute l'équipe en difficulté.|When deadlines are missed without warning, it puts the whole team in a difficult position.
+3|J'aimerais comprendre ce qui s'est passé de ton point de vue.|I'd like to understand what happened from your point of view.
+3|Qu'est-ce qu'on peut mettre en place pour que ça ne se reproduise pas ?|What can we put in place so this doesn't happen again?
+3|Je t'ai peut-être donné des consignes peu claires, c'est aussi ma responsabilité.|I may not have given you clear instructions, so that's on me too.
+3|Je reconnais que je ne t'ai pas assez soutenu sur ce dossier.|I recognise I didn't support you enough on this one.
+3|Je préfère qu'on se dise les choses franchement.|I'd rather we're upfront with each other.
+3|Ton attitude en réunion a été perçue comme agressive par certains collègues.|Some colleagues found your manner in the meeting a bit aggressive.
+3|Je comprends que tu sois frustré, mais la façon de l'exprimer compte.|I understand you're frustrated, but how you express it matters.
+3|J'ai besoin que tu sois plus présent dans les réunions avec le métier.|I need you to be more visible in meetings with the business.
+3|Ton expertise technique est précieuse, mais elle doit être partagée avec l'équipe.|Your technical expertise is valuable, but it needs to be shared with the team.
+3|On va se fixer des points d'étape réguliers pour suivre les progrès.|We'll set up regular check-ins to track progress.
+3|Je veux que tu puisses dire non quand ta charge est trop lourde.|I want you to feel you can say no when your workload's too heavy.
+3|Le bien-être de l'équipe est aussi important que la date de livraison.|The team's wellbeing matters just as much as the delivery date.
+3|Je préfère décaler la livraison plutôt que d'épuiser l'équipe.|I'd rather push the delivery back than burn the team out.
+3|Je suis conscient que les dernières semaines ont été éprouvantes.|I know the last few weeks have been really tough.
+3|Je veux reconnaître l'effort exceptionnel de l'équipe pendant la bascule.|I want to acknowledge the team's huge effort during the cutover.
+3|Le succès de ce projet, c'est avant tout le vôtre.|The success of this project is really yours.
+3|Je ne peux pas te promettre une promotion, mais je vais défendre ton dossier.|I can't promise you a promotion, but I'll back you all the way.
+3|Je pense que tu devrais te positionner sur ce poste, tu as le profil.|I think you should go for that role. You've got what it takes.
+3|Je te laisse proposer une solution, et on en discute ensuite.|Why don't you come up with a solution and then we'll talk it through.
+3|Je ne vais pas te dire comment faire, je préfère que tu trouves ta propre approche.|I won't tell you how to do it. I'd rather you find your own approach.
+3|J'ai fait une erreur dans ma façon de gérer ce conflit, et je m'en excuse.|I got it wrong in how I handled that conflict, and I'm sorry.
+3|Je compte sur chacun pour maintenir un climat de respect dans l'équipe.|I'm counting on everyone to keep things respectful in the team.
+3|Ici, on a le droit de se tromper, à condition d'en tirer des leçons.|It's okay to make mistakes here, as long as we learn from them.
+3|Je voudrais que l'équipe se sente en sécurité pour remonter les mauvaises nouvelles.|I want the team to feel safe raising bad news.
+3|Si tu as un souci personnel, tu peux m'en parler en toute confidentialité.|If something's going on personally, you can talk to me in confidence.
+3|Le programme d'aide aux employés est disponible si tu en as besoin.|The Employee Assistance Program is there if you need it.|EAP : service de soutien psychologique confidentiel, standard en AU/NZ.

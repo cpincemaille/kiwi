@@ -1,0 +1,72 @@
+# Situations délicates & mauvaises nouvelles
+1|J'ai une mauvaise nouvelle.|I've got some bad news.
+1|J'ai une bonne et une mauvaise nouvelle.|I've got good news and bad news.
+1|Je suis désolé.|I'm sorry.
+1|C'est ma faute.|It's my fault.
+1|Ce n'est la faute de personne.|It's nobody's fault.
+1|Je comprends que vous soyez déçu.|I understand you're disappointed.
+1|Je comprends que vous soyez en colère.|I understand you're upset.
+1|Je vais trouver une solution.|I'll find a solution.
+1|Je m'en occupe personnellement.|I'll look after it personally.
+1|Calmons-nous.|Let's all take a breath.
+1|On peut en parler calmement ?|Can we talk about this calmly?
+1|Je ne veux pas me disputer.|I don't want to argue.
+1|Je ne peux pas vous répondre maintenant.|I can't answer that right now.
+1|Je n'ai pas le droit d'en parler.|I'm not allowed to talk about it.
+1|C'est confidentiel.|It's confidential.
+2|Je préfère vous l'annoncer moi-même.|I wanted you to hear it from me.
+2|Je vais aller droit au but.|I'll get straight to the point.
+2|Le projet a été suspendu.|The project has been put on hold.
+2|Le projet a été annulé.|The project's been cancelled.
+2|Le budget a été réduit de trente pour cent.|The budget's been cut by thirty percent.
+2|Votre demande n'a pas été retenue.|Your request wasn't approved.
+2|Votre poste va évoluer.|Your role is going to change.
+2|L'équipe va être réorganisée.|The team is being restructured.
+2|Je sais que ce n'est pas ce que vous vouliez entendre.|I know this isn't what you wanted to hear.
+2|Je comprends que ce soit difficile à accepter.|I understand it's hard to take.
+2|Prenez le temps de digérer l'information.|Take some time to let it sink in.
+2|On en reparle quand vous voulez.|We can talk about it again whenever you're ready.
+2|Je n'ai pas toutes les réponses aujourd'hui.|I don't have all the answers today.
+2|Je vous tiendrai informé dès que j'en saurai plus.|I'll keep you updated as soon as I know more.
+2|Je ne peux pas encore en parler publiquement.|I can't talk about it publicly yet.
+2|Je vous demande de garder cette information pour vous.|I'd ask you to keep this to yourself for now.
+2|J'ai fait une erreur dans le rapport.|I made a mistake in the report.
+2|Les chiffres présentés au comité étaient faux.|The figures presented to the committee were wrong.
+2|Je vais corriger et informer le comité.|I'll correct it and let the committee know.
+2|J'assume la responsabilité.|I take responsibility.
+2|Je vous présente mes excuses.|I apologise.
+2|Ça ne se reproduira pas.|It won't happen again.
+2|Voici ce que nous allons faire pour corriger la situation.|Here's what we're going to do to fix it.
+2|Je comprends votre frustration, mais je vous demande de rester respectueux.|I understand your frustration, but I'd ask you to keep it respectful.
+2|Je ne peux pas accepter ce ton.|I'm not okay with that tone.
+2|Je propose qu'on reprenne cette discussion plus tard.|Let's pick this up again later.
+2|Je vais devoir mettre fin à la réunion.|I'm going to have to end the meeting here.
+2|Je vais remonter ce comportement à la direction.|I'll have to raise this behaviour with management.
+2|Il y a eu un incident avec un usager.|There's been an incident with a customer.
+2|Un usager s'est plaint auprès du ministre.|A customer has complained to the Minister.
+2|Un journaliste a contacté le service presse.|A journalist has contacted the media team.
+2|Je ne fais aucun commentaire, je vous renvoie vers le service presse.|I can't comment, but I'll refer you to the media team.
+2|Je dois vous signaler un problème de conformité.|I need to flag a compliance issue.
+2|Je pense qu'il y a un conflit d'intérêts.|I think there's a conflict of interest.
+2|Je dois signaler ce comportement.|I have to report this behaviour.
+3|Il n'y a pas de bonne façon d'annoncer cette nouvelle, alors je vais être direct.|There's no easy way to say this, so I'll be direct.
+3|La décision a été prise au plus haut niveau, et je dois maintenant la mettre en œuvre.|The decision was made at the highest level, and now I have to implement it.
+3|Je ne suis pas d'accord avec cette décision, mais je dois la défendre.|I don't agree with this decision, but it's my job to stand behind it.
+3|Je comprends que vous vous sentiez mis devant le fait accompli.|I understand you feel this has been sprung on you.
+3|Votre réaction est légitime, et je veux l'entendre.|Your reaction is completely understandable, and I want to hear it.
+3|Je ne vais pas minimiser la situation, elle est sérieuse.|I'm not going to downplay this. It's serious.
+3|Je préfère vous dire la vérité maintenant plutôt que de vous donner de faux espoirs.|I'd rather tell you the truth now than give you false hope.
+3|Ce qui s'est passé n'est pas acceptable, et nous en tirerons les conséquences.|What happened isn't acceptable, and there will be consequences.
+3|Je me suis trompé, et je préfère le reconnaître tout de suite.|I got it wrong, and I'd rather own up to it straight away.
+3|L'erreur vient de moi, pas de l'équipe.|The mistake was mine, not the team's.
+3|Ce n'est pas le moment de chercher un coupable, mais de limiter les dégâts.|This isn't the time to look for someone to blame. It's time to limit the damage.
+3|Je vous propose de préparer ensemble la réponse au cabinet.|Let's work on the response to the Minister's office together.
+3|On doit rester factuels et ne pas spéculer sur les causes.|We need to stick to the facts and not speculate about the causes.
+3|Je comprends que vous ayez perdu confiance, et je vais tout faire pour la regagner.|I understand you've lost confidence in us, and I'll do everything I can to win it back.
+3|Je suis inquiet pour la santé de l'équipe, et je pense qu'il faut agir.|I'm worried about the team's wellbeing, and I think we need to act.
+3|Je ne peux pas valider ce document en l'état, car il contient des informations inexactes.|I can't sign off this document as it stands, because it contains inaccurate information.
+3|Je dois vous dire non, et je voudrais vous expliquer pourquoi.|I have to say no, and I'd like to explain why.
+3|Je ne suis pas à l'aise avec ce qu'on me demande, et je préfère le dire.|I'm not comfortable with what I'm being asked to do, and I want to say so.
+3|Cette demande pourrait nous mettre en porte-à-faux avec les règles d'achat.|This request could put us in breach of the procurement rules.
+3|Je vous propose de demander l'avis du service juridique avant d'aller plus loin.|I suggest we get legal advice before we go any further.
+3|Je sais que ce n'est pas facile, et je suis là pour vous accompagner.|I know this isn't easy, and I'm here to support you through it.

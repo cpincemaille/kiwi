@@ -1,0 +1,96 @@
+# Planning & délais
+1|Quelle est la date de livraison ?|What's the delivery date?
+1|La date limite est vendredi.|The deadline is Friday.
+1|C'est pour quand ?|When is it due?
+1|C'est prévu pour fin mars.|It's planned for the end of March.
+1|Le projet dure six mois.|The project runs for six months.
+1|Le projet démarre en juillet.|The project kicks off in July.
+1|La première phase se termine en septembre.|Phase one finishes in September.
+1|La mise en production est prévue le 15 mars.|Go-live is scheduled for 15 March.|En AU/NZ, la date s'écrit et se dit souvent jour puis mois.
+1|Le planning est serré.|The timeline is tight.
+1|Le planning est réaliste.|The schedule is realistic.
+1|On a besoin de plus de temps.|We need more time.
+1|Combien de temps ça va prendre ?|How long will it take?
+1|Ça va prendre environ deux semaines.|It'll take about two weeks.
+1|Ça prend une journée de travail.|It's one day of work.
+1|On a deux semaines de marge.|We've got two weeks of contingency.
+1|Il n'y a plus de marge.|There's no buffer left.
+1|On peut tenir la date.|We can meet the deadline.
+1|On ne peut pas tenir la date.|We can't meet the deadline.
+1|La date a changé.|The date has changed.
+1|Le jalon est atteint.|The milestone has been met.
+1|Le prochain jalon est en mai.|The next milestone is in May.
+1|Voici le planning mis à jour.|Here's the updated schedule.
+1|C'est sur le chemin critique.|It's on the critical path.
+1|Cette tâche dépend de l'autre équipe.|This task depends on the other team.
+1|On commence les tests la semaine prochaine.|We start testing next week.
+1|Le sprint dure deux semaines.|The sprint is two weeks long.
+1|On est en avance d'une semaine.|We're a week ahead.
+1|On a une semaine de retard.|We're a week behind.
+1|On doit finir avant Noël.|We need to finish before Christmas.
+1|Les bureaux ferment pendant les fêtes de fin d'année.|The office closes over the Christmas break.
+1|Beaucoup de gens sont en congé en janvier.|A lot of people are on leave in January.|En AU/NZ, janvier = plein été, période de congés.
+1|La fin de l'exercice budgétaire est le 30 juin.|The end of the financial year is 30 June.|En Australie, l'exercice fiscal va de juillet à juin. En NZ, d'avril à mars pour l'État.
+2|La livraison glisse de trois semaines.|The delivery is slipping by three weeks.
+2|On a revu le planning à la baisse.|We've had to scale back the schedule.
+2|Il faut replanifier la phase deux.|We need to re-plan phase two.
+2|On a décalé la mise en production d'un mois.|We've pushed the go-live back by a month.
+2|On peut avancer cette tâche ?|Can we bring this task forward?
+2|Cette date n'est pas négociable.|This date isn't negotiable.
+2|C'est une date imposée par le ministère.|It's a date set by the Minister's office.
+2|On a une échéance réglementaire au 1er juillet.|We have a legislative deadline of 1 July.
+2|Si on rate cette fenêtre, la suivante est en octobre.|If we miss this window, the next one is in October.
+2|Combien de jours-homme sont nécessaires ?|How many person-days do we need?|"Person-days" est préféré à "man-days" dans le secteur public.
+2|L'estimation est de quarante jours.|The estimate is forty days.
+2|C'est une estimation haute.|That's a conservative estimate.
+2|C'est une estimation optimiste.|That's an optimistic estimate.
+2|Nos estimations étaient trop optimistes.|Our estimates were too optimistic.
+2|On a sous-estimé l'effort de migration des données.|We underestimated the data migration effort.
+2|Il faut prévoir une marge pour les imprévus.|We need to build in some contingency.
+2|Le planning ne tient pas compte des congés.|The schedule doesn't take leave into account.
+2|Les dépendances ne sont pas encore identifiées.|The dependencies haven't been mapped yet.
+2|On attend la livraison de l'autre projet pour commencer.|We're waiting for the other project to deliver before we can start.
+2|Les deux projets se chevauchent.|The two projects overlap.
+2|On peut paralléliser ces deux tâches.|We can run these two tasks in parallel.
+2|Cette tâche ne peut commencer qu'après la validation.|This task can't start until sign-off.
+2|Le diagramme de Gantt est à jour.|The Gantt chart is up to date.
+2|La feuille de route couvre les dix-huit prochains mois.|The roadmap covers the next eighteen months.
+2|On livre en trois lots.|We'll deliver in three releases.
+2|Le premier lot sort en avril.|The first release goes out in April.
+2|On peut livrer une version minimale plus tôt.|We could deliver a minimum viable version earlier.
+2|Le planning de référence a été validé en comité.|The baseline schedule was approved by the steering committee.
+2|On a un écart de deux semaines par rapport à la référence.|We're two weeks behind the baseline.
+2|On rattrape le retard progressivement.|We're gradually catching up.
+2|L'équipe travaille à flux tendu.|The team is working at full stretch.
+2|On ne peut pas aller plus vite sans ressources supplémentaires.|We can't go any faster without extra resources.
+2|Ajouter des personnes maintenant ralentirait le projet.|Adding people now would actually slow the project down.
+2|Quelle est la date au plus tard ?|What's the latest possible date?
+2|Quelle date vous semble réaliste ?|What date do you think is realistic?
+2|Je vous propose une nouvelle date d'ici vendredi.|I'll come back to you with a revised date by Friday.
+2|On sera prêts d'ici fin avril.|We'll be ready by the end of April.
+2|D'ici là, on aura terminé les tests.|By then, we'll have finished testing.
+2|À partir de lundi, on passe en phase de recette.|From Monday, we're moving into user acceptance testing.
+2|La période de gel des changements commence le 15 décembre.|The change freeze starts on 15 December.
+2|Pendant la période de gel, aucun déploiement n'est autorisé.|No deployments are allowed during the change freeze.
+2|On a prévu une semaine de stabilisation après la mise en production.|We've allowed a week of stabilisation after go-live.
+2|Le planning prévoit une période de double fonctionnement.|The plan allows for a period of parallel running.
+3|Le planning actuel n'est pas tenable sans renoncer à une partie du périmètre.|The current timeline isn't achievable unless we drop some scope.
+3|On peut tenir la date ou le périmètre, mais pas les deux.|We can hold the date or the scope, but not both.
+3|Je préfère annoncer une date réaliste plutôt qu'une date qu'on ne tiendra pas.|I'd rather commit to a realistic date than one we won't meet.
+3|La date a été fixée avant qu'on ait estimé le travail.|The date was set before we'd estimated the work.
+3|Ce glissement a un effet domino sur les autres projets du programme.|This slippage has a knock-on effect on the other projects in the program.|En Australie, l'administration écrit "program". En NZ, "programme".
+3|Si la décision arrive après le 10, on perd la fenêtre de déploiement.|If the decision comes after the 10th, we'll miss the deployment window.
+3|Le chemin critique passe désormais par la livraison du fournisseur.|The critical path now runs through the vendor's delivery.
+3|On a consommé la moitié de la marge en deux mois.|We've used up half the contingency in two months.
+3|Je recommande de rebaseliner le planning plutôt que de le patcher.|I recommend we re-baseline the schedule rather than keep patching it.
+3|Le planning suppose que toutes les validations arrivent à temps, ce qui est rarement le cas.|The plan assumes every approval comes through on time, which is rarely the case.
+3|Je ne peux pas m'engager sur une date tant que l'architecture n'est pas validée.|I can't commit to a date until the architecture's been signed off.
+3|On a une date cible et une date au plus tard, et je vous recommande de communiquer la seconde.|We have a target date and a latest date, and I'd recommend we communicate the latter.
+3|Avec ce rythme, la fin du projet glisse au trimestre suivant.|At this rate, the project end date will slip into next quarter.
+3|L'objectif n'est pas d'aller vite, mais d'être prévisible.|The goal isn't to go fast, it's to be predictable.
+3|J'ai intégré les jours fériés de chaque État dans le planning.|I've factored the public holidays in each state into the schedule.
+3|La date de mise en production coïncide avec la fin de l'exercice, ce qui est risqué.|The go-live date falls right at the end of the financial year, which is risky.
+3|Pour sécuriser la date, il faudrait figer le périmètre dès maintenant.|To lock in the date, we'd need to freeze scope now.
+3|Le planning tient, à condition que l'équipe métier soit disponible pour la recette.|The timeline holds, provided the business team is available for testing.
+3|On a perdu du temps sur des allers-retours de validation.|We've lost time going back and forth on approvals.
+3|Une semaine de retard aujourd'hui, c'est un mois de retard à la fin si on ne réagit pas.|A week's delay now will turn into a month by the end if we don't act.

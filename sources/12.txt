@@ -1,0 +1,95 @@
+# Secteur public
+1|Je travaille pour le gouvernement.|I work for the government.
+1|Je travaille dans une agence publique.|I work for a government agency.
+1|Je travaille pour la province.|I work for the provincial government.
+1|C'est un service public.|It's a public service.
+1|Le ministre a annoncé le projet.|The Minister announced the project.
+1|Le cabinet du ministre veut une mise à jour.|The Minister's office wants an update.
+1|Le projet concerne tous les citoyens.|The project affects every citizen.
+1|Le nouveau site sera en ligne en mai.|The new website will be live in May.
+1|Les citoyens pourront faire leur demande en ligne.|People will be able to apply online.
+1|Le formulaire papier va disparaître.|The paper form is being phased out.
+1|C'est une obligation légale.|It's a legal requirement.
+1|La loi change en juillet.|The law changes in July.
+1|On doit respecter la loi.|We have to comply with the law.
+1|Les données sont confidentielles.|The data is confidential.
+1|Les données des usagers sont protégées.|Customers' data is protected.|Les administrations AU/NZ parlent souvent de "customers" ou "clients" pour les usagers.
+1|Le service doit être accessible à tous.|The service has to be accessible to everyone.
+1|On travaille avec plusieurs agences.|We work with several agencies.
+1|C'est une décision politique.|It's a political decision.
+1|Nous sommes un service support.|We're a corporate support area.
+2|Le projet répond à un engagement électoral du gouvernement.|The project delivers on a government election commitment.
+2|Le ministre doit faire une annonce le mois prochain.|The Minister is due to make an announcement next month.
+2|Le cabinet demande une note d'information pour demain.|The Minister's office wants a briefing for tomorrow.
+2|J'ai rédigé un projet de note pour le ministre.|I've drafted a ministerial brief.
+2|La note doit passer par la chaîne hiérarchique.|The brief has to go up through the chain.
+2|On a reçu une question parlementaire sur le projet.|We've received a parliamentary question about the project.
+2|Le sujet pourrait être abordé lors des auditions budgétaires du Sénat.|The topic could come up at Senate Estimates.|"Senate Estimates" : auditions où les hauts fonctionnaires australiens répondent aux sénateurs.
+2|On doit préparer des éléments de langage.|We need to prepare some talking points.
+2|On doit répondre à une demande d'accès à l'information.|We have to respond to a freedom of information request.|"FOI request" : demande d'accès aux documents administratifs.
+2|Tout ce qu'on écrit peut être rendu public.|Anything we write could be made public.
+2|Les documents doivent être archivés selon les règles.|Records have to be kept in line with the rules.
+2|On doit appliquer la politique de gestion des documents.|We have to follow the records management policy.
+2|Le projet est soumis au contrôle de l'auditeur général.|The project is subject to scrutiny by the Auditor-General.
+2|L'audit a relevé plusieurs faiblesses.|The audit found several weaknesses.
+2|On doit réaliser une analyse d'impact sur la vie privée.|We need to do a privacy impact assessment.
+2|Le responsable de la protection des données doit être consulté.|The privacy officer needs to be consulted.
+2|Les données doivent être hébergées sur le territoire.|The data has to be hosted onshore.|"Onshore" = sur le territoire national. Exigence fréquente en AU/NZ.
+2|Le prestataire cloud doit être certifié par le gouvernement.|The cloud provider has to be government-certified.
+2|Le niveau de classification des données est "protégé".|The data is classified as PROTECTED.
+2|L'accès est réservé aux agents habilités.|Access is restricted to staff with the right clearance.
+2|Le service doit respecter les normes d'accessibilité WCAG.|The service has to meet WCAG accessibility standards.
+2|Le service doit fonctionner pour les personnes en situation de handicap.|The service has to work for people with disability.
+2|On doit tenir compte des populations éloignées.|We need to think about people in remote areas.
+2|Une partie des usagers n'a pas accès à internet.|Some of our customers don't have internet access.
+2|On garde un canal téléphonique et un accueil physique.|We're keeping a phone channel and a shopfront.
+2|On a consulté les communautés autochtones.|We've consulted with First Nations communities.|AU : "First Nations" ou "Aboriginal and Torres Strait Islander". NZ : "Māori".
+2|En Nouvelle-Zélande, le projet doit respecter les principes du Traité de Waitangi.|In New Zealand, the project has to honour the principles of Te Tiriti o Waitangi.
+2|Le service doit être disponible en anglais et en māori.|The service has to be available in English and te reo Māori.
+2|On travaille avec d'autres agences sur un service commun.|We're working with other agencies on a shared service.
+2|On réutilise la plateforme d'identité numérique du gouvernement.|We're reusing the government's digital identity platform.
+2|Les usagers se connectent avec leur identité numérique.|Customers log in with their digital ID.
+2|Il faut éviter de demander plusieurs fois la même information aux citoyens.|We need to avoid asking people for the same information more than once.
+2|Le projet s'inscrit dans la stratégie numérique du gouvernement.|The project is part of the government's digital strategy.
+2|On doit suivre les standards de service numérique.|We have to follow the Digital Service Standard.
+2|On mesure la satisfaction des usagers.|We measure customer satisfaction.
+2|Le taux d'usage en ligne est de soixante pour cent.|Sixty percent of transactions are done online.
+2|Les agents de terrain doivent être formés au nouvel outil.|Frontline staff need to be trained on the new tool.
+2|Les syndicats doivent être consultés sur le changement.|The unions need to be consulted about the change.
+2|La période électorale commence en septembre.|The caretaker period starts in September.
+2|Le changement de ministre a modifié les priorités.|The change of Minister has shifted the priorities.
+2|Ce projet a une forte visibilité politique.|This project has a high political profile.
+2|La presse s'intéresse au projet.|The media is taking an interest in the project.
+2|Toute communication externe doit être validée par le service presse.|All external communications have to be cleared by the media team.
+2|Les agents publics doivent respecter le code de conduite.|Public servants have to follow the code of conduct.
+2|Il faut déclarer tout conflit d'intérêts.|Any conflict of interest has to be declared.
+3|Nous devons rester neutres et apolitiques dans nos recommandations.|Our advice has to remain impartial and apolitical.
+3|Notre rôle est de donner un avis franc et honnête au ministre.|Our job is to give the Minister frank and fearless advice.|"Frank and fearless advice" : principe clé de la fonction publique AU/NZ.
+3|La décision appartient au ministre, mais nous devons l'éclairer sur les risques.|The decision is the Minister's, but we need to make sure they're aware of the risks.
+3|Je ne peux pas m'engager publiquement sur une date avant que le ministre l'ait annoncée.|I can't commit to a date publicly before the Minister has announced it.
+3|Il faut anticiper les questions qu'on pourrait nous poser en audition.|We need to anticipate the questions we could get at Estimates.
+3|Ce sujet risque de faire la une si on le gère mal.|This could end up on the front page if we handle it badly.
+3|Il faut vérifier que la mesure ne pénalise pas les usagers les plus vulnérables.|We need to make sure the change doesn't disadvantage the most vulnerable people.
+3|Le numérique par défaut ne doit pas signifier le numérique obligatoire.|Digital by default can't mean digital only.
+3|Nous devons pouvoir expliquer chaque décision automatisée à l'usager.|We need to be able to explain every automated decision to the customer.
+3|Après les erreurs passées dans d'autres agences, le sujet de l'automatisation est très sensible.|After past failures in other agencies, automation is a very sensitive topic.
+3|La confiance du public est notre principal actif, et elle se perd vite.|Public trust is our most important asset, and it's easily lost.
+3|Le projet doit pouvoir résister à l'examen d'un audit dans cinq ans.|The project has to stand up to an audit five years from now.
+3|Je propose de documenter le raisonnement derrière chaque décision importante.|I suggest we document the reasoning behind every major decision.
+3|La coordination entre agences est souvent plus difficile que la technique.|Coordinating across agencies is often harder than the technology.
+3|Chaque agence a sa propre gouvernance, ce qui ralentit les décisions communes.|Each agency has its own governance, which slows down joint decisions.
+3|Il faut un accord formel de partage des données entre les agences.|We need a formal data-sharing agreement between the agencies.
+3|Le cadre légal ne permet pas encore ce partage de données.|The legislation doesn't allow that kind of data sharing yet.
+3|Ce changement nécessite une modification réglementaire, ce qui prend du temps.|This change needs an amendment to the regulations, which takes time.
+3|On ne peut pas lancer le service tant que le texte n'est pas entré en vigueur.|We can't launch the service until the legislation comes into effect.
+3|La co-conception avec les usagers est une exigence, pas une option.|Co-design with users is a requirement, not an option.
+3|Nous devons associer les communautés dès la conception, pas seulement les informer à la fin.|We need to involve communities from the design stage, not just inform them at the end.
+3|Les agents de terrain connaissent les vrais problèmes, il faut les écouter.|Frontline staff know the real problems, so we need to listen to them.
+3|La culture de la fonction publique est très prudente, ce qui peut freiner l'innovation.|Public service culture is very risk-averse, which can hold back innovation.
+3|L'innovation dans le secteur public demande un cadre clair pour pouvoir échouer sans conséquences graves.|Innovation in the public sector needs a safe space to fail without serious consequences.
+3|Le service doit être conçu pour l'usager, pas pour l'organigramme de l'administration.|The service has to be designed around the customer, not around the organisation chart.
+3|Les citoyens ne connaissent pas la frontière entre nos agences, et ils n'ont pas à la connaître.|People don't know where one agency ends and another begins, and they shouldn't have to.
+3|Le ministère reste responsable même si le service est opéré par un prestataire.|The department stays accountable even if a vendor runs the service.
+3|Je vous rappelle que nous sommes tenus par les règles de rétention des archives.|Just a reminder that we're bound by the records retention rules.
+3|Avant d'envoyer ce mail, demandez-vous si vous seriez à l'aise de le voir publié.|Before you send that email, ask yourself if you'd be comfortable seeing it published.
+3|La période de réserve électorale nous oblige à reporter le lancement.|The caretaker conventions mean we have to delay the launch.

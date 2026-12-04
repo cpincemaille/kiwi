@@ -1,0 +1,70 @@
+# Usagers, UX & accessibilité
+1|Les usagers ne trouvent pas le formulaire.|Customers can't find the form.
+1|Le formulaire est trop long.|The form is too long.
+1|Le site est difficile à utiliser.|The website is hard to use.
+1|Le site est facile à utiliser.|The website is easy to use.
+1|Les usagers sont satisfaits.|Customers are satisfied.
+1|Les usagers se plaignent.|Customers are complaining.
+1|On a reçu des plaintes.|We've received complaints.
+1|Le bouton n'est pas visible.|The button isn't visible.
+1|Le texte est trop petit.|The text is too small.
+1|Le site doit fonctionner sur téléphone.|The website has to work on phones.
+1|On a testé avec des usagers.|We tested it with customers.
+1|Les usagers ont aimé le nouveau design.|Customers liked the new design.
+1|On a fait une enquête de satisfaction.|We ran a satisfaction survey.
+1|Qu'est-ce que vous en pensez ?|What do you think of it?
+1|C'est clair pour vous ?|Is that clear to you?
+2|On a fait des tests utilisateurs avec huit personnes.|We did user testing with eight people.
+2|Cinq personnes sur huit n'ont pas trouvé le bouton.|Five out of eight people couldn't find the button.
+2|Les usagers abandonnent le formulaire à la troisième page.|Customers drop out of the form on page three.
+2|Le taux d'abandon est de quarante pour cent.|The drop-off rate is forty percent.
+2|Le vocabulaire est trop administratif.|The language is too bureaucratic.
+2|Il faut écrire en langage simple.|We need to write in plain language.
+2|Les usagers ne comprennent pas le terme "pièce justificative".|Customers don't understand the term "supporting documentation".
+2|On a simplifié le formulaire de trente à douze questions.|We've cut the form down from thirty questions to twelve.
+2|On a supprimé les questions dont on avait déjà la réponse.|We've removed the questions we already had answers to.
+2|On a ajouté une barre de progression.|We've added a progress bar.
+2|L'usager peut sauvegarder et reprendre plus tard.|Customers can save their progress and come back later.
+2|Le site doit respecter le niveau AA des normes WCAG.|The website has to meet WCAG level AA.
+2|Le site doit être utilisable avec un lecteur d'écran.|The site has to work with a screen reader.
+2|Les images doivent avoir un texte alternatif.|Images need alt text.
+2|Le contraste des couleurs est insuffisant.|The colour contrast isn't high enough.
+2|On doit pouvoir naviguer au clavier.|It has to be keyboard-accessible.
+2|Les vidéos doivent avoir des sous-titres.|Videos need captions.
+2|On a fait tester le site par des personnes en situation de handicap.|We had the site tested by people with disability.
+2|Le site doit fonctionner avec une connexion lente.|The site has to work on a slow connection.
+2|Beaucoup d'usagers en zone rurale ont une mauvaise connexion.|A lot of rural customers have poor connectivity.
+2|Certains usagers ne lisent pas bien l'anglais.|Some customers have limited English.
+2|On propose un service d'interprétariat.|We offer an interpreter service.
+2|On a traduit les pages principales en dix langues.|We've translated the main pages into ten languages.
+2|Les personnes âgées préfèrent souvent le téléphone.|Older people often prefer to call.
+2|On garde toujours un canal non numérique.|We always keep a non-digital option.
+2|Le designer a fait des maquettes.|The designer has done some mock-ups.
+2|On teste un prototype cliquable.|We're testing a clickable prototype.
+2|Les retours des usagers ont changé notre conception.|User feedback has changed our design.
+2|On a créé des personas.|We've created some personas.
+2|Ce persona représente un usager pressé et peu à l'aise avec le numérique.|This persona represents someone who's busy and not very confident online.
+2|On suit le système de design du gouvernement.|We follow the government design system.
+2|On réutilise des composants déjà testés.|We're reusing components that have already been tested.
+2|Le centre d'appels reçoit beaucoup de questions sur cette page.|The contact centre gets a lot of calls about this page.
+2|Les appels ont baissé depuis la nouvelle version.|Calls have dropped since the new version went live.
+2|La note de satisfaction est de quatre sur cinq.|The satisfaction rating is four out of five.
+2|Les commentaires libres sont très instructifs.|The free-text comments are really insightful.
+3|Ce n'est pas l'usager qui se trompe, c'est la conception qui doit être revue.|It's not the customer getting it wrong. It's the design that needs fixing.
+3|Si les usagers ont besoin d'une notice pour remplir le formulaire, le formulaire est mal conçu.|If people need a guide to fill in the form, the form isn't designed well.
+3|On conçoit pour les usagers les plus en difficulté, et ça profite à tout le monde.|We design for the people who struggle most, and everyone benefits.
+3|L'accessibilité n'est pas une option, c'est une obligation légale et morale.|Accessibility isn't optional. It's a legal and moral obligation.
+3|Il est plus simple et moins cher d'intégrer l'accessibilité dès le départ.|It's easier and cheaper to build in accessibility from the start.
+3|Nos intuitions sur ce que veulent les usagers sont souvent fausses.|Our assumptions about what customers want are often wrong.
+3|Je préfère cinq tests avec de vrais usagers qu'un mois de débats en réunion.|I'd rather do five tests with real users than spend a month debating it in meetings.
+3|Les retours des usagers doivent avoir autant de poids que l'avis de la direction.|User feedback should carry as much weight as management's opinion.
+3|Le service numérique doit être assez bon pour que les gens le choisissent d'eux-mêmes.|The digital service needs to be good enough that people choose to use it.
+3|Une démarche administrative ne devrait pas exiger de connaître l'organisation de l'administration.|Dealing with government shouldn't require knowing how government is organised.
+3|Le texte réglementaire impose des mentions que les usagers ne lisent jamais.|The regulations require wording that customers never read.
+3|On peut respecter l'obligation légale tout en rendant le message compréhensible.|We can meet the legal requirement and still make the message clear.
+3|Les usagers en situation de vulnérabilité ne doivent pas être laissés de côté par la transformation numérique.|Vulnerable customers can't be left behind by digital transformation.
+3|La satisfaction moyenne masque de grandes différences entre les groupes d'usagers.|Average satisfaction hides big differences between customer groups.
+3|Les usagers qui n'arrivent pas à utiliser le service ne répondent pas aux enquêtes en ligne.|The people who can't use the service don't fill in online surveys.
+3|On doit aller chercher les retours là où sont les usagers, pas seulement en ligne.|We need to go and get feedback where people are, not just online.
+3|Je propose qu'on teste chaque nouvelle fonctionnalité avec au moins cinq usagers avant de la livrer.|I suggest we test every new feature with at least five users before we release it.
+3|Un bon service public est un service qu'on remarque à peine tellement il est simple.|A good public service is one you barely notice because it's so simple.

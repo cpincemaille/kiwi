@@ -1,0 +1,96 @@
+# Small talk Australie & NZ
+1|Tu as passé un bon week-end ?|Did you have a good weekend?
+1|Oui, très bon, merci.|Yeah, it was great, thanks.
+1|Qu'est-ce que tu as fait ce week-end ?|What did you get up to on the weekend?|"On the weekend" en AU/NZ, "at the weekend" au Royaume-Uni.
+1|Je suis allé à la plage.|I went to the beach.
+1|J'ai fait une randonnée.|I went for a hike.|En NZ on dit aussi "a tramp" ou "tramping".
+1|Je suis resté tranquille à la maison.|I had a quiet one at home.
+1|Il fait beau aujourd'hui.|It's a beautiful day today.
+1|Il fait très chaud.|It's really hot.
+1|Il pleut encore.|It's raining again.
+1|Il fait froid ce matin.|It's a bit chilly this morning.
+1|Tu as des projets pour ce week-end ?|Any plans for the weekend?
+1|Tu pars en vacances bientôt ?|Are you going away soon?
+1|Tu as passé de bonnes vacances ?|How was your holiday?|"Holiday" en AU/NZ, pas "vacation".
+1|Je suis allé en Nouvelle-Calédonie.|I went to New Caledonia.
+1|Je viens de Nouméa.|I'm from Nouméa.
+1|Je vis en Nouvelle-Calédonie.|I live in New Caledonia.
+1|C'est à deux heures d'avion de Brisbane.|It's a two-hour flight from Brisbane.
+1|Ma langue maternelle est le français.|My first language is French.
+1|Tu habites loin du bureau ?|Do you live far from the office?
+1|Je viens en bus.|I catch the bus.
+1|Tu as des enfants ?|Have you got kids?
+1|J'ai deux enfants.|I've got two kids.
+1|Bon appétit.|Enjoy your lunch.
+1|Le café ici est excellent.|The coffee here is excellent.
+1|Je prends un flat white.|I'll have a flat white.
+1|C'est mon tour de payer.|It's my shout.|"My shout" = c'est moi qui offre, très AU/NZ.
+1|Merci, c'est gentil.|Cheers, that's nice of you.
+1|Bon courage !|Good luck with it!
+1|Bonne chance pour ta présentation.|Good luck with your presentation.
+1|Félicitations !|Congratulations!
+1|Joyeux anniversaire !|Happy birthday!
+1|Bienvenue dans l'équipe !|Welcome to the team!
+1|Comment ça s'est passé ?|How did it go?
+1|Ça s'est bien passé.|It went well.
+1|C'était une longue semaine.|It's been a long week.
+1|Vivement le week-end.|Bring on the weekend.
+2|Tu as regardé le match hier soir ?|Did you watch the game last night?
+2|Je ne suis pas vraiment le rugby, mais j'essaie.|I don't really follow rugby, but I'm learning.
+2|Les All Blacks ont gagné ?|Did the All Blacks win?
+2|Tu es pour quelle équipe ?|Who do you go for?|"Go for" une équipe = la supporter (AU).
+2|Il paraît que tu viens de rentrer d'un voyage.|I heard you just got back from a trip.
+2|Comment était le vol ?|How was the flight?
+2|Tu as encore le décalage horaire ?|Are you still jet-lagged?
+2|Ça fait longtemps que tu travailles ici ?|Have you been here long?
+2|Tu étais où avant ?|Where were you before this?
+2|C'est la première fois que tu viens en Nouvelle-Calédonie ?|Is this your first time in New Caledonia?
+2|Il faut absolument que tu goûtes la cuisine locale.|You've got to try the local food.
+2|On mange à la cantine ou on sort ?|Shall we eat in or head out?
+2|Je connais un bon endroit pas loin.|I know a good place nearby.
+2|On se fait un verre après le travail ?|Do you want to grab a drink after work?
+2|Je ne peux pas ce soir, mais une prochaine fois avec plaisir.|I can't tonight, but I'd love to next time.
+2|On organise un pot de départ vendredi.|We're having farewell drinks on Friday.
+2|On fait une collecte pour son cadeau de départ.|We're doing a collection for her farewell gift.
+2|Il y a un morning tea dans la cuisine.|There's a morning tea in the kitchen.|"Morning tea" = pause café avec gâteaux, institution en AU/NZ.
+2|Chacun apporte quelque chose à manger.|It's a bring-a-plate thing.|"Bring a plate" = chacun apporte un plat (AU/NZ).
+2|C'est un jour férié lundi ?|Is Monday a public holiday?
+2|Tu fais le pont ?|Are you taking the long weekend?
+2|L'ambiance est super dans cette équipe.|The vibe in this team is great.
+2|Ça fait plaisir de mettre un visage sur un nom.|It's nice to put a face to the name.
+2|J'ai beaucoup entendu parler de toi.|I've heard a lot about you.
+2|Tout le monde parle de ton projet.|Everyone's talking about your project.
+2|Comment se passe ton projet ?|How's your project going?
+2|Pas mal, on avance.|Not bad, we're getting there.
+2|C'est un peu chargé en ce moment.|It's a bit hectic at the moment.
+2|Tu tiens le coup ?|How are you holding up?
+2|Prends soin de toi.|Take care.
+2|J'espère que tu vas mieux.|I hope you're feeling better.
+2|Je t'emmène au café d'en face.|Let me take you to the café across the road.
+2|Je suis curieux de découvrir comment vous travaillez ici.|I'm keen to see how you do things here.|"Keen" = enthousiaste, très fréquent en AU/NZ.
+2|Je suis partant.|I'm keen.
+2|Ça me plairait bien.|I'd be keen on that.
+2|Tu crois que ça va marcher ?|Do you reckon it'll work?|"Reckon" = penser, très courant à l'oral AU/NZ.
+2|Je pense que oui.|I reckon so.
+2|Ça va, pas de souci.|She'll be right.|Expression AU/NZ : "ça va s'arranger".
+2|C'était super.|It was awesome.
+2|Merci pour cet après-midi.|Thanks for this arvo.|"Arvo" = afternoon, familier en AU.
+2|À cet après-midi !|See you this arvo!
+2|On se voit à la réunion de cet après-midi.|See you at the meeting this afternoon.
+2|Kia ora, bienvenue.|Kia ora, welcome.|Salutation en te reo māori, très utilisée dans le secteur public néo-zélandais.
+2|Merci (en māori).|Kia ora, thanks.|"Kia ora" sert aussi à remercier en NZ.
+3|Je ne connais pas encore bien les expressions locales, alors n'hésite pas à m'expliquer.|I'm still picking up the local slang, so feel free to explain.
+3|J'ai mis du temps à comprendre ce que voulait dire "arvo".|It took me a while to work out what "arvo" meant.
+3|Ici, l'ambiance de travail est plus détendue qu'en France.|The work culture here is more relaxed than in France.
+3|J'apprécie que les échanges soient aussi directs.|I like how direct people are here.
+3|Ce qui m'a frappé ici, c'est l'importance de l'équilibre vie pro, vie perso.|What struck me here is how much people value work-life balance.
+3|Je suis encore en train de m'habituer au fuseau horaire.|I'm still adjusting to the time zone.
+3|En hiver, Sydney a une heure de moins que Nouméa.|In winter, Sydney is an hour behind Nouméa.
+3|En hiver, on a une heure de moins qu'Auckland.|In winter, we're an hour behind Auckland.
+3|J'ai passé l'essentiel de ma carrière dans le secteur public.|I've spent most of my career in the public sector.
+3|Ma famille s'est bien installée, merci de demander.|My family has settled in well, thanks for asking.
+3|Je découvre encore la région, des conseils ?|I'm still exploring the area. Any recommendations?
+3|Sans vouloir être indiscret, tu viens d'où à l'origine ?|If you don't mind me asking, where are you originally from?
+3|J'ai l'impression que ça fait une éternité qu'on ne s'est pas vus.|Feels like ages since we last caught up.
+3|On devrait se voir plus souvent en dehors des réunions.|We should catch up more often outside meetings.
+3|Merci pour l'accueil, je me suis tout de suite senti à l'aise.|Thanks for the warm welcome. I felt at home straight away.

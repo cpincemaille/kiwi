@@ -1,0 +1,83 @@
+# Gouvernance & comité de pilotage
+1|Le comité de pilotage se réunit une fois par mois.|The steering committee meets once a month.
+1|Qui fait partie du comité ?|Who sits on the committee?
+1|Le sponsor du projet est la directrice générale adjointe.|The project sponsor is the Deputy Secretary.|Titres AU : Secretary, Deputy Secretary. NZ : Chief Executive, Deputy Chief Executive.
+1|Je présente le statut du projet.|I'm presenting the project status.
+1|Le projet est au vert.|The project is green.
+1|Le projet est à l'orange.|The project is amber.
+1|Le projet est au rouge.|The project is red.
+1|Voici les points clés.|Here are the key points.
+1|Nous avons besoin d'une décision.|We need a decision.
+1|Le comité a validé.|The committee approved it.
+1|Le comité a refusé.|The committee didn't approve it.
+1|La décision est reportée.|The decision has been deferred.
+1|Le compte rendu sera envoyé demain.|The minutes will be sent out tomorrow.
+1|Les documents sont envoyés une semaine avant.|The papers go out a week beforehand.
+1|J'ai préparé une note pour le comité.|I've prepared a paper for the committee.
+1|Avez-vous des questions ?|Do you have any questions?
+1|Merci pour votre attention.|Thanks for your time.
+2|Le rapport d'avancement est envoyé tous les vendredis.|The status report goes out every Friday.
+2|Je vous présente le tableau de bord du projet.|Let me take you through the project dashboard.
+2|Depuis le dernier comité, nous avons livré deux lots.|Since the last meeting, we've delivered two releases.
+2|Les points de décision sont en page trois.|The decisions we need are on page three.
+2|Je commence par les décisions, puis les risques.|I'll start with the decisions and then cover the risks.
+2|Nous demandons au comité de valider la nouvelle date.|We're asking the committee to approve the new date.
+2|Nous demandons au comité de prendre note de ce risque.|We're asking the committee to note this risk.
+2|Le comité est invité à approuver la recommandation.|The committee is asked to endorse the recommendation.|"Note", "endorse", "approve" : formules standard des notes de comité.
+2|Les actions du dernier comité sont toutes closes.|All the actions from the last meeting have been closed.
+2|Deux actions sont encore ouvertes.|Two actions are still open.
+2|Le planning de référence a été modifié avec l'accord du comité.|The baseline schedule was changed with the committee's agreement.
+2|La gouvernance du projet est définie dans la charte.|The project governance is set out in the charter.
+2|Le comité de projet se réunit toutes les deux semaines.|The project board meets fortnightly.|"Fortnightly" = toutes les deux semaines, très courant en AU/NZ.
+2|Je rends compte au sponsor chaque semaine.|I report to the sponsor every week.
+2|Le sponsor a le dernier mot sur les priorités.|The sponsor has the final say on priorities.
+2|Le propriétaire métier valide les livrables.|The business owner signs off on the deliverables.
+2|Le bureau de gestion de projets suit tous les projets du ministère.|The PMO tracks every project in the department.
+2|Le PMO nous demande un rapport mensuel.|The PMO wants a monthly report from us.
+2|Le projet est soumis à une revue indépendante.|The project is subject to an independent assurance review.
+2|La revue Gateway aura lieu en mars.|The Gateway review will take place in March.|"Gateway review" : revue d'assurance utilisée par les gouvernements australien et néo-zélandais.
+2|Les recommandations de la revue doivent être traitées.|We need to address the review's recommendations.
+2|Le projet a été classé à haut risque.|The project's been rated high-risk.
+2|Le projet relève du contrôle de l'agence numérique.|The project falls under the oversight of the digital agency.
+2|Je vous propose une réunion préparatoire avant le comité.|Shall we have a pre-meeting before the committee?
+2|Le sponsor souhaite être briefé avant la réunion.|The sponsor wants to be briefed before the meeting.
+2|Je ne veux pas que le comité découvre le sujet en séance.|I don't want the committee hearing about this for the first time in the meeting.
+2|Ce point sera présenté pour information.|This item is for noting only.
+2|Ce point nécessite une décision.|This item needs a decision.
+2|Nous avons atteint le quorum.|We have a quorum.
+2|La réunion est présidée par le directeur des systèmes d'information.|The meeting is chaired by the Chief Information Officer.
+2|Le comité a demandé un plan de redressement.|The committee asked for a recovery plan.
+2|Je présenterai le plan de redressement au prochain comité.|I'll present the recovery plan at the next meeting.
+2|Le comité a mis le projet sous surveillance renforcée.|The committee has put the project on a watch list.
+2|Les membres du comité ont des priorités différentes.|The committee members have different priorities.
+2|Le sponsor n'a pas assisté aux deux dernières réunions.|The sponsor has missed the last two meetings.
+3|Je vais être direct : le projet ne livrera pas à la date prévue.|I'll be upfront: the project won't deliver on the planned date.
+3|Le statut est rouge, et je souhaite expliquer pourquoi avant de proposer des options.|Status is red, and I'd like to explain why before I go through the options.
+3|Nous avons trois options, et je vous recommande la deuxième.|We have three options, and I recommend option two.
+3|Si le comité ne tranche pas aujourd'hui, nous perdrons deux semaines supplémentaires.|If the committee can't make a call today, we'll lose another two weeks.
+3|J'ai besoin d'une décision claire, même si elle est difficile.|I need a clear decision, even if it's a tough one.
+3|Je comprends la pression politique, mais la date proposée n'est pas réaliste.|I understand the political pressure, but the proposed date isn't realistic.
+3|Le rouge n'est pas un échec, c'est un signal qui nous permet d'agir à temps.|Red isn't a failure. It's a signal that lets us act in time.
+3|Je préfère un comité qui m'aide à résoudre les problèmes plutôt qu'un comité qui constate.|I'd rather have a committee that helps solve problems than one that just takes note of them.
+3|Le rôle du comité est d'arbitrer, pas de gérer le détail du projet.|The committee's role is to make the big calls, not to manage the detail.
+3|Les rapports d'avancement sont souvent trop optimistes, je veux éviter ça.|Status reports are often too optimistic, and I want to avoid that.
+3|On a eu tendance à rester au vert trop longtemps, c'est ce que nous corrigeons aujourd'hui.|We've tended to stay green for too long, and that's what we're correcting today.
+3|Je souhaite que le comité me confirme son appétence au risque sur ce sujet.|I'd like the committee to confirm its appetite for risk on this.
+3|Ce point dépasse le mandat du comité, il doit remonter au comité exécutif.|This goes beyond the committee's mandate and needs to go up to the executive board.
+3|Le sponsor doit porter ce message auprès du ministre.|The sponsor needs to take this message to the Minister.
+3|Je propose qu'on rédige une note d'information pour le cabinet.|I suggest we prepare a briefing note for the Minister's office.
+3|La recommandation a été soutenue par la revue indépendante.|The recommendation has been backed by the independent review.
+3|Le comité a besoin de moins de détails et de plus de clarté sur les décisions.|The committee needs less detail and more clarity on the decisions.
+3|Je résume la décision pour qu'elle figure clairement au compte rendu.|Let me summarise the decision so it's clearly recorded in the minutes.
+3|Nous allons mettre en œuvre la décision et vous rendre compte de l'avancement au prochain comité.|We'll put the decision into effect and report back on progress at the next meeting.
+3|Je souhaite revoir la composition du comité pour y inclure un représentant des utilisateurs.|I'd like to revisit the committee's membership to include a user representative.
+3|La gouvernance actuelle est trop lourde pour un projet de cette taille.|The current governance is too heavy for a project this size.
+3|Je propose d'alléger la gouvernance pour accélérer les décisions.|I'm proposing we streamline governance to speed up decision-making.
+3|Les délais de validation sont devenus notre premier facteur de retard.|Approval times have become the main cause of delay.
+3|Le comité a besoin d'une vision consolidée du programme, pas de dix rapports séparés.|The committee needs a consolidated view of the program, not ten separate reports.
+3|Les décisions prises en dehors du comité fragilisent la gouvernance.|Decisions made outside the committee undermine governance.
+3|Je n'ai pas l'autorité pour prendre cette décision, mais je peux vous proposer une recommandation.|I don't have the authority to make this decision, but I can give you a recommendation.
+3|Je reconnais qu'on aurait dû remonter ce sujet plus tôt.|I acknowledge we should have raised this sooner.
+3|À ce stade, la question n'est plus de savoir si on aura du retard, mais de combien.|At this point, the question isn't whether we'll be late, but by how much.
+3|Le comité doit choisir entre la qualité et la date.|The committee needs to choose between quality and the date.
+3|Je vous propose de revenir dans deux semaines avec un plan chiffré.|I'll come back in two weeks with a fully costed plan.

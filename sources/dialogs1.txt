@@ -1,0 +1,88 @@
+## Premier jour dans l'équipe|1|Sarah, ta nouvelle collègue, t'accueille.
+Hi, you must be Paul. Welcome to the team!|Salue-la et dis que tu es content d'être là.|Hi Sarah, thanks. I'm really happy to be here.
+How was the trip over from Nouméa?|Dis que le vol s'est bien passé, mais que tu es un peu fatigué.|The flight was fine, thanks, but I'm a bit tired.
+No worries. Have you got your laptop and your pass yet?|Dis que tu as ton badge, mais pas encore ton ordinateur.|I've got my pass, but I don't have my laptop yet.
+I'll chase IT for you. Anything else you need?|Demande où est la salle de réunion pour le stand-up.|Yes, where's the meeting room for the stand-up?
+It's on level three. I'll walk you over.|Remercie-la.|Thanks heaps, that's really kind.
+
+## Stand-up bloqué|1|Sarah, Scrum Master, anime le stand-up.
+Okay, your turn. What's your status?|Hier, tu as fini de mettre en place l'environnement de test.|Yesterday I finished setting up the test environment.
+Great. And today?|Tu voulais lancer les tests d'intégration, mais tu es bloqué.|Today I wanted to start the integration tests, but I'm blocked.
+Blocked by what?|L'équipe API n'a pas encore livré le endpoint.|The API team hasn't delivered the endpoint yet.
+Do you need help?|Demande si quelqu'un peut relancer l'équipe API. Propose d'en parler après.|Yes. Could someone chase the API team? We can take it offline after the stand-up.
+
+## Organiser une réunion|1|Tom, de l'équipe infrastructure, au téléphone.
+Hi Paul, Tom here. You wanted to catch up?|Oui, tu veux organiser une réunion sur la migration.|Yes, I'd like to set up a meeting about the migration.
+Sure. When suits you?|Propose mardi après-midi.|Would Tuesday afternoon work?
+Tuesday's tricky. How about Wednesday at ten?|Accepte mercredi 10 h.|Wednesday at ten works for me.
+In person or on Teams?|Sur Teams, et tu envoies l'invitation.|On Teams. I'll send you the invite.
+Perfect. See you then.|Remercie-le et dis à mercredi.|Thanks, Tom. See you on Wednesday.
+
+## Faire répéter poliment|1|Kevin, utilisateur métier, parle vite avec un fort accent.
+So basically we need the arvo reports sorted before EOFY, otherwise it's a bit of a nightmare.|Demande-lui de répéter plus lentement.|Sorry, could you say that again a bit more slowly?
+Sure. We need the afternoon reports fixed before the end of the financial year.|Demande ce que veut dire "EOFY".|Thanks. What does EOFY stand for?
+End of financial year. Thirtieth of June.|Reformule pour vérifier : les rapports doivent être corrigés avant le 30 juin.|Okay, so the reports need to be fixed before the thirtieth of June?
+Exactly. Can you do it?|Dis que tu vas vérifier avec l'équipe et revenir vers lui demain.|I'll check with the team and get back to you tomorrow.
+
+## Small talk à la machine à café|1|Mark, un collègue, le lundi matin.
+Morning! How was your weekend?|Dis que c'était super, tu es allé à la plage.|It was great, thanks. I went to the beach.
+Nice. Which one?|Dis que tu ne te souviens pas du nom, mais que c'était près de Manly.|I can't remember the name, but it was near Manly.
+Lovely spot. Are you settling in okay?|Oui, tout le monde est très accueillant.|Yes, everyone's been really welcoming.
+Good to hear. Do you want a coffee? My shout.|Accepte et demande un flat white.|Thanks, that'd be great. A flat white, please.
+
+## Annoncer un retard au COPIL|2|Linda, présidente du comité de pilotage. Directe et impatiente.
+Good morning. I understand you have an update on the CRM go-live?|Annonce que la mise en production va glisser de trois semaines.|Yes. Unfortunately, the go-live is going to slip by three weeks.
+Three weeks? That's a lot. What happened?|Le fournisseur a livré le module de facturation en retard, ce qui a retardé les tests.|The vendor delivered the billing module late, and that's delayed our integration testing.
+And why am I only hearing about this now?|Reconnais-le. Vous pensiez pouvoir absorber le retard, c'est devenu clair la semaine dernière.|That's fair. We thought we could absorb the delay, but it became clear last week that we couldn't.
+So what's your plan?|Tests en parallèle, un testeur en plus, nouvelle date le 12 avril.|We'll run testing in parallel, add one extra tester, and we're now targeting the twelfth of April.
+How confident are you in that date?|Raisonnablement confiant. Le risque principal reste le fournisseur, suivi chaque jour.|I'm reasonably confident. The main risk is still the vendor, so we're tracking them daily.
+
+## Demande hors périmètre|2|Mark, product owner métier, veut ajouter un rapport en plein sprint.
+Hi, quick one. We really need the new sales report in this sprint.|Le sprint a déjà commencé et l'équipe est à pleine capacité.|I understand, but the sprint's already started and the team is at full capacity.
+It's just a small report, it can't take long.|Il faut d'abord l'estimer avec l'équipe.|It might look small, but we need to estimate it with the team first.
+The director's asking for it personally.|Deux options : le prochain sprint, ou retirer autre chose de celui-ci.|Then we have two options: we add it to the next sprint, or we take something else out of this one.
+What would we have to take out?|Tu regardes le backlog avec l'équipe et tu reviens vers lui demain.|Let me go through the backlog with the team, and I'll get back to you tomorrow.
+
+## Escalade fournisseur|2|Tom, account manager chez le fournisseur. Défensif et vague.
+Hi, thanks for your time. How can I help?|C'est la troisième fois ce mois-ci que le SLA n'est pas respecté.|This is the third time this month that you haven't met the SLA.
+I know, we've had some staffing issues on our side.|Tu comprends, mais l'impact sur le projet est important.|I understand, but the impact on our project is significant.
+We're doing our best to fix it.|Demande un engagement ferme et un plan d'action d'ici vendredi.|I need more than that. I need a firm commitment and an action plan by Friday.
+I'll see what I can do.|Sinon, tu devras escalader et appliquer les pénalités du contrat.|Otherwise, I'll have to escalate this and apply the contractual penalties.
+
+## Go / No-go|2|Ahmed, responsable QA. Quatre anomalies majeures ouvertes.
+We still have four major defects open.|Demande si l'une d'elles bloque un processus métier critique.|Is any of them blocking a critical business process?
+Two of them affect invoicing.|Demande s'il existe un contournement pour ces deux-là.|Is there a workaround for those two?
+Only a manual one, and it's quite heavy.|Demande quand les correctifs peuvent être livrés.|When can the fixes be delivered?
+Probably by Wednesday.|Recommande de décaler d'une semaine et de revérifier le plan de retour arrière.|Then I recommend we postpone go-live by a week and double-check the rollback plan.
+
+## Kick-off de projet|2|Priya, directrice des opérations. Questions précises.
+So, what's this project about?|L'objectif : migrer nos applications vers le cloud d'ici décembre.|The goal is to migrate our applications to the cloud by December.
+Who's involved?|Tu es chef de projet, avec une équipe de six personnes et un partenaire externe.|I'm the project manager, and I'll be working with a team of six and an external partner.
+How will you keep us informed?|Un point toutes les deux semaines et un comité de pilotage mensuel.|We'll have a fortnightly update and a monthly steering committee.
+What do you need from my team?|Un référent métier disponible une demi-journée par semaine.|We need a business lead who's available half a day a week.
+
+## Clarifier un besoin flou|2|Kevin, utilisateur métier, veut "un tableau de bord".
+We need a dashboard. Something that shows everything.|Demande quel problème il veut résoudre.|Sure. What problem are you trying to solve?
+Well, my manager keeps asking me for numbers and it takes me hours.|Demande quels chiffres on lui demande le plus souvent.|Which numbers does she ask for most often?
+Mainly the backlog of cases and processing times.|Demande à quelle fréquence elle en a besoin.|How often does she need them?
+Every Monday for her meeting.|Propose de commencer par un rapport hebdomadaire simple avec ces deux indicateurs.|Then let's start with a simple weekly report with those two metrics.
+That'd be a big help.|Propose de lui montrer une première version dans deux semaines.|Great. I'll show you a first version in two weeks.
+
+## Recadrer un dépassement budgétaire|2|Richard, sponsor du projet. Inquiet.
+I've just seen the finance report. We're over budget?|Oui, de 12 %, soit 180 000 dollars.|Yes, by twelve percent. That's a hundred and eighty thousand dollars.
+How did that happen?|Les jours supplémentaires du prestataire pour la migration des données.|It's mostly the contractor's extra days on the data migration.
+Can we absorb it?|Une partie peut être couverte par la provision pour imprévus.|We can cover part of it from the contingency.
+And the rest?|Deux options : reporter la phase deux, ou demander une rallonge.|We have two options: defer phase two, or ask for additional funding.
+Which do you recommend?|Reporter la phase deux, car elle n'est pas urgente pour les usagers.|I recommend deferring phase two, because it isn't urgent for customers.
+
+## Rétrospective tendue|2|Dan, développeur, critique l'organisation.
+Honestly, this sprint was a mess. We kept getting interrupted.|Remercie-le de le dire franchement et demande d'où venaient les interruptions.|Thanks for being upfront. Where were the interruptions coming from?
+Mostly urgent requests from the business, straight to us.|Propose que toutes les demandes urgentes passent par le product owner.|Then let's agree that all urgent requests go through the product owner.
+They'll just ignore that.|Propose de le présenter toi-même aux directeurs métier.|I'll present it to the business directors myself.
+Okay, but we need to see a real change.|Propose de faire le bilan à la prochaine rétro.|Fair enough. Let's review it at the next retro.
+
+## Accueillir une critique en réunion|2|Elena, directrice métier, mécontente du nouvel outil.
+Frankly, my team hates the new system. It's slower than the old one.|Remercie-la pour ce retour et demande ce qui est plus lent exactement.|Thanks for the feedback. What exactly is slower?
+Searching for a case takes three screens instead of one.|Dis que c'est un point important et que tu ne le savais pas.|That's an important point, and I wasn't aware of it.
+How could you not know?|Reconnais que vous n'avez pas assez testé avec ses équipes.|You're right. We didn't test enough with your team.
+So what now?|Propose un atelier avec deux de ses agents cette semaine.|I'd like to run a session with two of your staff this week.

@@ -1,0 +1,70 @@
+# Priorités & organisation
+1|J'ai trop de travail.|I've got too much on.
+1|Je n'ai pas le temps aujourd'hui.|I don't have time today.
+1|Je peux le faire demain.|I can do it tomorrow.
+1|C'est ma priorité numéro un.|It's my number one priority.
+1|Qu'est-ce qui est le plus urgent ?|What's most urgent?
+1|Je commence par ça.|I'll start with this.
+1|Je finis ça d'abord.|I'll finish this first.
+1|Je fais une liste.|I'm making a list.
+1|J'ai bloqué du temps dans mon agenda.|I've blocked out some time in my calendar.
+1|Mon agenda est plein cette semaine.|My calendar's full this week.
+1|J'ai de la place jeudi.|I've got some time on Thursday.
+1|Je ne peux pas tout faire.|I can't do everything.
+1|Qui peut m'aider ?|Who can help out?
+1|Je délègue cette tâche.|I'm delegating this task.
+1|C'est fait, je passe à la suite.|That's done, I'm moving on.
+2|Je dois revoir mes priorités.|I need to reprioritise.
+2|Qu'est-ce que je dois laisser de côté pour faire ça ?|What should I put on hold to do this?
+2|Si je prends ce sujet, l'autre va glisser.|If I take this on, the other one will slip.
+2|Je ne peux pas faire les deux pour vendredi.|I can't do both by Friday.
+2|Lequel est le plus important pour vous ?|Which one matters most to you?
+2|Je vous propose de faire le rapport lundi et la présentation mercredi.|I suggest I do the report on Monday and the presentation on Wednesday.
+2|J'ai besoin d'un créneau de deux heures sans interruption.|I need a two-hour block without interruptions.
+2|Je coupe mes notifications le matin pour me concentrer.|I turn off notifications in the morning so I can focus.
+2|Je réponds aux mails deux fois par jour.|I check my emails twice a day.
+2|Je ne peux pas assister à toutes ces réunions.|I can't attend all these meetings.
+2|Est-ce que ma présence est vraiment nécessaire ?|Do you really need me there?
+2|Je vais envoyer quelqu'un de mon équipe à ma place.|I'll send someone from my team instead.
+2|Je décline la réunion, mais j'envoie mes commentaires par écrit.|I'll decline the meeting, but I'll send my comments in writing.
+2|J'ai trop de réunions et pas assez de temps pour travailler.|I've got too many meetings and not enough time to get any work done.
+2|Je travaille sur trois projets en même temps.|I'm working across three projects at once.
+2|Je dois arbitrer entre deux demandes urgentes.|I need to choose between two urgent requests.
+2|Les deux directeurs veulent que leur projet passe en premier.|Both directors want their project to go first.
+2|Je vais demander à ma responsable de trancher.|I'll ask my manager to make the call.
+2|Ce n'est pas urgent, mais c'est important.|It's not urgent, but it's important.
+2|C'est urgent, mais ce n'est pas important.|It's urgent, but it's not important.
+2|On passe beaucoup de temps sur des sujets urgents et peu importants.|We spend a lot of time on things that are urgent but not important.
+2|Je fais le point sur mes priorités chaque lundi.|I go over my priorities every Monday.
+2|J'utilise un tableau Kanban personnel.|I use a personal Kanban board.
+2|J'ai pris du retard sur mes mails.|I've fallen behind on my emails.
+2|Je rattrape mon retard cet après-midi.|I'm catching up this afternoon.
+2|Je vais devoir dire non à certaines demandes.|I'll have to say no to some requests.
+2|Je ne suis pas sûr d'avoir la capacité pour ça.|I'm not sure I've got the capacity for that.
+2|Je peux le faire, mais pas avant la semaine prochaine.|I can do it, but not until next week.
+2|Je peux le faire si quelqu'un reprend ma tâche actuelle.|I can do it if someone picks up what I'm working on now.
+2|Est-ce que la date est ferme ?|Is the deadline firm?
+2|On peut repousser la date limite ?|Is there any flexibility on the deadline?
+2|Je préfère m'engager sur une date que je peux tenir.|I'd rather commit to a date I can actually meet.
+2|Je te préviens tout de suite si je ne peux pas tenir la date.|I'll let you know straight away if I can't make the deadline.
+2|Je suis en congé du 20 décembre au 10 janvier.|I'm on leave from the twentieth of December to the tenth of January.
+2|J'ai mis un message d'absence.|I've set up an out-of-office message.
+2|Pendant mon absence, contactez Sarah.|While I'm away, please contact Sarah.
+2|Je ne lirai pas mes mails pendant mes congés.|I won't be checking emails while I'm on leave.
+3|Je préfère faire peu de choses bien plutôt que beaucoup de choses à moitié.|I'd rather do a few things well than lots of things by halves.
+3|Si tout est prioritaire, alors rien ne l'est.|If everything's a priority, nothing is.
+3|J'ai besoin que vous m'aidiez à hiérarchiser ces demandes.|I need your help to rank these requests.
+3|Je ne peux pas accepter une nouvelle mission sans en abandonner une autre.|I can't take on anything new without dropping something else.
+3|Je vous propose de revoir ensemble la liste de mes activités et de décider ce qu'on arrête.|Let's go through my workload together and decide what to stop.
+3|Je ne veux pas dire oui à tout pour ensuite décevoir tout le monde.|I don't want to say yes to everything and then let everyone down.
+3|Je dois protéger du temps pour réfléchir, pas seulement pour réagir.|I need to protect some time to think, not just react.
+3|La moitié de ces réunions pourraient être remplacées par un message.|Half these meetings could be replaced by a message.
+3|Je propose qu'on supprime la réunion hebdomadaire et qu'on la remplace par un point écrit.|I suggest we drop the weekly meeting and replace it with a written update.
+3|J'ai sous-estimé le temps nécessaire, et je préfère vous le dire maintenant.|I underestimated how long this would take, and I'd rather tell you now.
+3|Ma charge actuelle n'est pas tenable sur la durée.|My current workload isn't sustainable in the long run.
+3|Je veux être disponible pour mon équipe, mais je dois aussi avancer sur mes propres livrables.|I want to be available for my team, but I also need to get my own work done.
+3|Je vous propose de clarifier qui décide des priorités entre les projets.|I suggest we clarify who decides priorities across projects.
+3|Les demandes arrivent par trop de canaux différents, on perd en efficacité.|Requests are coming in through too many channels, and we're losing efficiency.
+3|Je propose un point d'entrée unique pour toutes les demandes.|I'm proposing a single front door for all requests.
+3|On passe plus de temps à rendre compte du travail qu'à le faire.|We spend more time reporting on the work than doing it.
+3|Je bloque mes vendredis après-midi pour le travail de fond.|I keep Friday afternoons free for deep work.

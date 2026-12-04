@@ -1,0 +1,108 @@
+# Chiffres, dates & données
+1|Quinze.|Fifteen.
+1|Cinquante.|Fifty.
+1|Treize.|Thirteen.
+1|Trente.|Thirty.
+1|Cent vingt.|A hundred and twenty.|En anglais AU/NZ et britannique, on ajoute "and" : "a hundred and twenty".
+1|Deux mille cinq cents.|Two thousand five hundred.
+1|Un million et demi.|One and a half million.
+1|Deux virgule cinq millions.|Two point five million.|La virgule décimale se dit "point".
+1|Zéro virgule cinq.|Nought point five.|"Nought" ou "zero" pour 0 en AU/NZ.
+1|Dix pour cent.|Ten percent.
+1|Un tiers.|One third.
+1|Un quart.|A quarter.
+1|La moitié.|Half.
+1|Trois quarts.|Three quarters.
+1|Le premier.|The first.
+1|Le deuxième.|The second.
+1|Le troisième.|The third.
+1|Le vingt et unième.|The twenty-first.
+1|Lundi 3 mars.|Monday the third of March.
+1|Le 30 juin.|The thirtieth of June.
+1|Le 1er juillet.|The first of July.
+1|À 9 h du matin.|At nine am.
+1|À 14 h 30.|At half past two.
+1|À 16 h 45.|At quarter to five.
+1|À 10 h 15.|At quarter past ten.
+1|À midi.|At midday.
+1|À minuit.|At midnight.
+1|Au premier trimestre.|In the first quarter.
+1|Cette semaine.|This week.
+1|La semaine prochaine.|Next week.
+1|La semaine dernière.|Last week.
+1|Dans quinze jours.|In a fortnight.
+1|Il y a deux jours.|Two days ago.
+1|Après-demain.|The day after tomorrow.
+1|Avant-hier.|The day before yesterday.
+1|Tous les jours.|Every day.
+1|Une fois par semaine.|Once a week.
+1|Deux fois par mois.|Twice a month.
+1|Toutes les deux semaines.|Every two weeks.
+1|Cinq dollars cinquante.|Five dollars fifty.
+1|Mon numéro est le 0412 345 678.|My number is oh four one two, three four five, six seven eight.|Le 0 se dit "oh" dans un numéro de téléphone.
+1|Mon adresse est paul point martin arobase gouv point nc.|My email is paul dot martin at gov dot nc.
+2|Le budget est de trois virgule deux millions de dollars.|The budget is three point two million dollars.
+2|Nous avons dépensé un million huit cent mille dollars.|We've spent one point eight million dollars.
+2|Le coût unitaire est de douze dollars par transaction.|The unit cost is twelve dollars per transaction.
+2|Le chiffre a augmenté de quinze pour cent.|The figure has gone up by fifteen percent.
+2|Le chiffre a baissé de cinq pour cent.|The figure has dropped by five percent.
+2|Le nombre de demandes a doublé.|The number of requests has doubled.
+2|Le délai a été divisé par trois.|The processing time has been cut by two-thirds.
+2|Le taux de satisfaction est passé de soixante à quatre-vingts pour cent.|Satisfaction went up from sixty to eighty percent.
+2|Une hausse de trois points de pourcentage.|An increase of three percentage points.
+2|La moyenne est de vingt jours.|The average is twenty days.
+2|La médiane est de quatorze jours.|The median is fourteen days.
+2|Environ deux mille usagers.|Around two thousand customers.
+2|Un peu plus de la moitié.|Just over half.
+2|Un peu moins d'un tiers.|Just under a third.
+2|Près de quatre-vingt-dix pour cent.|Nearly ninety percent.
+2|Entre cinq et dix jours.|Between five and ten days.
+2|Au maximum trois semaines.|Three weeks at most.
+2|Au minimum deux personnes.|At least two people.
+2|Le chiffre est stable.|The figure is steady.
+2|La tendance est à la hausse.|The trend is upwards.
+2|La tendance est à la baisse.|The trend is downwards.
+2|On a atteint un pic en mars.|It peaked in March.
+2|Le nombre d'incidents a fortement diminué.|The number of incidents has fallen sharply.
+2|Les coûts ont légèrement augmenté.|Costs have risen slightly.
+2|L'écart est de deux cent mille dollars.|The gap is two hundred thousand dollars.
+2|Le ratio est de un pour dix.|The ratio is one to ten.
+2|Sur cent demandes, quinze sont rejetées.|Fifteen out of every hundred applications are rejected.
+2|Un usager sur cinq appelle le centre d'appels.|One in five customers calls the contact centre.
+2|L'exercice 2025-2026.|The 2025-26 financial year.|Se dit "twenty twenty-five twenty-six" ou "FY26".
+2|D'ici la fin de l'exercice.|By the end of the financial year.|"EOFY" = end of financial year, très courant à l'oral en AU.
+2|Au troisième trimestre.|In Q3.
+2|D'ici fin septembre.|By the end of September.
+2|Du lundi au vendredi.|Monday to Friday.
+2|Du 1er au 15 mars.|From the first to the fifteenth of March.
+2|Le délai de traitement est de cinq jours ouvrés.|The processing time is five business days.
+2|Les années quatre-vingt-dix.|The nineties.
+2|Le tableau montre l'évolution sur trois ans.|The table shows the trend over three years.
+2|L'axe vertical représente le nombre de demandes.|The vertical axis shows the number of requests.
+2|La colonne de droite indique le coût total.|The right-hand column shows the total cost.
+2|Les chiffres sont arrondis.|The figures are rounded.
+2|Les chiffres sont provisoires.|These are preliminary figures.
+2|Ce chiffre est une estimation.|That figure's an estimate.
+2|Les données datent de juin.|The data is from June.
+2|Je vous donne le chiffre exact.|Let me give you the exact figure.
+2|Je n'ai pas le chiffre en tête.|I don't have the figure off the top of my head.
+3|Il faut relativiser ce chiffre, car il porte sur un petit échantillon.|We need to put that figure in context, because it's based on a small sample.
+3|La hausse est significative, mais elle s'explique en partie par un effet saisonnier.|The increase is significant, but it's partly due to seasonal effects.
+3|Les chiffres disent une chose, les retours des usagers en disent une autre.|The numbers say one thing, and customer feedback says another.
+3|Corrélation ne veut pas dire causalité.|Correlation doesn't mean causation.
+3|Je préfère présenter une fourchette plutôt qu'un chiffre unique.|I'd rather give a range than a single number.
+3|L'estimation se situe entre un virgule deux et un virgule six million, selon le scénario.|The estimate is between one point two and one point six million, depending on the scenario.
+3|Dans le scénario le plus pessimiste, le dépassement atteindrait vingt pour cent.|In the worst-case scenario, the overrun would reach twenty percent.
+3|Dans le scénario le plus probable, on reste dans la tolérance.|In the most likely scenario, we stay within tolerance.
+3|Le chiffre de l'an dernier a été corrigé à la hausse.|Last year's figure has been revised upwards.
+3|Ces chiffres ne sont pas comparables, car la méthode de calcul a changé.|These figures aren't comparable, because the methodology has changed.
+3|Le coût par transaction en ligne est dix fois inférieur à celui d'un guichet.|An online transaction costs a tenth of a face-to-face one.
+3|On a mesuré un gain de quarante minutes par dossier.|We've measured a saving of forty minutes per case.
+3|Rapporté au nombre de dossiers, cela représente six équivalents temps plein.|Across the total number of cases, that works out at six full-time equivalents.|FTE = équivalent temps plein, très utilisé dans la fonction publique.
+3|L'indicateur clé à suivre, c'est le taux de demandes complètes au premier dépôt.|The key metric to watch is the rate of applications that are complete first time.
+3|Ce qui compte, ce n'est pas le nombre de fonctionnalités livrées, mais l'usage réel.|What matters isn't the number of features delivered, it's actual usage.
+3|Les chiffres de fréquentation du site ne disent rien de la satisfaction.|Website traffic numbers don't tell us anything about satisfaction.
+3|Je vous propose de suivre trois indicateurs seulement, mais de les suivre vraiment.|I suggest we track just three metrics, but track them properly.
+3|L'échantillon n'est pas représentatif des usagers ruraux.|The sample isn't representative of rural customers.
+3|L'écart entre prévision et réalisé est de moins de trois pour cent.|The variance between forecast and actual is less than three percent.
+3|À ce rythme, on atteindra l'objectif avec deux mois d'avance.|At this rate, we'll hit the target two months early.

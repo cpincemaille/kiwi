@@ -1,0 +1,83 @@
+# Incidents & support
+1|Le système est en panne.|The system is down.
+1|Le site ne fonctionne pas.|The website isn't working.
+1|Je n'arrive pas à me connecter.|I can't log in.
+1|L'application est très lente.|The application is really slow.
+1|J'ai un message d'erreur.|I'm getting an error message.
+1|Pouvez-vous m'envoyer une capture d'écran ?|Could you send me a screenshot?
+1|Avez-vous ouvert un ticket ?|Have you logged a ticket?
+1|Appelez le centre de services.|Call the service desk.
+1|Le problème est en cours d'analyse.|We're looking into the issue.
+1|Le service est rétabli.|The service has been restored.
+1|Le problème est résolu.|The issue's been resolved.
+1|Essayez de redémarrer votre ordinateur.|Try restarting your computer.
+1|Essayez de vider le cache.|Try clearing your cache.
+1|Ça marche maintenant ?|Is it working now?
+1|Oui, ça marche.|Yes, it's working.
+1|Non, ça ne marche toujours pas.|No, it's still not working.
+1|Combien d'utilisateurs sont touchés ?|How many users are affected?
+1|Tous les utilisateurs sont touchés.|All users are affected.
+1|Seuls quelques utilisateurs sont touchés.|Only a few users are affected.
+2|Nous avons un incident majeur en cours.|We've got a major incident under way.
+2|L'incident a été classé priorité un.|The incident has been raised as a P1.
+2|La cellule de crise est activée.|The incident management team has been stood up.|"Stand up a team" = mettre en place une équipe.
+2|On fait un point toutes les trente minutes.|We'll have an update every thirty minutes.
+2|Le prochain point est à 11 h.|The next update is at 11 am.
+2|Le responsable de l'incident est Tom.|Tom is the incident manager.
+2|Quel est l'impact pour les usagers ?|What's the impact on customers?
+2|Les usagers ne peuvent plus déposer leur demande en ligne.|Customers can't submit their applications online.
+2|On a identifié la cause probable.|We've identified the likely cause.
+2|La cause est une mise à jour déployée hier soir.|The cause is an update that went out last night.
+2|On annule la dernière mise à jour.|We're rolling back the last update.
+2|On a mis en place un contournement.|We've put a workaround in place.
+2|Le service est partiellement rétabli.|The service has been partially restored.
+2|Le service est entièrement rétabli depuis 14 h.|Full service was restored at 2 pm.
+2|On reste en surveillance pendant vingt-quatre heures.|We'll keep monitoring for twenty-four hours.
+2|On a informé les usagers sur le site.|We've posted a notice for customers on the website.
+2|Le centre d'appels a été prévenu.|The contact centre has been briefed.
+2|Le temps de résolution est conforme au niveau de service.|The resolution time is within the service level.
+2|L'incident a dépassé le délai de résolution.|The incident breached the resolution target.
+2|On fait une analyse post-incident.|We'll do a post-incident review.
+2|Le problème de fond est traité dans un ticket séparé.|The underlying problem is being handled in a separate ticket.
+2|C'est un incident ou une demande ?|Is that an incident or a service request?
+2|Votre demande a été transférée à l'équipe réseau.|Your request has been passed to the network team.
+2|Le ticket est en attente d'informations de votre part.|The ticket is waiting on more information from you.
+2|Le ticket sera clos si nous n'avons pas de réponse sous cinq jours.|The ticket will be closed if we don't hear back within five days.
+2|Le support niveau un traite les demandes simples.|Level one support handles the simple requests.
+2|Le support niveau deux prend le relais pour les cas complexes.|Level two takes over for the more complex cases.
+2|On fait appel à l'éditeur pour le niveau trois.|We go to the vendor for level three.
+2|Le centre de services est ouvert de 8 h à 18 h.|The service desk is open from 8 am to 6 pm.
+2|En dehors des heures ouvrées, il y a une astreinte.|Outside business hours, there's an on-call team.
+2|Je vous appelle de la part de l'astreinte.|I'm calling from the on-call team.
+2|Désolé de vous réveiller, on a un incident critique.|Sorry to wake you, we've got a critical incident.
+2|On utilise ITIL pour nos processus de support.|We use ITIL for our support processes.
+2|Le catalogue de services décrit ce que nous proposons.|The service catalogue describes what we offer.
+2|Le nombre de tickets a doublé depuis la mise en production.|Ticket volumes have doubled since go-live.
+2|La plupart des tickets concernent la connexion.|Most of the tickets are about logging in.
+2|On met à jour la base de connaissances.|We're updating the knowledge base.
+2|On a une fuite de données potentielle.|We've got a potential data breach.
+2|Il faut prévenir l'équipe sécurité immédiatement.|We need to notify the security team straight away.
+2|On doit signaler la fuite au commissaire à la protection des données.|We have to report the breach to the Privacy Commissioner.|AU : Office of the Australian Information Commissioner (OAIC). NZ : Privacy Commissioner.
+2|On a été victimes d'une attaque par rançongiciel.|We've been hit by a ransomware attack.
+2|On isole les serveurs touchés.|We're isolating the affected servers.
+2|On restaure à partir des sauvegardes.|We're restoring from backups.
+3|À ce stade, nous ne connaissons pas encore l'étendue de l'incident.|At this stage, we don't know the full extent of the incident.
+3|Je préfère communiquer ce qu'on sait, même si c'est incomplet, plutôt que de rester silencieux.|I'd rather share what we know, even if it's incomplete, than stay silent.
+3|Nous donnerons une estimation de rétablissement dès que nous aurons plus de visibilité.|We'll give an estimated time to restore as soon as we have more visibility.
+3|Je ne veux pas avancer de cause tant qu'elle n'est pas confirmée.|I don't want to speculate on the cause until it's confirmed.
+3|La priorité est de rétablir le service, l'analyse des causes viendra ensuite.|Our priority is restoring service. The root cause analysis can come later.
+3|L'incident aurait pu être évité si l'alerte avait été traitée à temps.|The incident could have been avoided if the alert had been picked up in time.
+3|L'objectif de l'analyse post-incident n'est pas de trouver un coupable.|The point of a post-incident review isn't to find someone to blame.
+3|On a trop d'alertes, et les vraies se perdent dans le bruit.|We've got too many alerts, and the real ones are getting lost in the noise.
+3|Le même incident s'est produit trois fois ce mois-ci, il faut traiter le problème de fond.|The same incident has happened three times this month, so we need to fix the underlying problem.
+3|Il faut prévenir le cabinet du ministre avant que la presse ne s'en empare.|We need to let the Minister's office know before the media picks it up.
+3|Les usagers concernés doivent être informés directement, pas seulement par un message sur le site.|The affected customers need to be contacted directly, not just through a website notice.
+3|Nous avons l'obligation légale d'évaluer cette fuite sous trente jours.|We're legally required to assess this breach within thirty days.|En AU (régime "Notifiable Data Breaches"), une fuite grave doit ensuite être notifiée dès que possible.
+3|La reprise d'activité a pris plus de temps que prévu dans le plan de continuité.|Recovery took longer than the business continuity plan allowed for.
+3|Notre plan de continuité n'avait pas été testé depuis deux ans.|Our business continuity plan hadn't been tested for two years.
+3|Je propose un exercice de crise chaque semestre.|I'm proposing a crisis exercise every six months.
+3|Merci à l'équipe pour sa réactivité, la situation aurait pu être bien pire.|Thanks to the team for responding so quickly. It could have been a lot worse.
+3|On a besoin d'un message clair et unique pour toutes les parties prenantes.|We need one clear, consistent message for all stakeholders.
+3|L'éditeur a reconnu sa responsabilité dans l'incident.|The vendor has acknowledged they were responsible for the incident.
+3|Nous allons demander à l'éditeur un rapport d'incident complet sous cinq jours.|We'll ask the vendor for a full incident report within five days.
+3|Les niveaux de service actuels ne correspondent pas à l'importance de ce service pour les usagers.|The current service levels don't reflect how critical this service is for customers.

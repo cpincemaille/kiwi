@@ -1,0 +1,76 @@
+# Visio & téléphone
+1|Vous m'entendez ?|Can you hear me?
+1|Je vous entends bien.|I can hear you fine.
+1|Je ne vous entends pas.|I can't hear you.
+1|Vous êtes en sourdine.|You're on mute.
+1|Vous pouvez couper votre micro ?|Could you mute yourself?
+1|Je coupe ma caméra, ma connexion est lente.|I'll turn my camera off, my connection is slow.
+1|Votre son coupe.|You're breaking up.
+1|Votre image est figée.|Your video's frozen.
+1|Je vais me reconnecter.|I'll rejoin the call.
+1|Désolé, j'ai été déconnecté.|Sorry, I dropped out.
+1|Où en étions-nous ?|Where were we?
+1|Vous voyez mon écran ?|Can you see my screen?
+1|Je partage mon écran.|I'll share my screen.
+1|J'arrête le partage.|I'll stop sharing.
+1|Vous pouvez agrandir ?|Could you zoom in?
+1|Je vous envoie le lien dans le chat.|I'll put the link in the chat.
+1|Qui vient de nous rejoindre ?|Who's just joined?
+1|On attend encore deux personnes.|We're still waiting for two people.
+1|On commence dans deux minutes.|We'll start in two minutes.
+1|Il y a de l'écho.|There's an echo.
+1|Il y a beaucoup de bruit de fond.|There's a lot of background noise.
+1|Je n'ai pas de micro, je vais écrire dans le chat.|My mic isn't working, I'll type in the chat.
+1|Allô, c'est Paul de la direction du numérique.|Hi, it's Paul from Digital Services.
+1|Je peux parler à Sarah, s'il vous plaît ?|Could I speak to Sarah, please?
+1|Ne quittez pas.|Hold on a moment.
+1|Elle n'est pas disponible pour l'instant.|She's not available at the moment.
+1|Je peux laisser un message ?|Can I leave a message?
+1|Pouvez-vous lui dire de me rappeler ?|Could you ask her to call me back?
+1|C'est à quel sujet ?|What's it regarding?
+1|Je vous appelle au sujet du projet de paie.|I'm calling about the payroll project.
+1|Je vous ai laissé un message vocal.|I left you a voicemail.
+1|Vous avez un appel manqué de ma part.|You've got a missed call from me.
+1|La ligne est mauvaise.|It's a bad line.
+1|Je vous rappelle tout de suite.|I'll call you straight back.
+2|Je crois qu'on vous a perdu quelques secondes.|I think we lost you for a few seconds.
+2|Vous pouvez répéter la dernière phrase ?|Could you repeat that last bit?
+2|Je n'ai pas entendu la fin de votre question.|I missed the end of your question.
+2|Je vous propose de couper les caméras pour améliorer la qualité.|Let's turn our cameras off to improve the quality.
+2|Je vais donner la parole à ceux qui sont en ligne.|Let me bring in the people online.
+2|Ceux qui sont dans la salle, vous pouvez parler plus près du micro ?|Could those in the room speak closer to the mic?
+2|Ceux qui sont à distance ont du mal à suivre.|The people dialling in are struggling to follow.
+2|Levez la main dans Teams si vous voulez intervenir.|Use the raise-hand button in Teams if you want to speak.
+2|Je vois une main levée.|I can see a hand up.
+2|Je vais lire les questions du chat.|I'll read out the questions from the chat.
+2|J'enregistre la réunion, tout le monde est d'accord ?|I'm going to record this meeting. Is everyone okay with that?
+2|L'enregistrement sera disponible sur le canal du projet.|The recording will be on the project channel.
+2|Je vous propose une visio plutôt qu'un échange de mails.|Shall we jump on a call instead of going back and forth by email?
+2|On peut se faire un appel rapide ?|Can we have a quick call?
+2|Je vous appelle sur Teams dans cinq minutes.|I'll give you a call on Teams in five minutes.
+2|J'ai un souci technique, je reviens.|I'm having technical issues, back in a sec.
+2|Mon ordinateur redémarre, désolé.|My laptop is restarting, sorry.
+2|On fait une pause de cinq minutes ?|Shall we take a five-minute break?
+2|Il y a trois heures de décalage avec Perth.|Perth is three hours behind us.
+2|Quelle heure est-il chez vous ?|What time is it for you?
+2|Je sais qu'il est tard chez vous, merci d'être là.|I know it's late for you, so thanks for joining.
+2|Trouvons un créneau qui convienne aux deux fuseaux horaires.|Let's find a time that works across both time zones.
+2|Je mets à jour l'invitation avec le bon fuseau horaire.|I'll update the invite with the right time zone.
+2|Il vaut mieux qu'on se parle de vive voix.|It's probably better if we talk this through.
+2|Vous préférez qu'on se voie sur place ou à distance ?|Would you prefer to meet in person or online?
+2|Je vous rappelle en fin de journée pour faire le point.|I'll give you a call at the end of the day to catch up.
+2|Je vous laisse, j'ai un autre appel.|I'll let you go, I've got another call.
+2|Merci, bonne fin de journée à vous aussi.|Thanks, you too. Have a good one.
+3|Avant de commencer, est-ce que tout le monde voit bien la présentation ?|Before we kick off, can everyone see the slides okay?
+3|Je vais faire court, je sais que vous avez une autre réunion après.|I'll keep it short because I know you've got another meeting after this.
+3|La connexion est instable, je vous propose de continuer par téléphone.|The connection's patchy, so let's switch to a phone call.
+3|Pour ceux qui nous rejoignent, nous en sommes au point trois de l'ordre du jour.|For those just joining, we're up to item three on the agenda.
+3|Je vais résumer pour ceux qui viennent de se connecter.|Let me recap for anyone who's just joined.
+3|Si vous perdez la connexion, je vous enverrai le compte rendu.|If you drop out, I'll send you the notes.
+3|Je ne voudrais pas que les participants à distance se sentent exclus.|I don't want the people online to feel left out.
+3|Je propose qu'on garde les caméras allumées pour cet échange, c'est important.|I'd suggest we keep cameras on for this one, as it's an important conversation.
+3|Désolé de vous interrompre, mais on ne vous entend plus.|Sorry to interrupt, but we've lost your audio.
+3|Je préfère vous appeler plutôt que d'écrire, c'est un sujet sensible.|I'd rather call than put it in writing, as it's a sensitive topic.
+3|Je vous rappelle dès que j'ai une réponse de la direction.|I'll call you back as soon as I've heard from the executive.
+3|Vous avez deux minutes pour un point rapide sur la recette ?|Have you got two minutes for a quick update on testing?
+3|Je vous appelle pour vous prévenir avant que l'information ne circule.|I'm calling to give you a heads-up before the news gets around.|"Heads-up" = prévenir en avance.

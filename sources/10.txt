@@ -1,0 +1,85 @@
+# Budget & finances publiques
+1|Quel est le budget ?|What's the budget?
+1|Le budget est de deux millions de dollars.|The budget is two million dollars.
+1|On est dans le budget.|We're within budget.
+1|On dépasse le budget.|We're over budget.
+1|On est en dessous du budget.|We're under budget.
+1|Combien ça coûte ?|How much does it cost?
+1|C'est trop cher.|It's too expensive.
+1|C'est moins cher que prévu.|It's cheaper than expected.
+1|On n'a pas le budget.|We don't have the budget.
+1|Qui paie ?|Who's paying for it?
+1|Le budget a été validé.|The budget's been approved.
+1|On attend la validation du budget.|We're waiting for budget approval.
+1|Voici le suivi budgétaire.|Here's the budget tracking.
+1|On a dépensé la moitié du budget.|We've spent half the budget.
+1|Il reste trois cent mille dollars.|There's three hundred thousand dollars left.
+1|C'est un coût unique.|It's a one-off cost.
+1|C'est un coût annuel.|It's an annual cost.
+1|Le prix comprend la maintenance.|The price includes maintenance.
+1|Le prix ne comprend pas la formation.|The price doesn't include training.
+2|Nous dépassons le budget de vingt pour cent.|We're twenty percent over budget.
+2|Le dépassement vient des jours supplémentaires du prestataire.|The overrun comes from the contractor's extra days.
+2|Nous avons besoin d'un budget supplémentaire.|We need additional funding.
+2|On peut réduire les coûts en reportant la phase deux.|We can cut costs by deferring phase two.
+2|C'est un coût ponctuel, pas récurrent.|It's a one-off cost, not an ongoing one.
+2|Le budget a été validé en comité de pilotage.|The budget was approved by the steering committee.
+2|Il faut distinguer les dépenses d'investissement et de fonctionnement.|We need to separate capital and operating expenditure.|"Capex" et "opex" sont très utilisés à l'oral.
+2|C'est du capex ou de l'opex ?|Is that capex or opex?
+2|Le budget de fonctionnement n'est pas prévu après le projet.|The operating budget hasn't been allocated beyond the project.
+2|Qui financera la maintenance après la mise en production ?|Who's going to fund ongoing support after go-live?
+2|Le coût total de possession est plus élevé que prévu.|The total cost of ownership is higher than expected.
+2|Les licences représentent quarante pour cent du coût.|Licences make up forty percent of the cost.|"Licence" (nom) en orthographe AU/NZ, "license" (verbe).
+2|On paie les licences par utilisateur et par mois.|We pay for licences per user per month.
+2|Le coût du cloud augmente avec l'usage.|Cloud costs go up with usage.
+2|On doit présenter un dossier d'investissement.|We need to put together a business case.
+2|Le dossier d'investissement doit être validé par le Trésor.|The business case has to be approved by Treasury.
+2|Le financement est prévu dans le budget de l'an prochain.|The funding is included in next year's budget.
+2|Le budget est annuel, on ne peut pas reporter les crédits.|The budget is annual, so we can't carry funds over.
+2|Il faut dépenser ces crédits avant le 30 juin.|We have to spend this money before 30 June.
+2|On risque de perdre les crédits non dépensés.|We could lose any unspent funds.
+2|On a une provision pour imprévus de dix pour cent.|We've got a ten percent contingency.
+2|On a utilisé une partie de la provision.|We've drawn down part of the contingency.
+2|Les dépenses sont conformes aux prévisions.|Spending is in line with forecast.
+2|Les prévisions de fin de projet ont été revues à la hausse.|The forecast at completion has been revised upwards.
+2|L'écart s'explique par le retard du fournisseur.|The variance is explained by the vendor delay.
+2|Il faut un bon de commande avant de commencer.|We need a purchase order before we can start.
+2|La facture a été envoyée au service financier.|The invoice has been sent to Finance.
+2|La facture n'a pas encore été payée.|The invoice hasn't been paid yet.
+2|Le délai de paiement est de trente jours.|The payment terms are thirty days.
+2|Le paiement est lié aux livrables.|Payment is tied to the deliverables.
+2|On ne paie qu'à la validation du jalon.|We only pay once the milestone has been signed off.
+2|Le taux journalier du consultant est de mille deux cents dollars.|The consultant's day rate is twelve hundred dollars.
+2|Les prix sont hors taxes.|Prices exclude GST.|GST = taxe sur les biens et services en Australie et en NZ.
+2|Les prix incluent la TVA.|Prices include GST.
+2|On a obtenu une remise de quinze pour cent.|We've negotiated a fifteen percent discount.
+2|Quel est le retour sur investissement ?|What's the return on investment?
+2|Les bénéfices attendus doivent être mesurables.|The expected benefits need to be measurable.
+2|Le projet doit générer des économies dès la deuxième année.|The project should deliver savings from year two.
+2|On a un plan de réalisation des bénéfices.|We have a benefits realisation plan.
+3|Le dépassement est réel, mais il est compensé par des économies sur la phase suivante.|The overrun is real, but it's offset by savings in the next phase.
+3|Je préfère demander une rallonge maintenant plutôt que de dégrader la qualité.|I'd rather ask for extra funding now than cut corners on quality.
+3|On peut tenir le budget en réduisant le périmètre, mais cela réduira aussi les bénéfices.|We can stay within budget by cutting scope, but that will also reduce the benefits.
+3|Le budget initial a été calculé sur des hypothèses qui ne tiennent plus.|The original budget was based on assumptions that no longer hold.
+3|Le budget a été fixé avant la phase de cadrage, il était donc très approximatif.|The budget was set before discovery, so it was only a rough estimate.
+3|Notre estimation avait une marge d'erreur de plus ou moins trente pour cent.|Our estimate had a margin of error of plus or minus thirty percent.
+3|Les coûts cachés de la migration n'avaient pas été pris en compte.|The hidden costs of the migration weren't factored in.
+3|On doit justifier chaque dollar dépensé, c'est de l'argent public.|We have to justify every dollar we spend. It's taxpayers' money.
+3|Le projet doit démontrer un bon usage des fonds publics.|The project has to demonstrate value for money.|"Value for money" est un critère central des achats publics en AU/NZ.
+3|L'auditeur va examiner l'utilisation des fonds.|The auditor will be looking at how the funds were spent.
+3|Le financement est lié à une annonce du ministre, il est donc politiquement sensible.|The funding is linked to a ministerial announcement, so it's politically sensitive.
+3|Le financement n'est garanti que pour deux ans, ce qui pose la question de la pérennité.|Funding's only guaranteed for two years, which raises questions about sustainability.
+3|Il faut prévoir le budget de fonctionnement dès maintenant, sinon le système ne sera pas maintenu.|We need to plan the operating budget now, or the system won't be maintained.
+3|Je recommande de financer le projet par tranches, conditionnées aux résultats.|I recommend funding the project in tranches, tied to results.
+3|La prochaine tranche de financement dépend de la réussite du pilote.|The next tranche of funding depends on the pilot being successful.
+3|Le coût de ne rien faire est plus élevé que le coût du projet.|The cost of doing nothing is higher than the cost of the project.
+3|Le système actuel coûte de plus en plus cher à maintenir.|The current system is getting more and more expensive to maintain.
+3|Le dépassement est de cent cinquante mille dollars, soit six pour cent du budget total.|The overrun is a hundred and fifty thousand dollars, which is six percent of the total budget.
+3|Ce dépassement reste dans la tolérance validée par le comité.|This overrun is still within the tolerance agreed by the committee.
+3|Au-delà de dix pour cent d'écart, je dois remonter au comité.|If the variance goes beyond ten percent, I have to escalate to the committee.
+3|On a identifié trois leviers pour revenir dans le budget.|We've identified three ways to bring the project back within budget.
+3|Les économies annoncées doivent être réalistes, sinon elles nous seront reprochées plus tard.|The savings we announce need to be realistic, or they'll come back to bite us.
+3|Je vous propose un tableau qui compare le coût de chaque option sur cinq ans.|I'll share a table comparing the cost of each option over five years.
+3|Le budget ne couvre pas la conduite du changement, ce qui est une erreur.|The budget doesn't cover change management, which is a mistake.
+3|On ne peut pas engager de dépense sans délégation financière.|We can't commit any spending without the right financial delegation.|"Financial delegation" = pouvoir d'engager une dépense.
+3|Ce montant dépasse ma délégation, je dois le faire valider par la directrice.|This amount is above my delegation, so I need the director to approve it.

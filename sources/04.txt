@@ -1,0 +1,85 @@
+# Stand-up & statut
+1|Hier, j'ai travaillé sur le plan de tests.|Yesterday I worked on the test plan.
+1|Aujourd'hui, je vais finir la documentation.|Today I'm going to finish the documentation.
+1|Je n'ai pas de blocage.|I don't have any blockers.
+1|J'ai un blocage.|I've got a blocker.
+1|Je suis bloqué par l'équipe réseau.|I'm blocked by the network team.
+1|J'attends une réponse du métier.|I'm waiting on a response from the business.
+1|J'attends les accès.|I'm still waiting for access.
+1|C'est terminé.|It's done.
+1|C'est presque fini.|It's nearly done.
+1|C'est en cours.|It's in progress.
+1|Je n'ai pas encore commencé.|I haven't started yet.
+1|Je commence demain.|I'll start tomorrow.
+1|J'ai fini la tâche hier.|I finished the task yesterday.
+1|Je suis à 80 %.|I'm about 80% there.
+1|Ça avance bien.|It's going well.
+1|Ça avance lentement.|It's going slowly.
+1|On est dans les temps.|We're on track.
+1|On est en retard.|We're behind schedule.
+1|On est en avance.|We're ahead of schedule.
+1|J'ai besoin d'aide sur ce sujet.|I need some help with this.
+1|Qui peut m'aider ?|Who can help me with this?
+1|Je peux t'aider après la réunion.|I can help you after the meeting.
+1|J'ai corrigé le bug.|I've fixed the bug.
+1|J'ai testé la nouvelle version.|I've tested the new version.
+1|J'ai mis à jour le ticket.|I've updated the ticket.
+1|J'ai fermé le ticket.|I've closed the ticket.
+1|J'ai rencontré le métier hier.|I met with the business yesterday.
+1|J'ai une réunion avec le fournisseur cet après-midi.|I've got a meeting with the vendor this afternoon.
+1|Rien de nouveau de mon côté.|Nothing new from me.
+1|Même chose qu'hier.|Same as yesterday.
+1|À toi.|Over to you.
+1|Qui veut commencer ?|Who wants to go first?
+1|C'est mon tour ?|Is it my turn?
+1|Le stand-up est à 9 h 15.|Stand-up is at 9:15.
+2|Je suis toujours sur la même tâche qu'hier.|I'm still working on the same task as yesterday.
+2|Ça a pris plus de temps que prévu.|It took longer than expected.
+2|J'ai sous-estimé la complexité.|I underestimated the complexity.
+2|J'ai découvert un problème en testant.|I found an issue while testing.
+2|J'ai besoin de dix minutes avec toi après le stand-up.|I need ten minutes with you after stand-up.
+2|On en parle après, pour ne pas rallonger le stand-up.|Let's take that offline so we don't drag out the stand-up.
+2|Je dois relancer l'équipe sécurité.|I need to chase the security team.|"Chase" = relancer quelqu'un, très courant en AU/NZ et UK.
+2|J'ai relancé le fournisseur deux fois, sans réponse.|I've chased the vendor twice with no response.
+2|Le blocage d'hier est levé.|Yesterday's blocker has been cleared.
+2|Je vais pouvoir avancer sur la suite.|I can now move on to the next piece.
+2|Je prends le ticket suivant dans la colonne "à faire".|I'll pick up the next ticket from the to-do column.
+2|Je mets ce ticket en attente.|I'm putting this ticket on hold.
+2|Je déplace ce ticket en "terminé".|I'm moving this ticket to done.
+2|Ce ticket n'est pas prêt, il manque des critères d'acceptation.|This ticket isn't ready, it's missing acceptance criteria.
+2|Je travaille en binôme avec Tom sur ce sujet.|I'm pairing with Tom on this.
+2|J'ai fait une revue de code ce matin.|I did a code review this morning.
+2|La revue de code est en attente.|The code review is pending.
+2|J'ai déployé en environnement de test.|I've deployed to the test environment.
+2|L'environnement de test est indisponible depuis ce matin.|The test environment has been down since this morning.
+2|Je suis en attente d'une décision du comité.|I'm waiting on a decision from the steering committee.
+2|Je suis sur la préparation du comité de jeudi.|I'm preparing for Thursday's steering committee.
+2|J'ai finalisé le rapport d'avancement.|I've finalised the status report.|Orthographe AU/NZ : finalise, organise, prioritise.
+2|J'ai mis à jour le planning.|I've updated the schedule.
+2|J'ai mis à jour le registre des risques.|I've updated the risk register.
+2|Je serai absent cet après-midi, Sarah me remplace.|I'm out this afternoon, Sarah's covering for me.
+2|Je n'ai rien de bloquant, mais un point de vigilance.|Nothing blocking, but there's one thing to keep an eye on.
+2|Je risque de ne pas finir avant la fin du sprint.|I might not finish this before the end of the sprint.
+2|On peut découper la tâche en deux ?|Can we split this task in two?
+2|Je pense finir d'ici demain midi.|I should be done by midday tomorrow.
+2|Le statut global du projet est vert.|The overall project status is green.
+2|On passe en orange sur le planning.|The schedule is now amber.|"Amber" plutôt que "orange" pour les statuts RAG.
+2|Le budget est au rouge.|Budget is red.
+2|On est passé du rouge à l'orange.|We've moved from red to amber.
+2|Les indicateurs sont stables cette semaine.|The indicators are stable this week.
+2|On a livré tout ce qui était prévu cette semaine.|We delivered everything we planned for this week.
+2|Deux livrables ont glissé à la semaine prochaine.|Two deliverables have slipped to next week.
+3|Pour être transparent, on a pris trois jours de retard sur l'intégration.|To be upfront, we've lost three days on the integration work.
+3|Le retard est rattrapable si on a les accès d'ici mercredi.|We can recover the delay if we get access by Wednesday.
+3|Ce n'est pas encore bloquant, mais ça le deviendra la semaine prochaine.|It's not blocking yet, but it will be by next week.
+3|Je préfère signaler ce point maintenant plutôt que d'attendre.|I'd rather flag this now than wait.|"Flag" = signaler.
+3|Je n'ai pas de visibilité sur la date de livraison du fournisseur.|I don't have visibility of the vendor's delivery date.
+3|Le statut est vert, avec une réserve sur les ressources.|Status is green, with a caveat around resourcing.
+3|La tendance est positive, mais on n'est pas encore sortis d'affaire.|The trend is positive, but we're not out of the woods yet.
+3|On a absorbé le retard grâce à des heures supplémentaires, ce qui n'est pas tenable.|We absorbed the delay through overtime, which isn't sustainable.
+3|Je propose qu'on revoie le statut à orange par prudence.|I suggest we move the status to amber to be on the safe side.
+3|J'aurai une vision plus claire après la réunion avec l'architecte.|I'll have a clearer picture after the meeting with the architect.
+3|Le blocage dépend d'une décision qui n'est pas de notre ressort.|The blocker depends on a decision that's outside our control.
+3|J'ai besoin que quelqu'un débloque la situation au niveau de la direction.|I need someone to unblock this at executive level.
+3|On a fait de bons progrès, même si ce n'est pas encore visible pour les utilisateurs.|We've made good progress, even if users can't see it yet.
+3|Je vous propose un statut plus détaillé par écrit après le stand-up.|I'll send a more detailed update in writing after stand-up.

@@ -1,0 +1,125 @@
+# Vocabulaire clé du chef de projet
+1|un livrable|a deliverable
+1|un jalon|a milestone
+1|un planning|a schedule
+1|une échéance|a deadline
+1|le périmètre|the scope
+1|le cahier des charges|the requirements specification
+1|une exigence|a requirement
+1|la recette|user acceptance testing (UAT)
+1|une anomalie|a defect
+1|un correctif|a fix
+1|la mise en production|go-live
+1|une mise à jour|an upgrade
+1|un déploiement|a rollout
+1|le comité de pilotage|the steering committee
+1|le sponsor|the project sponsor
+1|une partie prenante|a stakeholder
+1|un prestataire|a contractor
+1|un fournisseur|a vendor
+1|un éditeur de logiciel|a software vendor
+1|un devis|a quote
+1|une facture|an invoice
+1|un bon de commande|a purchase order
+1|un appel d'offres|a tender
+1|un avenant|a contract variation
+1|une pénalité|a penalty
+1|un compte rendu|the minutes
+1|un ordre du jour|an agenda
+1|une réunion de lancement|a kick-off meeting
+1|un point d'avancement|a status update
+1|un rapport d'avancement|a status report
+1|un tableau de bord|a dashboard
+1|un indicateur|a metric
+1|un objectif|a goal
+1|un risque|a risk
+1|un problème|an issue
+1|une hypothèse|an assumption
+1|une dépendance|a dependency
+1|un contournement|a workaround
+1|une marge|a buffer
+1|une provision pour imprévus|a contingency
+1|le chemin critique|the critical path
+1|une estimation|an estimate
+1|une charge de travail|a workload
+1|un jour-homme|a person-day
+1|un équivalent temps plein|a full-time equivalent (FTE)
+1|un référent métier|a business lead
+1|un utilisateur clé|a key user
+1|un usager|a customer
+1|un agent public|a public servant
+1|le ministère|the department
+1|une agence publique|a government agency
+1|un ministre|a Minister
+1|le cabinet du ministre|the Minister's office
+1|une note d'information|a briefing note
+1|un arbitrage|a trade-off decision
+1|une validation|a sign-off
+1|une demande de changement|a change request
+1|une passation|a handover
+1|une astreinte|an on-call roster
+1|un environnement de test|a test environment
+1|la production|production
+1|une sauvegarde|a backup
+1|une panne|an outage
+1|un incident|an incident
+1|un ticket|a ticket
+1|le centre de services|the service desk
+1|une formation|a training session
+1|un atelier|a workshop
+1|une maquette|a mock-up
+1|un prototype|a prototype
+1|un pilote|a pilot
+1|un retour d'expérience|a lessons-learned review
+1|la conduite du changement|change management
+1|un référent changement|a change champion
+2|lancer un projet|to kick off a project
+2|piloter un projet|to run a project
+2|clôturer un projet|to close a project
+2|tenir une date|to meet a deadline
+2|rater une échéance|to miss a deadline
+2|décaler une date|to push back a date
+2|avancer une date|to bring a date forward
+2|valider un document|to sign off a document
+2|relire un document|to review a document
+2|remonter un problème|to escalate an issue
+2|signaler un risque|to flag a risk
+2|réduire un risque|to mitigate a risk
+2|lever un blocage|to clear a blocker
+2|relancer quelqu'un|to chase someone up
+2|faire un point|to touch base
+2|faire le point sur l'avancement|to give a progress update
+2|prendre une décision|to make a decision
+2|trancher|to make a call
+2|arbitrer|to weigh up the options
+2|prioriser|to prioritise
+2|découper une tâche|to break down a task
+2|estimer une charge|to estimate the effort
+2|affecter une ressource|to assign a resource
+2|déléguer une tâche|to delegate a task
+2|livrer un lot|to deliver a release
+2|basculer vers le nouveau système|to cut over to the new system
+2|revenir en arrière|to roll back
+2|mettre en place un processus|to put a process in place
+2|lancer un appel d'offres|to go to tender
+2|négocier un contrat|to negotiate a contract
+2|résilier un contrat|to terminate a contract
+2|engager une dépense|to commit funds
+2|dépasser le budget|to go over budget
+2|rester dans le budget|to stay within budget
+2|faire valider le budget|to get budget approval
+2|animer un atelier|to run a workshop
+2|recueillir le besoin|to gather requirements
+2|figer le périmètre|to lock down the scope
+2|tester une hypothèse|to test an assumption
+2|former les utilisateurs|to train the users
+2|accompagner le changement|to support people through the change
+2|rendre compte au sponsor|to report to the sponsor
+2|préparer le comité|to prepare for the steering committee
+2|rédiger une note|to draft a paper
+2|tenir le registre des risques|to keep the risk register up to date
+2|mettre à jour le planning|to update the schedule
+2|suivre l'avancement|to track progress
+2|tirer les leçons|to capture the lessons learned
+2|monter en compétence|to upskill
+2|reprendre un projet|to take over a project

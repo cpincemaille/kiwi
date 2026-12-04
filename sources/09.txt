@@ -1,0 +1,99 @@
+# Risques & problèmes
+1|Il y a un risque.|There's a risk.
+1|C'est un risque important.|It's a major risk.
+1|C'est un petit risque.|It's a minor risk.
+1|Quel est le risque ?|What's the risk?
+1|Quel est l'impact ?|What's the impact?
+1|Quelle est la probabilité ?|What's the likelihood?
+1|Le risque est faible.|The risk is low.
+1|Le risque est élevé.|The risk is high.
+1|On a un problème.|We've got an issue.
+1|C'est un problème sérieux.|It's a serious issue.
+1|On a trouvé une solution.|We've found a solution.
+1|On cherche une solution.|We're working on a solution.
+1|Qui est responsable ?|Who's responsible?
+1|Qui s'en occupe ?|Who's dealing with it?
+1|Le problème est résolu.|The issue has been resolved.
+1|Le problème n'est pas encore résolu.|The issue hasn't been resolved yet.
+1|On suit ce risque chaque semaine.|We track this risk every week.
+1|J'ai ajouté le risque au registre.|I've added the risk to the register.
+1|C'est sous contrôle.|It's under control.
+1|Ce n'est pas sous contrôle.|It's not under control.
+1|Il faut agir vite.|We need to act quickly.
+1|On a un plan B.|We've got a plan B.
+1|On n'a pas de plan B.|We don't have a backup plan.
+2|Il y a un risque que le fournisseur ne livre pas à temps.|There's a risk the vendor won't deliver on time.
+2|Si l'équipe sécurité ne valide pas, on ne pourra pas déployer.|If the security team doesn't sign off, we won't be able to deploy.
+2|La probabilité est faible mais l'impact est fort.|The likelihood is low, but the impact is high.
+2|On a une solution de contournement.|We have a workaround.
+2|La solution de contournement est temporaire.|The workaround is only temporary.
+2|Il faut remonter ce problème au sponsor.|We need to escalate this issue to the sponsor.
+2|Qui porte cette action ?|Who owns this action?
+2|Le propriétaire du risque est le directeur métier.|The risk owner is the business director.
+2|On surveille ça de près.|We're keeping a close eye on it.
+2|Le risque s'est concrétisé.|The risk has materialised.
+2|Le risque est devenu un problème.|The risk has turned into an issue.
+2|Quelle est la cause du problème ?|What's the root cause?
+2|On n'a pas encore identifié la cause.|We haven't identified the root cause yet.
+2|On a mis en place des mesures pour réduire le risque.|We've put measures in place to mitigate the risk.
+2|Le plan de réduction du risque est en cours.|The mitigation plan is under way.
+2|On accepte ce risque.|We're accepting this risk.
+2|On transfère le risque au fournisseur par le contrat.|We're transferring the risk to the vendor through the contract.
+2|On évite le risque en changeant d'approche.|We're avoiding the risk by changing our approach.
+2|On tient un registre RAID.|We keep a RAID log.|RAID = Risks, Assumptions, Issues, Dependencies.
+2|C'est une hypothèse, pas une certitude.|It's an assumption, not a certainty.
+2|Cette hypothèse s'est révélée fausse.|That assumption turned out to be wrong.
+2|On dépend d'un autre projet pour avancer.|We're dependent on another project to move forward.
+2|Cette dépendance est critique.|This dependency is critical.
+2|On revoit les risques chaque semaine en équipe.|We review the risks as a team every week.
+2|Le risque est noté rouge dans le registre.|The risk is rated red in the register.
+2|J'ai baissé la note du risque.|I've downgraded the risk rating.
+2|J'ai augmenté la note du risque.|I've raised the risk rating.
+2|On a perdu une personne clé.|We've lost a key person.
+2|Une seule personne connaît ce système.|Only one person knows this system.|On parle de "key person risk".
+2|Si elle part, on perd toute la connaissance.|If she leaves, we lose all that knowledge.
+2|Il faut documenter et partager la connaissance.|We need to document and share that knowledge.
+2|Le système actuel est en fin de vie.|The current system is end-of-life.
+2|Le support de l'éditeur s'arrête en décembre.|Vendor support ends in December.
+2|Il y a un risque de fuite de données.|There's a risk of a data breach.
+2|On n'a pas assez de testeurs.|We don't have enough testers.
+2|Le budget pourrait ne pas suffire.|The budget might not be enough.
+2|Les utilisateurs pourraient rejeter le nouveau système.|The users might reject the new system.
+2|Le changement de gouvernement pourrait remettre en cause le projet.|A change of government could put the project at risk.
+2|Les élections approchent, les décisions risquent d'être gelées.|The election's coming up, so decisions may be put on hold.|Période électorale = "caretaker period" en AU/NZ.
+2|Pendant la période de réserve électorale, on ne peut pas lancer de nouvelles initiatives.|During the caretaker period, we can't start any new initiatives.
+2|On a besoin d'une décision avant vendredi, sinon le risque se concrétise.|We need a decision before Friday, or the risk will materialise.
+2|Ce problème bloque trois équipes.|This issue is blocking three teams.
+2|J'ai ouvert un ticket prioritaire.|I've raised a high-priority ticket.
+2|Le problème réapparaît régulièrement.|The issue keeps coming back.
+2|On a appliqué un correctif, on surveille.|We've applied a fix and we're monitoring it.
+3|Je préfère vous alerter maintenant, même si le risque est encore incertain.|I'd rather raise this with you now, even though the risk is still uncertain.
+3|Ce n'est pas encore un problème, mais tous les signaux sont à l'orange.|It's not an issue yet, but all the warning signs are there.
+3|Si on ne fait rien, le risque se concrétisera d'ici un mois.|If we do nothing, the risk will materialise within a month.
+3|Ce risque est hors de notre contrôle, il doit être porté au niveau du programme.|This risk is outside our control and needs to be owned at program level.
+3|Je propose qu'on escalade ce risque au comité de pilotage.|I suggest we escalate this risk to the steering committee.
+3|On a un plan de réduction, mais il a un coût.|We have a mitigation plan, but it comes at a cost.
+3|Le coût de la réduction du risque est inférieur au coût de son impact.|The cost of mitigating the risk is lower than the cost of it happening.
+3|Je vous demande de valider formellement l'acceptation de ce risque.|I'm asking you to formally accept this risk.
+3|Le registre des risques n'est utile que s'il conduit à des actions.|The risk register's only useful if it leads to action.
+3|Beaucoup de risques du registre sont en fait des problèmes déjà présents.|A lot of the risks in the register are actually existing issues.
+3|On a sous-estimé l'impact de cette dépendance sur le planning.|We underestimated how much this dependency would affect the schedule.
+3|Le problème est symptomatique d'un manque de coordination entre les équipes.|The issue points to a wider lack of coordination between teams.
+3|Plutôt que de chercher un coupable, cherchons la cause.|Rather than looking for someone to blame, let's find the cause.
+3|Ce problème a une dimension politique qu'on ne peut pas ignorer.|This issue has a political dimension we can't ignore.
+3|Une fuite dans la presse aurait un impact sur la réputation du ministère.|If this got into the media, it would damage the department's reputation.
+3|Le risque réputationnel est plus important que le risque financier.|The reputational risk is bigger than the financial risk.
+3|Il faut informer le cabinet du ministre avant qu'il ne l'apprenne par d'autres canaux.|We need to brief the Minister's office before they hear about it some other way.
+3|Je vous propose trois options, avec leurs risques respectifs.|I'll walk you through three options and the risks for each.
+3|Aucune des options n'est sans risque, mais la deuxième est la plus maîtrisable.|None of the options is risk-free, but option two is the most manageable.
+3|On peut réduire la probabilité, mais pas l'impact.|We can reduce the likelihood, but not the impact.
+3|Le risque résiduel reste acceptable.|The residual risk is still within tolerance.
+3|Ce niveau de risque dépasse l'appétence au risque de l'organisation.|This level of risk is outside the organisation's risk appetite.
+3|On a besoin d'un plan de continuité au cas où le système tomberait pendant la bascule.|We need a contingency plan in case the system goes down during cutover.
+3|Je ne veux pas créer d'inquiétude inutile, mais il faut regarder ce point sérieusement.|I don't want to cause unnecessary alarm, but we need to look at this seriously.
+3|Le problème a été contenu, mais la cause n'est pas encore traitée.|The issue has been contained, but the root cause hasn't been fixed yet.
+3|Le comité devra arbitrer entre le risque sur la date et le risque sur la qualité.|The committee will need to choose between a risk to the date and a risk to quality.
+3|Je mettrai à jour l'évaluation des risques après l'audit de sécurité.|I'll update the risk assessment after the security audit.
+3|On a tiré les leçons de l'incident pour éviter qu'il se reproduise.|We've learned from the incident to stop it happening again.
+3|Une analyse post-incident sera présentée au prochain comité.|A post-incident review will be presented at the next committee meeting.
+3|Le risque n'a pas été correctement évalué au lancement du projet.|The risk wasn't properly assessed when the project started.

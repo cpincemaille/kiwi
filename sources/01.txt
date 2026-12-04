@@ -1,0 +1,154 @@
+# Bases du quotidien pro
+1|Bonjour, je m'appelle Paul, je suis chef de projet.|Hi, I'm Paul. I'm the project manager.
+1|Je travaille à la direction du numérique.|I work in the Digital Services division.
+1|Je suis en charge du projet de migration.|I'm in charge of the migration project.
+1|Ravi de vous rencontrer.|Nice to meet you.
+1|Ravi de vous rencontrer enfin en personne.|Great to finally meet you in person.
+1|Comment allez-vous ?|How are you going?|Tournure très australienne pour "How are you?".
+1|Très bien, merci. Et vous ?|Good, thanks. And you?
+1|Merci pour votre aide.|Thanks for your help.
+1|Merci beaucoup, c'est très gentil.|Thanks heaps, that's really kind.|"Thanks heaps" est très courant en Australie et en NZ.
+1|De rien.|No worries.|Réponse standard en AU/NZ à "thank you".
+1|Pas de problème.|No problem at all.
+1|Désolé pour le retard.|Sorry I'm late.
+1|Désolé, je ne vous avais pas vu.|Sorry, I didn't see you there.
+1|Excusez-moi, avez-vous une minute ?|Sorry, have you got a minute?
+1|Je peux vous poser une question ?|Can I ask you a question?
+1|Pouvez-vous m'aider ?|Could you give me a hand?
+1|Je vous écoute.|I'm listening.
+1|Bien sûr.|Of course.
+1|Avec plaisir.|Happy to.
+1|Je m'en occupe.|I'll take care of it.
+1|C'est noté.|Noted.
+1|D'accord, ça marche.|Okay, sounds good.
+1|Parfait, merci.|Perfect, thank you.
+1|Je ne suis pas sûr.|I'm not sure.
+1|Je vais vérifier.|I'll check.
+1|Je vérifie et je vous redis.|I'll check and let you know.
+1|Je vous tiens au courant.|I'll keep you posted.
+1|Je vous envoie ça tout de suite.|I'll send it to you straight away.|"Straight away" est plus courant que "right away" en AU/NZ.
+1|Je suis au bureau jusqu'à 17 h.|I'm in the office until 5 pm.
+1|Je suis en télétravail aujourd'hui.|I'm working from home today.
+1|Je suis en congé la semaine prochaine.|I'm on leave next week.|"Leave" plutôt que "vacation" en AU/NZ.
+1|Je suis en arrêt maladie.|I'm on sick leave.
+1|Je serai absent demain matin.|I'll be out tomorrow morning.
+1|Je reviens dans cinq minutes.|I'll be back in five minutes.
+1|Je dois partir, j'ai une autre réunion.|I have to go, I've got another meeting.
+1|On se voit demain.|See you tomorrow.
+1|Bonne fin de journée.|Have a good afternoon.
+1|Bon week-end !|Have a good weekend!
+1|À plus tard.|Catch you later.
+1|Je suis nouveau dans l'équipe.|I'm new to the team.
+1|C'est ma première semaine.|It's my first week.
+1|Qui est le responsable de ce dossier ?|Who's looking after this?
+1|À qui dois-je m'adresser ?|Who should I talk to?
+1|Où se trouve la salle de réunion ?|Where's the meeting room?
+1|J'ai réservé une salle pour 14 h.|I've booked a room for 2 pm.
+1|Le lien Teams est dans l'invitation.|The Teams link is in the invite.
+1|Je vous ai envoyé une invitation.|I've sent you an invite.
+1|Vous avez reçu mon mail ?|Did you get my email?
+1|Je n'ai pas encore reçu le document.|I haven't received the document yet.
+1|Pouvez-vous me le renvoyer ?|Could you resend it?
+1|Je vous mets en copie.|I'll copy you in.
+1|Je transfère votre message à mon collègue.|I'll forward your message to my colleague.
+1|Quel est votre numéro de téléphone ?|What's your phone number?
+1|Quelle est votre adresse mail ?|What's your email address?
+1|Pouvez-vous l'épeler ?|Could you spell that for me?
+1|Je ne connais pas encore bien les outils.|I'm still getting used to the tools.
+1|Je n'ai pas encore accès au système.|I don't have access to the system yet.
+1|Mon compte est bloqué.|My account is locked.
+1|J'ai besoin d'un accès à ce dossier partagé.|I need access to this shared folder.
+1|Je vais prendre un café, tu en veux un ?|I'm grabbing a coffee, do you want one?
+1|Je déjeune à midi et demi.|I'm having lunch at half past twelve.
+1|Je suis occupé pour l'instant.|I'm busy at the moment.
+1|Je suis à vous dans deux minutes.|I'll be with you in two minutes.
+1|Ce n'est pas urgent.|It's not urgent.
+1|C'est assez urgent.|It's fairly urgent.
+1|Pouvez-vous me le faire pour vendredi ?|Could you have it done by Friday?
+1|Bien reçu, merci.|Got it, thanks.
+1|C'est clair pour moi.|That's clear to me.
+1|Ce n'est pas clair pour moi.|I'm not clear on that.
+1|Je suis d'accord.|I agree.
+1|Je ne suis pas d'accord.|I disagree.
+1|Je pense que oui.|I think so.
+1|Je ne pense pas.|I don't think so.
+1|Ça dépend.|It depends.
+1|Peut-être.|Maybe.
+1|Bonne idée.|Good idea.
+1|Je vous remercie pour votre patience.|Thanks for your patience.
+1|Je m'excuse pour la confusion.|Sorry for the confusion.
+1|C'est de ma faute.|That's my mistake.
+1|Je corrige ça tout de suite.|I'll fix that straight away.
+2|Je fais le point avec vous en fin de semaine.|I'll touch base with you at the end of the week.
+2|Je vous propose qu'on se cale un créneau.|Shall we lock in a time?
+2|Quelles sont vos disponibilités cette semaine ?|What does your availability look like this week?
+2|Mardi après-midi me conviendrait.|Tuesday afternoon would suit me.
+2|Je ne suis pas disponible jeudi, désolé.|I'm not available on Thursday, sorry.
+2|Pouvons-nous décaler la réunion d'une heure ?|Could we push the meeting back an hour?
+2|Pouvons-nous avancer la réunion à 10 h ?|Could we bring the meeting forward to 10 am?
+2|Je dois annuler notre point de demain.|I need to cancel our catch-up tomorrow.
+2|Je vous ai partagé le document sur SharePoint.|I've shared the document with you on SharePoint.
+2|La dernière version est sur le Teams du projet.|The latest version is on the project Teams site.
+2|Je vous envoie le lien dans le chat.|I'll drop the link in the chat.
+2|Je vous fais un retour d'ici demain.|I'll get back to you with feedback by tomorrow.
+2|Je vous redis dès que j'ai l'information.|I'll let you know as soon as I hear anything.
+2|Je n'ai pas eu le temps de regarder.|I haven't had a chance to look at it.
+2|Je regarde ça dans la journée.|I'll look at it today.
+2|C'est sur ma liste.|It's on my list.
+2|Je suis débordé en ce moment.|I'm flat out at the moment.|"Flat out" = débordé, très courant en AU/NZ.
+2|Je travaille sur plusieurs projets en parallèle.|I'm juggling several projects at the same time.
+2|J'ai une réunion qui a débordé.|My previous meeting ran over.
+2|Je risque d'arriver avec cinq minutes de retard.|I might be running five minutes late.
+2|Commencez sans moi.|Go ahead and start without me.
+2|Je rejoins la réunion dans un instant.|I'll join the meeting in a moment.
+2|Pouvez-vous me rappeler votre rôle sur le projet ?|Sorry, could you remind me of your role on the project?
+2|Je ne crois pas que nous ayons été présentés.|I don't think we've met.
+2|Je vous présente Sarah, notre analyste métier.|Let me introduce Sarah, our business analyst.
+2|Sarah, voici Tom, qui gère l'infrastructure.|Sarah, this is Tom. He looks after the infrastructure.
+2|Je reprends le projet de mon collègue.|I'm taking over the project from my colleague.
+2|Je suis votre point de contact pour ce projet.|I'm your main point of contact for this project.
+2|N'hésitez pas à me contacter si besoin.|Feel free to reach out if you need anything.
+2|Je suis joignable sur Teams toute la journée.|You can reach me on Teams all day.
+2|Mon bureau est au troisième étage.|My desk is on level three.|"Level" est courant pour les étages en AU/NZ.
+2|Je travaille ici depuis deux ans.|I've been working here for two years.
+2|Avant, je travaillais dans un ministère.|I used to work in a government department.
+2|J'ai surtout travaillé en français jusqu'ici.|I've mainly worked in French up to now.
+2|Mon anglais n'est pas parfait, merci de votre patience.|My English isn't perfect, so thanks for bearing with me.
+2|N'hésitez pas à me corriger.|Feel free to correct me.
+2|Pouvez-vous parler un peu plus lentement ?|Would you mind speaking a bit more slowly?
+2|Je préfère confirmer par écrit.|I'd rather confirm that in writing.
+2|Je vous envoie un récapitulatif par mail.|I'll send you a quick summary by email.
+2|Je n'ai rien à ajouter.|I've got nothing to add.
+2|Ça me va.|That works for me.
+2|Ça ne me convient pas vraiment.|That doesn't really work for me.
+2|Je vous laisse décider.|I'll leave it up to you.
+2|C'est vous qui voyez.|It's your call.
+2|Faisons comme ça.|Let's go with that.
+2|Je reviens vers vous si j'ai des questions.|I'll come back to you if I have any questions.
+2|Est-ce que je peux vous rappeler plus tard ?|Can I call you back later?
+2|Je vous rappelle dans dix minutes.|I'll call you back in ten minutes.
+2|Je vous dérange ?|Is this a bad time?
+2|Merci d'avoir pris le temps.|Thanks for making the time.
+2|Merci pour votre retour rapide.|Thanks for getting back to me so quickly.
+2|Je vous remercie pour votre travail sur ce sujet.|Thanks for all your work on this.
+2|Bon travail, merci à toute l'équipe.|Great work, thanks to the whole team.
+3|Je me permets de vous relancer au sujet de ma demande.|Just following up on my request.
+3|Je ne voudrais pas vous presser, mais nous avons besoin de votre réponse avant jeudi.|I don't want to rush you, but we need your answer by Thursday.
+3|Si cela vous convient, je propose qu'on avance comme ça.|If you're comfortable with that, I suggest we go ahead on that basis.
+3|Sauf objection de votre part, je valide.|Unless you have any objections, I'll sign it off.
+3|Je reste à votre disposition pour en discuter.|I'm happy to talk it through if that helps.
+3|Je vous laisse la main sur ce point.|I'll hand this one over to you.
+3|C'est un point que je n'avais pas anticipé.|That's something I hadn't anticipated.
+3|Je n'ai pas tous les éléments pour vous répondre.|I don't have the full picture yet, so I can't give you an answer.
+3|Je préfère ne pas m'avancer sans avoir vérifié.|I'd rather not commit until I've checked.
+3|Je comprends tout à fait.|I completely understand.
+3|C'est une remarque très juste.|That's a fair point.
+3|Je prends bonne note de votre remarque.|I've taken your comment on board.|"Take on board" = prendre en compte.
+3|Je ne suis pas la bonne personne pour répondre, mais je vais trouver qui l'est.|I'm not the right person to answer that, but I'll find out who is.
+3|Je vous mets en relation avec la bonne personne.|I'll put you in touch with the right person.
+3|Merci de votre compréhension.|Thanks for understanding.
+3|Je vous prie de m'excuser pour ce contretemps.|Apologies for the inconvenience.
+3|Je tiens à vous remercier pour votre soutien.|I really appreciate your support.
+3|Je vous en suis reconnaissant.|I'm grateful for that.
+3|Nous restons dans l'attente de votre retour.|We look forward to hearing from you.
+3|J'ai bien noté votre demande, je reviens vers vous rapidement.|I've noted your request and I'll get back to you shortly.

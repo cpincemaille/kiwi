@@ -1,0 +1,74 @@
+# Présenter & convaincre
+1|Je vais vous présenter le projet.|I'm going to present the project.
+1|Je m'appelle Paul, je suis le chef de projet.|My name's Paul, and I'm the project manager.
+1|Ma présentation dure dix minutes.|My presentation is ten minutes long.
+1|J'ai trois points.|I've got three points.
+1|D'abord, le contexte.|First, the background.
+1|Ensuite, la solution.|Next, the solution.
+1|Enfin, les prochaines étapes.|Finally, the next steps.
+1|Regardez ce graphique.|Have a look at this chart.
+1|Ce chiffre est important.|This figure is important.
+1|Voici un exemple.|Here's an example.
+1|Passons à la diapositive suivante.|Let's move to the next slide.
+1|Je reviens à la diapositive précédente.|Let me go back to the previous slide.
+1|Pour conclure, nous avons besoin de votre accord.|To wrap up, we need your approval.
+1|Merci, je réponds à vos questions.|Thank you. I'm happy to take questions.
+1|C'est une très bonne question.|That's a good question.
+1|Je ne connais pas la réponse, je vais vérifier.|I don't know the answer, but I'll find out.
+2|Merci de me donner l'occasion de présenter ce projet.|Thanks for the opportunity to present this project.
+2|Je vais commencer par la conclusion, puis je détaillerai.|I'll start with the bottom line and then go into the detail.
+2|En une phrase, ce projet permet aux citoyens de faire leurs démarches en ligne en dix minutes au lieu de trois semaines.|In a nutshell, this project lets people do in ten minutes online what currently takes three weeks.
+2|Aujourd'hui, le processus est entièrement papier.|At the moment, the process is entirely paper-based.
+2|Les usagers attendent en moyenne vingt et un jours.|Customers wait twenty-one days on average.
+2|Le système actuel coûte un million de dollars par an à maintenir.|The current system costs a million dollars a year to maintain.
+2|Notre proposition est simple.|Our proposal is simple.
+2|Il y a trois bénéfices principaux.|There are three main benefits.
+2|Le premier bénéfice, c'est le gain de temps pour les usagers.|The first benefit is time saved for customers.
+2|Le deuxième, c'est la réduction des erreurs.|The second is fewer errors.
+2|Le troisième, c'est une économie de quatre cent mille dollars par an.|The third is savings of four hundred thousand dollars a year.
+2|Comme vous pouvez le voir sur ce graphique, les demandes augmentent chaque année.|As you can see from this chart, demand is going up every year.
+2|La courbe montre une nette amélioration depuis mars.|The trend shows a clear improvement since March.
+2|Ce tableau compare les trois options.|This table compares the three options.
+2|Je vais vous montrer une courte démonstration.|Let me show you a quick demo.
+2|Voici ce que l'usager voit à l'écran.|This is what the customer sees on screen.
+2|Je vais vous raconter l'histoire d'une usagère, appelons-la Mary.|Let me tell you about one of our customers. Let's call her Mary.
+2|Le pilote a été un succès.|The pilot was a success.
+2|Quatre-vingt-cinq pour cent des utilisateurs pilotes sont satisfaits.|Eighty-five percent of the pilot users are satisfied.
+2|Ce que nous vous demandons aujourd'hui, c'est de valider la phase deux.|What we're asking for today is approval for phase two.
+2|Le budget demandé est de un virgule deux million.|We're asking for one point two million.
+2|Si vous validez aujourd'hui, nous pouvons démarrer en juillet.|If you approve today, we can start in July.
+2|Je vais m'arrêter là pour laisser du temps aux questions.|I'll stop there to leave time for questions.
+2|Si je reformule votre question, vous voulez savoir si le budget est suffisant.|If I understand your question, you want to know whether the budget is enough.
+2|Je vais répondre en deux temps.|Let me answer that in two parts.
+2|Je laisse Sarah répondre, c'est son domaine.|I'll let Sarah take that one, it's her area.
+2|Je vous envoie la présentation après la réunion.|I'll send the slides around after the meeting.
+2|Les détails sont en annexe.|The detail's in the appendix.
+2|J'ai préparé un document d'une page.|I've put together a one-pager.
+2|Je n'ai que cinq minutes, je vais donc aller à l'essentiel.|I've only got five minutes, so I'll keep to the key points.
+2|Je vais faire court.|I'll keep it brief.
+3|Je voudrais commencer par un chiffre qui m'a frappé.|I'd like to start with a number that really struck me.
+3|Le statu quo n'est pas une option sans risque.|Doing nothing isn't a risk-free option.
+3|Si nous ne faisons rien, le système ne sera plus supporté dans dix-huit mois.|If we do nothing, the system will be out of support in eighteen months.
+3|Je ne vais pas vous noyer sous les détails techniques.|I won't bury you in technical detail.
+3|Ce qui compte pour vous, c'est l'impact sur les usagers et sur le budget.|What matters to you is the impact on customers and on the budget.
+3|Je comprends votre scepticisme, et c'est précisément pour ça qu'on propose un pilote.|I understand your scepticism, and that's exactly why we're proposing a pilot.
+3|On ne vous demande pas de tout engager maintenant, seulement la première étape.|We're not asking you to commit to everything now, just the first step.
+3|Le risque est maîtrisé, puisque chaque phase est conditionnée à la réussite de la précédente.|The risk is contained, because each phase depends on the success of the one before.
+3|D'autres agences l'ont fait avec succès, nous pouvons nous appuyer sur leur expérience.|Other agencies have done this successfully, so we can learn from them.
+3|Ce projet ne concerne pas la technologie, il concerne la qualité du service rendu aux citoyens.|This project isn't about technology. It's about the quality of service we give people.
+3|Je voudrais vous laisser avec une idée simple.|I'd like to leave you with one simple idea.
+3|Je ne prétends pas que ce sera facile, mais c'est faisable.|I'm not saying it'll be easy, but it's achievable.
+3|C'est une question légitime, et je préfère y répondre franchement.|That's a fair question, and I'd rather answer it honestly.
+3|Je n'ai pas le chiffre exact en tête, je vous le confirme par écrit cet après-midi.|I don't have the exact figure to hand, but I'll confirm it in writing this afternoon.
+3|Je comprends votre inquiétude, mais les données montrent une autre réalité.|I understand the concern, but the data tells a different story.
+3|Permettez-moi de revenir sur un point qui me paraît essentiel.|Let me come back to one point that I think is crucial.
+3|Si vous ne deviez retenir qu'une chose, ce serait celle-ci.|If you only remember one thing, make it this.
+3|Je vous propose de valider le principe aujourd'hui et le détail au prochain comité.|I suggest you approve the approach today and the detail at the next meeting.
+3|Je vois que le temps file, je vais aller directement aux recommandations.|I can see we're running short on time, so I'll go straight to the recommendations.
+3|Je ne suis pas sûr d'avoir bien compris la question, pouvez-vous la reformuler ?|I'm not sure I've understood the question. Could you put it another way?
+3|C'est un point que nous n'avons pas encore analysé, et je vous remercie de le soulever.|That's something we haven't looked at yet, so thanks for raising it.
+3|Mon anglais n'est pas parfait, alors n'hésitez pas à m'interrompre si quelque chose n'est pas clair.|My English isn't perfect, so please stop me if anything's unclear.
+3|Je vais prendre un exemple concret pour illustrer.|Let me use a real example to illustrate.
+3|Notre recommandation repose sur trois critères : le coût, le risque et la valeur pour les usagers.|Our recommendation is based on three criteria: cost, risk and value for customers.
+3|L'option la moins chère aujourd'hui serait la plus chère sur cinq ans.|The cheapest option today would be the most expensive over five years.
+3|Nous avons écouté les retours du dernier comité et nous avons revu notre proposition.|We've listened to the feedback from the last meeting and revised our proposal.

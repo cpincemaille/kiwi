@@ -1,0 +1,90 @@
+# Périmètre & exigences
+1|Quel est le périmètre du projet ?|What's the scope of the project?
+1|C'est dans le périmètre.|That's in scope.
+1|Ce n'est pas dans le périmètre.|That's out of scope.
+1|Quel est le besoin ?|What's the need?
+1|Quel problème voulez-vous résoudre ?|What problem are you trying to solve?
+1|Qui sont les utilisateurs ?|Who are the users?
+1|Combien d'utilisateurs ?|How many users are there?
+1|C'est obligatoire ou facultatif ?|Is that mandatory or optional?
+1|C'est une demande nouvelle.|That's a new request.
+1|C'est une exigence.|That's a requirement.
+1|Nous avons besoin des exigences par écrit.|We need the requirements in writing.
+1|Pouvez-vous me donner un exemple ?|Can you give me an example?
+1|Pouvez-vous me montrer comment vous faites aujourd'hui ?|Can you show me how you do it today?
+1|Le cahier des charges est prêt.|The requirements document is ready.
+1|Le besoin a changé.|The requirements have changed.
+1|Le besoin n'est pas clair.|The requirements aren't clear.
+1|Qui valide le besoin ?|Who signs off on the requirements?
+1|On commence par l'essentiel.|We'll start with the essentials.
+1|C'est prioritaire.|It's a priority.
+1|Ce n'est pas prioritaire.|It's not a priority.
+1|On le fera plus tard.|We'll do it later.
+1|On le garde pour la phase deux.|We'll keep that for phase two.
+1|C'est trop gros pour ce sprint.|It's too big for this sprint.
+1|Quelle est la règle de gestion ?|What's the business rule?
+1|Quelles données sont nécessaires ?|What data do you need?
+2|Toute demande d'évolution passe par le processus de gestion des changements.|Any change request has to go through change control.
+2|Merci de remplir une demande de changement.|Please fill in a change request.
+2|Si on ajoute ça, il faut enlever autre chose.|If we add this, something else has to come out.
+2|C'est un plus, pas un indispensable.|It's a nice-to-have, not a must-have.
+2|Classons les exigences avec la méthode MoSCoW.|Let's prioritise the requirements using MoSCoW.
+2|C'est un "Must have" ou un "Should have" ?|Is it a must-have or a should-have?
+2|Il faut figer le besoin.|We need to lock down the requirements.
+2|Le périmètre a beaucoup évolué depuis le lancement.|The scope has grown a lot since kick-off.
+2|On observe une dérive du périmètre.|We're seeing scope creep.
+2|Cette fonctionnalité n'était pas prévue au départ.|This feature wasn't in the original scope.
+2|Cette demande a un impact sur le budget et le planning.|This request has an impact on both budget and schedule.
+2|Avant de dire oui, je dois évaluer l'impact.|Before I say yes, I need to assess the impact.
+2|Je vous fais une analyse d'impact d'ici jeudi.|I'll get you an impact assessment by Thursday.
+2|On peut répondre à ce besoin autrement.|We could meet that need in a different way.
+2|Est-ce que c'est un besoin ou une solution ?|Is that a need or a solution?
+2|Qu'est-ce qui se passe si on ne le fait pas ?|What happens if we don't do it?
+2|Quelle valeur ça apporte aux utilisateurs ?|What value does it bring to users?
+2|Combien de personnes sont concernées ?|How many people does it affect?
+2|À quelle fréquence utilisez-vous cette fonction ?|How often do you use this function?
+2|Les exigences non fonctionnelles sont souvent oubliées.|Non-functional requirements often get overlooked.
+2|Quel temps de réponse est acceptable ?|What response time is acceptable?
+2|Le système doit être accessible 24 heures sur 24.|The system needs to be available 24/7.
+2|Le site doit respecter les normes d'accessibilité.|The website has to meet accessibility standards.
+2|L'application doit fonctionner sur mobile.|The application has to work on mobile.
+2|L'analyste métier va animer les ateliers de recueil du besoin.|The business analyst will run the requirements workshops.
+2|On organise un atelier avec les utilisateurs clés.|We're running a workshop with the key users.
+2|J'ai besoin d'un référent métier pour valider les règles.|I need a business lead to validate the rules.
+2|Les utilisateurs ne sont pas d'accord entre eux.|The users don't agree with each other.
+2|Il y a des exigences contradictoires.|There are some conflicting requirements.
+2|Je propose qu'on documente les hypothèses.|I suggest we document the assumptions.
+2|Ce point reste à préciser.|That still needs to be clarified.
+2|On a besoin de critères d'acceptation clairs.|We need clear acceptance criteria.
+2|Comment saurons-nous que c'est terminé ?|How will we know it's done?
+2|Je reformule pour être sûr d'avoir compris.|Let me play that back to make sure I've understood.|"Play back" = reformuler ce qu'on a entendu.
+2|Vous voulez dire que le formulaire doit être prérempli ?|So you mean the form should be pre-filled?
+2|On a une liste de quarante demandes, on ne pourra pas tout faire.|We've got a list of forty requests, and we won't be able to do them all.
+2|Quelles sont vos trois priorités ?|What are your top three priorities?
+2|Le produit minimum viable couvre les fonctions essentielles.|The MVP covers the core functions.
+2|Cette demande peut entrer dans le backlog.|This request can go into the backlog.
+2|Le comité des changements se réunit tous les mardis.|The change advisory board meets every Tuesday.
+2|La demande a été acceptée.|The change request has been approved.
+2|La demande a été refusée.|The change request was rejected.
+2|La demande est en cours d'analyse.|The request is being assessed.
+2|Qui paie pour ce changement ?|Who's funding this change?
+3|Je comprends l'intérêt, mais ce n'est pas ce que le comité a validé.|I can see the value, but that's not what the steering committee approved.
+3|Ajouter cette fonctionnalité maintenant mettrait en risque la date de mise en production.|Adding this feature now would put the go-live date at risk.
+3|Je ne dis pas non, je dis pas maintenant.|I'm not saying no, I'm saying not yet.
+3|Si c'est vraiment prioritaire, qu'est-ce qu'on retire en échange ?|If it's really a priority, what are we willing to drop in exchange?
+3|Ce besoin mérite son propre projet, avec son propre financement.|This need deserves its own project, with its own funding.
+3|J'ai l'impression qu'on décrit une solution plutôt qu'un problème.|I get the feeling we're describing a solution rather than a problem.
+3|Remontons au problème métier avant de parler d'écrans.|Let's step back to the business problem before we talk about screens.
+3|Les exigences sont à un niveau trop élevé pour qu'on puisse estimer.|The requirements are too high-level for us to estimate.
+3|À l'inverse, ces exigences sont trop détaillées et figent la solution.|On the other hand, these requirements are too detailed and lock in the solution.
+3|Cette règle de gestion découle d'une obligation légale ou d'une habitude ?|Does this business rule come from a legal obligation or just from habit?
+3|On a validé le besoin avec la direction, mais pas avec les utilisateurs finaux.|We validated the requirements with management, but not with the end users.
+3|Avant d'aller plus loin, il faudrait tester l'idée avec quelques utilisateurs.|Before we go any further, we should test the idea with a few users.
+3|Le périmètre doit être tranché par le sponsor, pas par l'équipe projet.|Scope decisions need to be made by the sponsor, not the project team.
+3|Je vous propose de consigner cette décision dans le registre des décisions.|I suggest we record this decision in the decision log.
+3|Chaque petite demande paraît anodine, mais cumulées, elles représentent trois mois de travail.|Each small request seems harmless, but together they add up to three months of work.
+3|Nous allons livrer ce qui a été convenu, puis nous verrons pour les améliorations.|We'll deliver what was agreed, then look at enhancements.
+3|Ce qui est hors périmètre doit être écrit noir sur blanc pour éviter les malentendus.|What's out of scope needs to be spelled out to avoid any misunderstanding.
+3|Je préfère un périmètre réduit livré à temps qu'un grand périmètre livré en retard.|I'd rather deliver a smaller scope on time than a big scope late.
+3|On risque de reproduire l'ancien système à l'identique, avec les mêmes défauts.|We risk rebuilding the old system exactly as it is, flaws and all.
+3|L'objectif est de répondre au besoin, pas de cocher toutes les cases.|The goal is to meet the need, not to tick every box.

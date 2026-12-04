@@ -1,0 +1,88 @@
+# Animer une réunion
+1|Bonjour à tous, merci d'être là.|Hi everyone, thanks for coming.
+1|Commençons.|Let's get started.
+1|On attend encore une minute.|Let's give it another minute.
+1|Voici l'ordre du jour.|Here's the agenda.
+1|On a trois points aujourd'hui.|We've got three items today.
+1|Premier point : le planning.|First item: the schedule.
+1|Passons au point suivant.|Let's move on to the next item.
+1|Dernier point.|Last item.
+1|Qui veut commencer ?|Who'd like to start?
+1|Sarah, à toi.|Over to you, Sarah.
+1|Des questions ?|Any questions?
+1|D'autres remarques ?|Any other comments?
+1|Merci, c'est très clair.|Thanks, that's really clear.
+1|On a dix minutes.|We've got ten minutes.
+1|On manque de temps.|We're running out of time.
+1|On finit à l'heure.|We'll finish on time.
+1|Merci à tous.|Thanks, everyone.
+1|Bonne journée.|Have a good day.
+1|Qui prend les notes ?|Who's taking notes?
+1|Je prends les notes.|I'll take the notes.
+1|Je vous envoie le compte rendu ce soir.|I'll send the minutes out tonight.
+2|L'objectif de cette réunion est de valider les prochaines étapes.|The aim of this meeting is to agree on the next steps.
+2|À la fin de la réunion, on doit avoir pris une décision sur le périmètre.|By the end of the meeting, we need to have made a decision on scope.
+2|Faisons un rapide tour de table.|Let's do a quick round of introductions.
+2|Revenons à l'ordre du jour.|Let's get back to the agenda.
+2|C'est un bon point, mais on s'éloigne du sujet.|That's a good point, but we're getting off track.
+2|Je le note dans le parking, on y reviendra.|I'll put that in the parking lot and we'll come back to it.
+2|Je propose qu'on en discute dans une autre réunion.|I suggest we discuss this in a separate meeting.
+2|Pour résumer, nous avons décidé que la date reste inchangée.|To sum up, we've agreed the date stays the same.
+2|Qui s'en charge, et pour quand ?|Who's taking that on, and by when?
+2|Il nous reste cinq minutes.|We've got five minutes left.
+2|On va devoir prolonger de dix minutes, c'est possible pour tout le monde ?|We'll need to run ten minutes over. Is everyone okay with that?
+2|Je vais devoir vous couper pour qu'on tienne le timing.|I'll have to cut you off so we stay on time.
+2|Laissons Tom finir.|Let's let Tom finish.
+2|On ne vous a pas encore entendu, Priya.|We haven't heard from you yet, Priya.
+2|Qu'en pensez-vous, du point de vue métier ?|What's your view from a business perspective?
+2|Est-ce que tout le monde est d'accord ?|Is everyone comfortable with that?
+2|Je sens qu'il y a des réserves.|I'm sensing some hesitation.
+2|Est-ce que quelqu'un voit un problème ?|Can anyone see a problem with that?
+2|Je vous propose de voter à main levée.|Let's do a quick show of hands.
+2|Je vais reformuler pour m'assurer qu'on parle de la même chose.|Let me rephrase to make sure we're on the same page.
+2|Ce n'est pas le bon forum pour en discuter.|This isn't the right forum for that discussion.
+2|Ce sujet nécessite un atelier dédié.|This topic needs its own workshop.
+2|Je vais faire circuler l'ordre du jour avant la réunion.|I'll circulate the agenda before the meeting.
+2|Merci de lire les documents avant la réunion.|Please read the papers before the meeting.
+2|On fait un point rapide sur les actions de la dernière fois.|Let's quickly go through the actions from last time.
+2|Cette action est toujours en cours.|That action is still in progress.
+2|Cette action est close.|That action's been closed.
+2|On ajoute une action pour Mark.|Let's add an action for Mark.
+2|On reprend ce point la semaine prochaine.|We'll pick this up again next week.
+2|Je vous propose une pause de dix minutes.|Let's take a ten-minute break.
+2|Merci pour cette discussion très riche.|Thanks for a really productive discussion.
+2|Je vous remercie pour vos contributions.|Thanks for everyone's input.
+2|On a fait le tour, je vous libère cinq minutes plus tôt.|We've covered everything, so I'll give you five minutes back.|"Give you time back" = vous libérer plus tôt.
+2|Qui doit être invité à la prochaine réunion ?|Who should be at the next meeting?
+2|La prochaine réunion est prévue dans deux semaines.|The next meeting is in a fortnight.
+2|L'atelier dure une demi-journée.|The workshop runs for half a day.
+2|On va travailler en petits groupes.|We'll be working in small groups.
+2|Chaque groupe présentera ses conclusions.|Each group will present back.
+2|Notez vos idées sur des post-it.|Write your ideas on sticky notes.
+2|On regroupe les idées par thème.|Let's group the ideas by theme.
+2|Chacun a trois votes pour prioriser.|Everyone gets three votes to prioritise.
+2|On a dix minutes pour cet exercice.|We've got ten minutes for this exercise.
+2|Je vous rappelle les règles : une personne parle à la fois.|Just a reminder of the ground rules: one person speaks at a time.
+2|Les téléphones en silencieux, s'il vous plaît.|Phones on silent, please.
+2|Je commence par un mot de reconnaissance du territoire.|I'd like to start with an Acknowledgement of Country.|Usage courant en début de réunion en Australie.
+3|Avant de rentrer dans le détail, rappelons pourquoi on est là.|Before we get into the detail, let's remind ourselves why we're here.
+3|Je propose qu'on se concentre sur ce qui nécessite une décision aujourd'hui.|I suggest we focus on what needs a decision today.
+3|J'entends deux positions différentes, essayons de les clarifier.|I'm hearing two different views. Let's try to unpack them.
+3|Je voudrais m'assurer que chacun a pu s'exprimer avant de conclure.|I want to make sure everyone's had a chance to speak before we wrap up.
+3|On tourne un peu en rond, je propose qu'on prenne une décision.|We're going round in circles a bit, so I suggest we make a call.
+3|Si on n'arrive pas à un consensus, c'est le sponsor qui tranchera.|If we can't reach consensus, the sponsor will make the final call.
+3|Ce n'est pas le moment de refaire le débat sur le choix de la solution.|This isn't the time to reopen the debate on the choice of solution.
+3|La décision a été prise, notre rôle maintenant est de la mettre en œuvre.|The decision has been made. Our job now is to make it work.
+3|Je vous propose de reprendre ce sujet en bilatéral pour ne pas bloquer la réunion.|Let's take this offline one-on-one so we don't hold up the meeting.
+3|Je sens une certaine frustration, et je pense qu'il faut en parler ouvertement.|I can sense some frustration, and I think we should talk about it openly.
+3|Je comprends que le sujet soit sensible, merci de garder un ton respectueux.|I know this is a sensitive topic, so let's keep it respectful.
+3|Je vais faire une proposition de synthèse, corrigez-moi si je déforme quelque chose.|I'll try to summarise. Please correct me if I've got anything wrong.
+3|Il me semble qu'on est d'accord sur l'objectif, mais pas sur la méthode.|It sounds like we agree on the goal, but not on how to get there.
+3|Merci pour ce point de vue, c'est exactement le genre de regard extérieur dont on a besoin.|Thanks for that perspective. It's exactly the kind of outside view we need.
+3|On n'a pas le temps de traiter ce point en profondeur, je propose de le noter comme risque.|We don't have time to go into this properly, so let's log it as a risk.
+3|Avant de partir, vérifions que chaque action a un responsable et une échéance.|Before we go, let's check every action has an owner and a due date.
+3|Je ne veux pas qu'on sorte de cette réunion sans décision claire.|I don't want us to leave this meeting without a clear decision.
+3|Ce sujet mérite d'être porté au comité, je le préparerai.|This needs to go to the steering committee, and I'll prepare it.
+3|Je propose de raccourcir ces réunions à trente minutes et de les rendre plus ciblées.|I suggest we cut these meetings to thirty minutes and make them more focused.
+3|Cette réunion pourrait être remplacée par un mail, je vous propose d'essayer.|This meeting could probably be an email, so let's give that a go.
+3|Merci de faire preuve de patience, l'anglais n'est pas ma langue maternelle.|Thanks for bearing with me. English isn't my first language.

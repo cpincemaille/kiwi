@@ -1,0 +1,105 @@
+# Agile & Scrum
+1|On travaille en mode agile.|We work in an agile way.
+1|On fait des sprints de deux semaines.|We run two-week sprints.
+1|Le sprint commence lundi.|The sprint starts on Monday.
+1|Le sprint se termine jeudi.|The sprint ends on Thursday.
+1|Qui est le product owner ?|Who's the product owner?
+1|Qui est le Scrum Master ?|Who's the Scrum Master?
+1|C'est dans le backlog.|It's in the backlog.
+1|On ajoute ça au backlog.|Let's add it to the backlog.
+1|C'est une user story.|It's a user story.
+1|Combien de points pour cette story ?|How many points is this story?
+1|Je pense que c'est un cinq.|I think it's a five.
+1|C'est trop gros, il faut la découper.|It's too big, we need to split it.
+1|La story est prête.|The story is ready.
+1|La story n'est pas prête.|The story isn't ready.
+1|La story est terminée.|The story is done.
+1|On fait la planification du sprint demain.|We're doing sprint planning tomorrow.
+1|La revue de sprint est vendredi.|The sprint review is on Friday.
+1|La rétrospective est après la revue.|The retro is after the review.|"Retro" est l'abréviation courante de "retrospective".
+1|Qu'est-ce qui a bien marché ?|What went well?
+1|Qu'est-ce qu'on peut améliorer ?|What could we improve?
+1|Quel est l'objectif du sprint ?|What's the sprint goal?
+1|On a atteint l'objectif du sprint.|We met the sprint goal.
+1|On n'a pas atteint l'objectif du sprint.|We didn't meet the sprint goal.
+1|Le tableau est à jour.|The board is up to date.
+1|Déplace la carte dans la colonne "en cours".|Move the card to "in progress".
+1|Notre vélocité est de trente points.|Our velocity is thirty points.
+1|L'équipe fait une démo à la fin du sprint.|The team does a demo at the end of the sprint.
+1|Les utilisateurs sont invités à la démo.|The users are invited to the demo.
+1|On a un nouveau ticket urgent.|We've got a new urgent ticket.
+1|On utilise Jira pour suivre les tâches.|We use Jira to track our work.
+2|En tant qu'agent, je veux rechercher un dossier par numéro, afin de gagner du temps.|As a case officer, I want to search for a file by number so that I can save time.
+2|Les critères d'acceptation ne sont pas assez précis.|The acceptance criteria aren't specific enough.
+2|Quelle est notre définition de "terminé" ?|What's our definition of done?
+2|Une story n'est terminée que si elle est testée et documentée.|A story's only done when it's tested and documented.
+2|Cette story ne respecte pas la définition de "prêt".|This story doesn't meet the definition of ready.
+2|On fait un affinage du backlog chaque mercredi.|We do backlog refinement every Wednesday.
+2|On doit prioriser le backlog avant la planification.|We need to prioritise the backlog before sprint planning.
+2|Le product owner décide des priorités.|The product owner decides the priorities.
+2|On estime en planning poker.|We estimate using planning poker.
+2|On n'est pas d'accord sur l'estimation, discutons-en.|We don't agree on the estimate, let's talk it through.
+2|Pourquoi tu as mis un treize ?|Why did you go for a thirteen?
+2|Il y a beaucoup d'incertitude sur cette story.|There's a lot of uncertainty around this story.
+2|On devrait faire un spike pour lever l'incertitude.|We should do a spike to reduce the uncertainty.|Un "spike" est une courte tâche d'exploration technique.
+2|On s'engage sur vingt-huit points pour ce sprint.|We're committing to twenty-eight points this sprint.
+2|On a trop chargé le sprint.|We've overloaded the sprint.
+2|Il faut tenir compte des congés dans la capacité.|We need to factor leave into our capacity.
+2|Notre capacité est réduite ce sprint.|Our capacity is lower this sprint.
+2|Une story a été reportée au sprint suivant.|One story has been carried over to the next sprint.
+2|On ne change pas le contenu du sprint en cours.|We don't change the scope of the sprint once it's started.
+2|C'est un bug ou une nouvelle demande ?|Is that a bug or a new request?
+2|On a de la dette technique à traiter.|We've got some technical debt to deal with.
+2|On réserve vingt pour cent du sprint à la dette technique.|We set aside twenty percent of each sprint for tech debt.
+2|Le burndown montre qu'on est en retard.|The burndown shows we're behind.
+2|La courbe est plate depuis trois jours.|The burndown has been flat for three days.
+2|On a un épique pour la refonte du portail.|We've got an epic for the portal redesign.
+2|On découpe l'épique en plusieurs stories.|We'll break the epic down into several stories.
+2|Les stories doivent être indépendantes et testables.|Stories should be independent and testable.
+2|La démo s'est bien passée.|The demo went well.
+2|Les utilisateurs ont fait de bons retours.|The users gave some good feedback.
+2|On intègre les retours dans le prochain sprint.|We'll feed that feedback into the next sprint.
+2|Le Scrum Master protège l'équipe des interruptions.|The Scrum Master shields the team from interruptions.
+2|Les actions de la rétro n'ont pas été suivies.|The actions from the retro weren't followed up.
+2|On choisit une seule action d'amélioration pour ce sprint.|Let's pick one improvement action for this sprint.
+2|Le kanban convient mieux à l'équipe de support.|Kanban works better for the support team.
+2|On limite le travail en cours à trois tickets par personne.|We limit work in progress to three tickets per person.
+2|On a trop de tickets en cours en même temps.|We've got too much work in progress.
+2|Il y a un goulet d'étranglement en test.|There's a bottleneck in testing.
+2|Les tickets restent bloqués en revue de code.|Tickets are getting stuck in code review.
+2|On fait du déploiement continu.|We do continuous deployment.
+2|On livre en production à la fin de chaque sprint.|We release to production at the end of every sprint.
+2|On fait un incrément utilisable à chaque sprint.|We deliver a usable increment every sprint.
+2|L'équipe est autonome sur l'organisation du travail.|The team is self-organising.
+2|On a plusieurs équipes qui travaillent sur le même produit.|We've got several teams working on the same product.
+2|On fait un Scrum of Scrums deux fois par semaine.|We do a Scrum of Scrums twice a week.
+2|On utilise SAFe à l'échelle du programme.|We use SAFe across the program.
+2|La planification de l'incrément de programme a lieu tous les trois mois.|PI planning happens every quarter.
+3|L'agilité ne veut pas dire qu'il n'y a pas de planning.|Being agile doesn't mean there's no plan.
+3|On peut s'engager sur une date ou sur un périmètre, mais pas figer les deux en agile.|In agile we can commit to a date or a scope, but we can't fix both.
+3|Le product owner n'est pas assez disponible, et ça ralentit toute l'équipe.|The product owner isn't available enough, and it's slowing the whole team down.
+3|Il nous faut un product owner qui ait réellement le pouvoir de décider.|We need a product owner who's actually empowered to make decisions.
+3|Le backlog est devenu une liste de souhaits sans priorités claires.|The backlog has turned into a wish list with no clear priorities.
+3|On mesure la vélocité pour planifier, pas pour comparer les équipes.|We use velocity for planning, not for comparing teams.
+3|Augmenter la vélocité ne doit pas devenir un objectif en soi.|Increasing velocity shouldn't become a goal in itself.
+3|La démo doit montrer de la valeur, pas juste des écrans.|The demo should show value, not just screens.
+3|Les rétros tournent en rond parce qu'on n'agit jamais sur les causes.|Our retros keep going round in circles because we never address the root causes.
+3|Je propose qu'on fasse une rétro sur la façon dont on fait les rétros.|I suggest we do a retro on how we run our retros.
+3|Le comité de pilotage attend un planning détaillé que l'agilité ne peut pas fournir.|The steering committee wants a detailed plan that agile can't really provide.
+3|On peut donner une prévision fondée sur la vélocité, avec une fourchette.|We can give a forecast based on velocity, with a range.
+3|À ce rythme, on aura terminé le backlog prioritaire entre fin mai et mi-juin.|At this pace, we'll finish the priority backlog somewhere between late May and mid-June.
+3|Le vrai risque, c'est de faire de l'agile de façade avec un fonctionnement en cycle en V.|The real risk is doing agile in name only while still working waterfall.
+3|L'équipe passe trop de temps en cérémonies et pas assez à livrer.|The team spends too much time in ceremonies and not enough delivering.
+3|Je préfère livrer moins de stories, mais vraiment terminées.|I'd rather deliver fewer stories that are actually done.
+3|Une story à moitié finie n'apporte aucune valeur.|A half-finished story delivers no value.
+3|Les interruptions du métier empêchent l'équipe de se concentrer sur l'objectif du sprint.|Constant interruptions from the business are stopping the team from focusing on the sprint goal.
+3|Toute demande urgente doit passer par le product owner, pas directement par les développeurs.|Any urgent request has to go through the product owner, not straight to the developers.
+3|On a besoin d'une feuille de route produit pour donner du sens au backlog.|We need a product roadmap to give the backlog some direction.
+3|La gouvernance agile doit s'appuyer sur des démonstrations, pas sur des rapports.|Agile governance should be based on demos, not reports.
+3|Je propose d'inviter le sponsor à la prochaine revue de sprint.|I suggest we invite the sponsor to the next sprint review.
+3|Si la story ne tient pas dans un sprint, c'est qu'elle n'est pas assez découpée.|If a story won't fit in a sprint, it hasn't been broken down enough.
+3|On découpe par valeur métier, pas par couche technique.|We slice stories by business value, not by technical layer.
+3|L'équipe a besoin de stabilité pour devenir performante.|The team needs stability to become high-performing.
+3|Changer la composition de l'équipe à chaque sprint casse la dynamique.|Changing the team every sprint kills the momentum.
+3|Le cadre agile doit s'adapter aux contraintes de l'administration, pas l'inverse.|The agile framework should adapt to the constraints of government, not the other way round.
+3|On peut rester agile tout en respectant les points de contrôle de la gouvernance.|We can stay agile and still meet the governance checkpoints.

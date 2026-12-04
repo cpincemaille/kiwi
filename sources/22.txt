@@ -1,0 +1,75 @@
+# Comprendre & faire répéter
+1|Pardon ?|Sorry?
+1|Pardon, vous pouvez répéter ?|Sorry, could you say that again?
+1|Vous pouvez parler plus lentement ?|Could you speak more slowly?
+1|Je n'ai pas compris.|I didn't catch that.
+1|Je n'ai pas compris le dernier mot.|I didn't catch the last word.
+1|Que veut dire ce mot ?|What does that word mean?
+1|Comment ça s'écrit ?|How do you spell that?
+1|Vous pouvez l'écrire dans le chat ?|Could you type that in the chat?
+1|Vous voulez dire lundi ou mardi ?|Did you say Monday or Tuesday?
+1|C'est quinze ou cinquante ?|Was that fifteen or fifty?
+1|Je ne connais pas ce sigle.|I don't know that acronym.
+1|Que signifie ce sigle ?|What does that acronym stand for?
+1|Vous pouvez donner un exemple ?|Could you give me an example?
+1|Je ne suis pas sûr de comprendre.|I'm not sure I follow.
+1|Ah, d'accord, je comprends maintenant.|Oh, okay, I get it now.
+1|C'est clair, merci.|That's clear, thanks.
+1|Comment dit-on ça en anglais ?|How do you say that in English?
+1|Je cherche le mot.|I'm trying to think of the word.
+1|Je ne sais pas comment le dire.|I'm not sure how to say it.
+1|Vous comprenez ce que je veux dire ?|Do you know what I mean?
+1|Est-ce que c'est clair ?|Does that make sense?
+2|Désolé, je n'ai pas saisi la fin de votre phrase.|Sorry, I missed the end of what you said.
+2|Vous pouvez reformuler ?|Could you put that another way?
+2|Si je comprends bien, vous voulez dire que le projet est en retard ?|So if I understand correctly, you're saying the project's behind?
+2|Juste pour être sûr, la réunion est mardi à 10 h ?|Just to confirm, the meeting is Tuesday at 10 am?
+2|Je reformule pour vérifier que j'ai bien compris.|Let me check I've understood.
+2|Vous pouvez préciser ce que vous entendez par "rapidement" ?|What do you mean by "soon", exactly?
+2|Quand vous dites "fin du mois", c'est le 30 ou le 31 ?|When you say end of the month, do you mean the 30th or the 31st?
+2|Ce mot a un autre sens en français, je veux être sûr.|That word means something different in French, so I just want to check.
+2|Je ne connais pas cette expression, que veut-elle dire ?|I'm not familiar with that expression. What does it mean?
+2|C'est une expression australienne ?|Is that an Aussie expression?
+2|Vous parlez de quel document ?|Which document are you referring to?
+2|De quelle équipe parlez-vous ?|Which team do you mean?
+2|Qui est "ils" dans votre phrase ?|Who do you mean by "they"?
+2|Je n'ai pas tout suivi, vous pouvez résumer les points clés ?|I didn't follow all of that. Could you sum up the key points?
+2|Je préfère vérifier plutôt que de mal comprendre.|I'd rather check than get it wrong.
+2|Je vous redis ce que j'ai compris, corrigez-moi si je me trompe.|Here's what I've understood, so correct me if I'm wrong.
+2|Pouvez-vous m'envoyer ça par écrit ?|Could you send me that in writing?
+2|Pardon, l'accent australien est encore nouveau pour moi.|Sorry, I'm still getting used to the Australian accent.
+2|Laissez-moi une seconde pour trouver le bon mot.|Give me a second to find the right word.
+2|Je vais le dire autrement.|Let me put it another way.
+2|Ce que je veux dire, c'est que nous avons besoin de plus de temps.|What I mean is that we need more time.
+2|Je me suis mal exprimé.|I didn't put that very well.
+2|Je ne voulais pas dire ça.|That's not what I meant.
+2|Je ne trouve pas le mot exact, mais l'idée est la suivante.|I can't think of the exact word, but the idea is this.
+2|C'est difficile à expliquer en anglais, je vais essayer.|It's hard to explain in English, but I'll give it a go.
+2|Il y a un équivalent en anglais ?|Is there an English equivalent?
+2|En français, on dirait "cahier des charges".|In French, we'd call it a "cahier des charges".
+2|C'est un peu comme un cahier des charges, mais plus court.|It's a bit like a requirements document, but shorter.
+2|Vous pouvez répéter le chiffre ?|Could you repeat the number?
+2|Vous avez dit treize ou trente ?|Did you say thirteen or thirty?
+2|Je note : quatre-vingt mille dollars, c'est bien ça ?|So that's eighty thousand dollars, is that right?
+2|Je n'ai pas entendu le nom, vous pouvez le répéter ?|I didn't catch the name. Could you repeat it?
+2|Comment se prononce votre nom ?|How do you pronounce your name?
+3|Je veux m'assurer qu'on parle bien de la même chose avant d'aller plus loin.|I want to make sure we're on the same page before we go any further.
+3|Pour éviter tout malentendu, je vous propose de confirmer par écrit.|To avoid any misunderstanding, let's confirm that in writing.
+3|J'ai l'impression qu'on ne met pas le même sens derrière ce mot.|I get the feeling we mean different things by that word.
+3|Quand vous parlez de "phase deux", vous incluez la migration ?|When you say phase two, does that include the migration?
+3|Pouvez-vous m'expliquer le contexte, je n'étais pas là au début du projet ?|Could you give me some background? I wasn't here at the start of the project.
+3|Je préfère poser une question bête maintenant plutôt que de faire une erreur plus tard.|I'd rather ask a silly question now than make a mistake later.
+3|Je sais que ma question peut sembler évidente, mais elle me paraît importante.|I know this might seem obvious, but I think it's an important question.
+3|Je comprends les mots, mais pas encore les implications.|I understand the words, but not the implications yet.
+3|Qu'est-ce que ça change concrètement pour nous ?|What does that actually mean for us?
+3|Vous parlez vite, et je veux être sûr de ne rien manquer d'important.|You're speaking quickly, and I want to make sure I don't miss anything important.
+3|Ce que vous dites me semble contredire ce que nous a dit votre collègue.|What you're saying seems to contradict what your colleague told us.
+3|Pouvez-vous m'aider à comprendre comment vous êtes arrivés à ce chiffre ?|Can you walk me through how you got to that number?
+3|Je n'ai pas d'avis tranché, j'ai besoin de mieux comprendre avant.|I don't have a strong view yet. I need to understand it better first.
+3|Je comprends l'idée générale, mais j'aurais besoin des détails pour me prononcer.|I get the general idea, but I'll need the detail before I can give a view.
+3|Je résume ce que j'ai compris, et vous me dites si c'est juste.|Let me summarise what I've understood, and you tell me if that's right.
+3|Si j'ai bien compris, la décision dépend de l'avis juridique.|If I've got this right, the decision depends on the legal advice.
+3|Je pense avoir compris, mais je préfère que vous me le confirmiez par mail.|I think I've got it, but I'd appreciate it if you could confirm by email.
+3|Excusez-moi, j'ai perdu le fil, à quel point de l'ordre du jour sommes-nous ?|Sorry, I've lost track. Which agenda item are we on?
+3|Il y a beaucoup de sigles dans cette discussion, pouvez-vous m'aider à les décoder ?|There are a lot of acronyms flying around. Could you help me decode them?
+3|Je ne veux pas ralentir la réunion, je vous poserai mes questions après.|I don't want to hold up the meeting, so I'll ask my questions afterwards.

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e3120b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Coach anglais PM</title>
+<style>
+/* VOICE: calm, exacting coach; no gamification
+IDEA: a meeting brief: phrases as flash drills, dialogues as live minutes
+PICTURE: the drill card itself, large, with one red microphone
+COLOUR and TYPE: white, ink, red accent, slate support; Georgia + system sans (works offline)
+LAYOUT: one 760px column, tabs on top, safe areas respected */
+:root{color-scheme:light dark;--bg:#fff;--ink:#121212;--mute:#5b6670;--red:#e3120b;--slate:#2e6f8e;--pale:#e3ecf0;--line:#d5dde1}
+@media (prefers-color-scheme:dark){:root{--bg:#10191e;--ink:#e8eef1;--mute:#9aabb5;--slate:#6fb0cf;--pale:#1a2a33;--line:#2a3b45}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+button,select,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 16px}
+button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+select,input[type=text],textarea{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 10px;font-size:16px;width:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+.hide{display:none!important}
+.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tip{font-size:14px;color:var(--mute)}
+.lbl{font-size:13px;color:var(--mute);font-weight:600;margin:18px 0 8px}
+.top{border-bottom:1px solid var(--line);padding-top:18px}
+.tab-red{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:2px 10px;margin-bottom:10px}
+.top h1{font-size:clamp(28px,6vw,40px)}
+.top p{margin:6px 0 12px;color:var(--mute);font-size:15px}
+nav{display:flex;overflow-x:auto}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font-weight:600;color:var(--mute);padding:0 9px;flex:none}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.badge{display:inline-block;min-width:22px;padding:0 6px;margin-left:4px;border-radius:11px;background:var(--red);color:#fff;font-size:13px;line-height:22px;text-align:center}
+section{padding:8px 0 48px}
+.card{background:var(--pale);border-radius:14px;padding:22px 20px;margin-top:10px;display:flex;flex-direction:column;gap:12px}
+.card .k{font-size:13px;font-weight:600;color:var(--mute)}
+.card .f{font-family:Georgia,serif;font-size:clamp(22px,5vw,28px);line-height:1.25}
+.them{font-family:Georgia,serif;font-size:clamp(20px,4.5vw,24px);line-height:1.3;border-left:4px solid var(--slate);padding-left:12px}
+.ans{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.ans .e{font-size:20px;font-weight:600}
+.diff{font-size:16px;line-height:1.8}
+.diff ins{text-decoration:none;background:color-mix(in srgb,var(--red) 18%,transparent);border-bottom:2px solid var(--red);padding:0 2px}
+.diff del{color:var(--mute)}
+.say{display:flex;gap:8px;align-items:center}
+.mic{width:52px;height:52px;border-radius:50%;background:var(--red);border:0;color:#fff;display:grid;place-items:center;flex:none;padding:0}
+.mic.on{animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px color-mix(in srgb,var(--red) 25%,transparent)}}
+.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.list{display:grid;gap:10px}
+.dl{text-align:left;padding:14px;background:var(--pale);border:0;border-radius:10px;display:flex;flex-direction:column;gap:2px}
+.dl b{font-family:Georgia,serif;font-size:18px}
+.dl span{font-size:14px;color:var(--mute)}
+.own{display:flex;gap:10px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.own button{min-height:36px;padding:0 10px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.stat{border-top:3px solid var(--ink);padding-top:8px}
+.stat b{display:block;font-family:Georgia,serif;font-size:clamp(30px,7vw,42px);line-height:1}
+.stat span{font-size:14px;color:var(--mute)}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.days i{aspect-ratio:1;border-radius:3px;background:var(--pale)}
+.days i.on{background:var(--red)}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.bar div{height:10px;background:var(--pale);border-radius:5px;overflow:hidden}
+.bar div i{display:block;height:100%;background:var(--slate)}
+.empty{padding:24px 0;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;z-index:9}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="tab-red">Anglais pro · gestion de projet IT · hors ligne</span>
+  <h1>Parle d'abord. Vérifie ensuite.</h1>
+  <p>Chaque jour : tes phrases à revoir, un dialogue. Tout reste sur ton appareil.</p>
+  <nav role="tablist">
+    <button role="tab" data-v="drill" aria-selected="true">Phrases<span id="due" class="badge hide"></span></button>
+    <button role="tab" data-v="dia" aria-selected="false">Dialogues</button>
+    <button role="tab" data-v="mine" aria-selected="false">Mes cartes</button>
+    <button role="tab" data-v="pro" aria-selected="false">Progrès</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section id="v-drill">
+  <div class="row" style="margin-top:12px">
+    <select id="cat" style="flex:1 1 220px"></select>
+    <select id="lvl" style="flex:1 1 140px"><option value="">Tous niveaux</option><option value="1">B1 · bases</option><option value="2">B2 · courant</option><option value="3">C1 · nuance</option></select>
+  </div>
+  <div class="tip" id="deckinfo" style="margin-top:6px">Chargement du contenu…</div>
+  <div id="drill"></div>
+</section>
+
+<section id="v-dia" class="hide">
+  <div id="dia"></div>
+</section>
+
+<section id="v-mine" class="hide">
+  <div class="lbl">Ajouter une carte</div>
+  <div class="list">
+    <input type="text" id="o-fr" placeholder="En français : ce que tu veux savoir dire">
+    <input type="text" id="o-en" placeholder="En anglais : la bonne formulation">
+    <input type="text" id="o-note" placeholder="Note (optionnel)">
+    <div class="row"><button class="primary" id="o-add">Ajouter</button></div>
+  </div>
+  <div class="lbl">Ajout en lot (une ligne par carte : français | anglais | note)</div>
+  <textarea id="bulk" rows="4" placeholder="Je te tiens au courant | I'll keep you posted&#10;On fait un point demain ? | Shall we catch up tomorrow?"></textarea>
+  <div class="row" style="margin-top:8px"><button id="bulk-add">Importer ces lignes</button></div>
+  <div class="lbl">Sauvegarde (tes données ne quittent jamais ton appareil sans toi)</div>
+  <div class="row">
+    <button id="exp">Exporter (fichier)</button>
+    <label class="row" style="gap:0"><button id="imp-btn" type="button">Restaurer un fichier</button><input type="file" id="imp" accept="application/json,.json" class="hide"></label>
+  </div>
+  <div class="lbl">Réglages</div>
+  <div class="list">
+    <label>Nouvelles phrases par jour <select id="s-new"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option></select></label>
+    <label>Voix anglaise <select id="s-voice"></select></label>
+    <label>Vitesse <select id="s-rate"><option value="0.8">lente</option><option value="0.95">normale</option><option value="1.1">rapide</option></select></label>
+  </div>
+  <div class="lbl" id="o-count">Mes cartes</div>
+  <div id="o-list"></div>
+</section>
+
+<section id="v-pro" class="hide">
+  <div class="stats" id="stats"></div>
+  <div class="lbl">14 derniers jours</div>
+  <div class="days" id="days"></div>
+  <div class="lbl">Par niveau</div>
+  <div id="lbars"></div>
+  <div class="lbl">Maîtrise par thème (carte revue avec succès à 30 jours)</div>
+  <div id="bars"></div>
+</section>
+</main>
+
+<script>
+{
+/* Le contenu est dans deck.json (phrases) et dialogs.json (dialogues). */
+let DECK=[],DIALOGS=[];
+/* ================= ÉTAT ================= */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const dstr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>dstr(new Date());
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return dstr(d)};
+const STEPS=[1,3,7,14,30,60];
+const KEY='pmcoach-libre';
+let S={v:1,prog:{},own:[],days:[],intro:{},set:{newPerDay:10,rate:0.95,voice:''}};
+try{const l=localStorage.getItem(KEY);if(l)S=Object.assign(S,JSON.parse(l))}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Sauvegarde impossible sur cet appareil.')}}
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+function markDay(){const t=today();if(!S.days.includes(t)){S.days.push(t);S.days=S.days.slice(-400)}}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2500)}
+
+const hash=s=>{let h=5381;for(const ch of s)h=((h<<5)+h+ch.codePointAt(0))|0;return (h>>>0).toString(36)};
+let BASE=[];
+function prepDeck(){
+  /* Ordre d'apprentissage : niveau B1 d'abord, puis B2, puis C1, en alternant les thèmes. */
+  const raw=DECK.map(d=>({id:'h'+hash(d.e),cat:d.c,lvl:d.l,fr:d.f,en:d.e,note:d.n||'',alt:d.a||[]}));
+  BASE=[];
+  for(const L of [1,2,3]){
+    const by={};raw.filter(c=>c.lvl===L).forEach(c=>(by[c.cat]=by[c.cat]||[]).push(c));
+    const lists=Object.values(by);let k=0,more=true;
+    while(more){more=false;for(const l of lists)if(l[k]){BASE.push(l[k]);more=true}k++}
+  }
+}
+function allCards(){
+  return S.own.map(o=>({id:o.id,cat:'Mes cartes',lvl:0,fr:o.fr,en:o.en,note:o.note||'',alt:[]})).concat(BASE);
+}
+const cats=()=>[...new Set(allCards().map(c=>c.cat))];
+
+/* ================= VOIX ================= */
+let voices=[];
+function loadVoices(){
+  try{voices=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){voices=[]}
+  $('#s-voice').innerHTML='<option value="">Par défaut</option>'+voices.map(v=>`<option value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})${v.localService?'':' · en ligne'}</option>`).join('');
+  $('#s-voice').value=S.set.voice||'';
+}
+try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
+function speak(t){
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=S.set.rate;
+    const v=voices.find(x=>x.name===S.set.voice);if(v){u.voice=v;u.lang=v.lang}speechSynthesis.speak(u)}catch(e){}
+}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null;
+function micHTML(){return SR?`<button class="mic" data-mic aria-label="Dicter"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>`:''}
+function bindMic(root,input){
+  const b=root.querySelector('[data-mic]');if(!b)return;
+  b.onclick=()=>{
+    if(rec){rec.stop();return}
+    try{speechSynthesis.cancel()}catch(e){}
+    rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=false;
+    rec.onresult=e=>{let t='';for(const r of e.results)t+=r[0].transcript;input.value=t};
+    rec.onend=()=>{rec=null;b.classList.remove('on')};
+    rec.onerror=e=>{if(e.error==='not-allowed')toast('Micro refusé. Utilise la dictée du clavier.')};
+    b.classList.add('on');try{rec.start()}catch(e){rec=null;b.classList.remove('on')}
+  };
+}
+
+/* ================= COMPARAISON ================= */
+const norm=s=>String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9%' ]+/g,' ').split(/\s+/).filter(Boolean);
+function diff(said,target){
+  const a=norm(said),b=norm(target),m=a.length,n=b.length;
+  const L=Array.from({length:m+1},()=>new Array(n+1).fill(0));
+  for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  let i=0,j=0;const out=[];
+  while(i<m&&j<n){if(a[i]===b[j]){out.push(esc(b[j]));i++;j++}else if(L[i+1][j]>=L[i][j+1]){out.push(`<del>${esc(a[i])}</del>`);i++}else{out.push(`<ins>${esc(b[j])}</ins>`);j++}}
+  while(i<m)out.push(`<del>${esc(a[i++])}</del>`);while(j<n)out.push(`<ins>${esc(b[j++])}</ins>`);
+  return{html:out.join(' '),pct:n?Math.round(100*L[0][0]/n):0};
+}
+function answerBlock(said,en,note,alt){
+  alt=alt||[];let d=null;
+  if(said.trim()){for(const t of [en,...alt]){const x=diff(said,t);if(!d||x.pct>d.pct)d=x}}
+  return `<div class="ans"><div class="e">${esc(en)}</div>${alt.length?`<div class="tip">Aussi : ${alt.map(esc).join(' / ')}</div>`:''}${note?`<div class="tip">${esc(note)}</div>`:''}
+    ${d?`<div class="diff">${d.html}</div><div class="tip">${d.pct} % des mots de la réponse modèle. Souligné : manquant. Barré : en trop. D'autres formulations peuvent être justes.</div>`:''}
+    <div class="row"><button data-hear>Écouter</button></div></div>`;
+}
+
+/* ================= ONGLETS ================= */
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+function show(v){
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));
+  for(const k of ['drill','dia','mine','pro'])$('#v-'+k).classList.toggle('hide',k!==v);
+  try{speechSynthesis.cancel()}catch(e){}
+  if(v==='drill')startDrill();if(v==='dia')diaHome();if(v==='mine')renderMine();if(v==='pro')renderPro();
+}
+function dueCount(){const t=today();return allCards().filter(c=>S.prog[c.id]&&S.prog[c.id].due<=t).length}
+function renderBadge(){const n=dueCount(),b=$('#due');b.textContent=n;b.classList.toggle('hide',!n)}
+
+/* ================= PHRASES ================= */
+let Q=[],cur=null,shown=false;
+function fillCats(){const sel=$('#cat'),v=sel.value;sel.innerHTML='<option value="">Tous les thèmes</option>'+cats().map(c=>`<option>${esc(c)}</option>`).join('');sel.value=v}
+$('#cat').onchange=startDrill;$('#lvl').onchange=()=>{S.set.lvl=$('#lvl').value;save();startDrill()};
+function buildQueue(){
+  const t=today(),cat=$('#cat').value,lv=+$('#lvl').value||0,cards=allCards().filter(c=>(!cat||c.cat===cat)&&(!lv||c.lvl===0||c.lvl===lv));
+  const due=cards.filter(c=>S.prog[c.id]&&S.prog[c.id].due<=t).sort((a,b)=>S.prog[a.id].due<S.prog[b.id].due?-1:1);
+  const left=Math.max(0,S.set.newPerDay+((S.bonus||{})[t]||0)-(S.intro[t]||0));
+  return due.concat(cards.filter(c=>!S.prog[c.id]).slice(0,left));
+}
+function startDrill(){if(!BASE.length&&!S.own.length){return}fillCats();Q=buildQueue();next()}
+function next(){cur=Q.shift()||null;shown=false;renderDrill()}
+function renderDrill(){
+  const R=$('#drill');
+  if(!cur){const n=Object.keys(S.prog).length,t=today();R.innerHTML=`<div class="empty"><h2 style="font-size:26px;color:var(--ink)">C'est fait pour aujourd'hui.</h2><p>${n} phrase(s) en cours d'apprentissage. Tes ${S.intro[t]||0} nouvelles phrases du jour sont vues. Passe à un dialogue, ou reviens demain.</p><div class="row"><button class="primary" id="go-dia">Faire un dialogue</button><button id="more">+10 nouvelles phrases</button></div></div>`;
+    $('#go-dia').onclick=()=>show('dia');$('#more').onclick=()=>{S.bonus={[t]:((S.bonus||{})[t]||0)+10};save();startDrill()};renderBadge();return}
+  const isNew=!S.prog[cur.id];
+  R.innerHTML=`<div class="card"><div class="k">${esc(cur.cat)}${cur.lvl?' · '+['','B1','B2','C1'][cur.lvl]:''}${isNew?' · nouvelle':''} · ${Q.length} restante(s)</div>
+    <div class="f">${esc(cur.fr)}</div>
+    <div class="tip">Dis-le en anglais, à voix haute. Le micro ou la dictée du clavier sont optionnels : ils servent à comparer.</div>
+    <div class="say">${micHTML()}<input type="text" id="said" placeholder="Ta réponse (optionnel)" autocomplete="off" autocapitalize="off"></div>
+    <div id="slot">${shown?'':'<button class="primary" id="reveal">Montrer la réponse</button>'}</div></div>`;
+  bindMic(R,$('#said'));
+  $('#reveal').onclick=reveal;
+}
+function reveal(){
+  shown=true;if(rec)rec.stop();
+  $('#slot').innerHTML=answerBlock($('#said').value,cur.en,cur.note,cur.alt)+`<div class="grades"><button id="g0">Raté</button><button id="g1">Bien</button><button class="primary" id="g2">Facile</button></div>`;
+  $('#slot').querySelector('[data-hear]').onclick=()=>speak(cur.en);
+  [0,1,2].forEach(g=>$('#g'+g).onclick=()=>grade(g));speak(cur.en);
+}
+function grade(g){
+  const t=today();let p=S.prog[cur.id];
+  if(!p){p=S.prog[cur.id]={step:-1,reps:0,lapses:0,due:t};S.intro[t]=(S.intro[t]||0)+1}
+  p.reps++;
+  if(g===0){p.step=-1;p.due=t;p.lapses++;Q.push(cur)}
+  else{p.step=Math.min(p.step+(g===2?2:1),STEPS.length-1);p.due=addDays(STEPS[p.step])}
+  for(const k of Object.keys(S.intro))if(k<addDays(-30))delete S.intro[k];
+  markDay();save();renderBadge();next();
+}
+
+/* ================= DIALOGUES ================= */
+let D=null;
+function diaHome(){
+  $('#dia').innerHTML=`<div class="lbl">L'interlocuteur parle. Tu as l'intention en français. Tu réponds à voix haute, puis tu compares.</div>
+   <div class="list">${DIALOGS.map((d,i)=>`<button class="dl" data-i="${i}"><b>${esc(d.t)}</b><span>${['','B1','B2','C1'][d.l]||''} · ${esc(d.g)}${S.dia&&S.dia[d.t]?' · fait '+S.dia[d.t]+' fois':''}</span></button>`).join('')}</div>`;
+  $('#dia').querySelectorAll('.dl').forEach(b=>b.onclick=()=>{D={d:DIALOGS[+b.dataset.i],i:0,ok:0,miss:[]};diaTurn()});
+}
+function diaTurn(){
+  const R=$('#dia'),d=D.d;
+  if(D.i>=d.turns.length){
+    const n=d.turns.length;
+    R.innerHTML=`<div class="card"><div class="k">${esc(d.t)} · terminé</div><div class="f">${D.ok} / ${n} réponses justes</div>
+      <div class="tip">${D.miss.length?D.miss.length+' réponse(s) ajoutée(s) à « Mes cartes » pour la révision.':'Aucune réponse à retravailler.'}</div>
+      <div class="row"><button class="primary" id="d-again">Rejouer</button><button id="d-list">Autre dialogue</button></div></div>`;
+    $('#d-again').onclick=()=>{D={d,i:0,ok:0,miss:[]};diaTurn()};$('#d-list').onclick=diaHome;S.dia=S.dia||{};S.dia[d.t]=(S.dia[d.t]||0)+1;markDay();save();return;
+  }
+  const [them,fr,en]=d.turns[D.i];
+  R.innerHTML=`<div class="card"><div class="k">${esc(d.t)} · réplique ${D.i+1} / ${d.turns.length}</div>
+    <div class="them">${esc(them)}</div><div class="row"><button id="d-hear">Réécouter</button></div>
+    <div class="tip"><b>Ton intention :</b> ${esc(fr)}</div>
+    <div class="say">${micHTML()}<input type="text" id="d-said" placeholder="Ta réponse (optionnel)" autocomplete="off" autocapitalize="off"></div>
+    <div id="d-slot"><button class="primary" id="d-rev">Montrer une bonne réponse</button></div></div>`;
+  bindMic(R,$('#d-said'));$('#d-hear').onclick=()=>speak(them);speak(them);
+  $('#d-rev').onclick=()=>{
+    if(rec)rec.stop();
+    $('#d-slot').innerHTML=answerBlock($('#d-said').value,en,'')+`<div class="grades" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button id="d-ko">À retravailler</button><button class="primary" id="d-ok">Je l'ai dit</button></div>`;
+    $('#d-slot').querySelector('[data-hear]').onclick=()=>speak(en);
+    $('#d-ok').onclick=()=>{D.ok++;D.i++;diaTurn()};
+    $('#d-ko').onclick=()=>{addOwn(fr,en,'Dialogue : '+d.t);D.miss.push(D.i);D.i++;diaTurn()};
+  };
+}
+
+/* ================= MES CARTES ================= */
+function addOwn(fr,en,note){
+  fr=String(fr||'').trim();en=String(en||'').trim();if(!fr||!en)return false;
+  if(S.own.some(o=>o.en.toLowerCase()===en.toLowerCase()))return false;
+  S.own.unshift({id:'o'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),fr,en,note:String(note||'').trim()});save();return true;
+}
+$('#o-add').onclick=()=>{if(addOwn($('#o-fr').value,$('#o-en').value,$('#o-note').value)){['#o-fr','#o-en','#o-note'].forEach(s=>$(s).value='');toast('Carte ajoutée.');renderMine()}else toast('Remplis le français et l\'anglais (ou carte déjà présente).')};
+$('#bulk-add').onclick=()=>{let n=0;for(const line of $('#bulk').value.split('\n')){const p=line.split('|');if(p.length>=2&&addOwn(p[0],p[1],p[2]))n++}$('#bulk').value='';toast(n+' carte(s) importée(s).');renderMine()};
+function renderMine(){
+  $('#s-new').value=String(S.set.newPerDay);$('#s-rate').value=String(S.set.rate);$('#s-voice').value=S.set.voice||'';
+  $('#o-count').textContent='Mes cartes ('+S.own.length+')';
+  $('#o-list').innerHTML=S.own.length?S.own.map(o=>`<div class="own"><div><div>${esc(o.en)}</div><div class="tip">${esc(o.fr)}</div></div><button data-del="${esc(o.id)}">Supprimer</button></div>`).join(''):'<p class="tip">Aucune carte perso. Ajoute les phrases dont tu as besoin cette semaine.</p>';
+  $('#o-list').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const id=b.dataset.del;S.own=S.own.filter(o=>o.id!==id);delete S.prog[id];save();renderMine();renderBadge()});
+}
+$('#s-new').onchange=e=>{S.set.newPerDay=+e.target.value;save()};
+$('#s-rate').onchange=e=>{S.set.rate=+e.target.value;save()};
+$('#s-voice').onchange=e=>{S.set.voice=e.target.value;save();speak('This is how I sound.')};
+$('#exp').onclick=()=>{
+  const blob=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='coach-anglais-sauvegarde-'+today()+'.json';
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+$('#imp-btn').onclick=()=>$('#imp').click();
+$('#imp').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{const o=JSON.parse(await f.text());if(!o||typeof o.prog!=='object')throw 0;S=Object.assign({v:1,prog:{},own:[],days:[],intro:{},set:S.set},o);save();toast('Sauvegarde restaurée.');renderMine();renderBadge()}
+  catch(err){toast('Fichier non reconnu.')}
+  e.target.value='';
+};
+
+/* ================= PROGRÈS ================= */
+function streak(){let n=0;const d=new Date();if(!S.days.includes(dstr(d)))d.setDate(d.getDate()-1);while(S.days.includes(dstr(d))){n++;d.setDate(d.getDate()-1)}return n}
+function renderPro(){
+  const cards=allCards(),learning=cards.filter(c=>S.prog[c.id]).length,mastered=cards.filter(c=>S.prog[c.id]&&S.prog[c.id].step>=4).length;
+  const st=[[streak(),'jours d\'affilée'],[learning+' / '+cards.length,'phrases commencées'],[mastered,'phrases maîtrisées'],[dueCount(),'à revoir aujourd\'hui']];
+  $('#stats').innerHTML=st.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${l}</span></div>`).join('');
+  let h='';for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dstr(d);h+=`<i class="${S.days.includes(k)?'on':''}" title="${k}"></i>`}
+  $('#days').innerHTML=h;
+  $('#lbars').innerHTML=[1,2,3].map(L=>{const cs=cards.filter(x=>x.lvl===L),st=cs.filter(x=>S.prog[x.id]).length,p=cs.length?Math.round(100*st/cs.length):0;
+    return `<div class="bar"><span>${['','B1 · bases','B2 · courant','C1 · nuance'][L]}</span><div><i style="width:${p}%"></i></div><span>${st}/${cs.length}</span></div>`}).join('');
+  $('#bars').innerHTML=cats().map(c=>{const cs=cards.filter(x=>x.cat===c),m=cs.filter(x=>S.prog[x.id]&&S.prog[x.id].step>=4).length,p=cs.length?Math.round(100*m/cs.length):0;
+    return `<div class="bar"><span>${esc(c)}</span><div><i style="width:${p}%"></i></div><span>${m}/${cs.length}</span></div>`}).join('');
+}
+
+/* ================= DÉMARRAGE ================= */
+if(S.set.lvl)$('#lvl').value=S.set.lvl;
+Promise.all([fetch('deck.json').then(r=>r.json()),fetch('dialogs.json').then(r=>r.json())])
+  .then(([d,g])=>{DECK=d;DIALOGS=g;prepDeck();
+    $('#deckinfo').textContent=BASE.length.toLocaleString('fr-FR')+' phrases · '+DIALOGS.length+' dialogues · B1 d\'abord, puis B2 et C1.';
+    startDrill();renderBadge();})
+  .catch(()=>{$('#deckinfo').textContent='Contenu introuvable. Ouvre l\'app depuis son adresse web (GitHub Pages), pas en double-cliquant sur le fichier.';});
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

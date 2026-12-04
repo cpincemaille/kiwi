@@ -1,0 +1,83 @@
+# Processus & analyse métier
+1|Comment ça marche aujourd'hui ?|How does it work today?
+1|Qui fait cette tâche ?|Who does this task?
+1|Combien de temps ça prend ?|How long does it take?
+1|C'est fait à la main.|It's done manually.
+1|C'est automatique.|It's automated.
+1|On utilise un tableur Excel.|We use an Excel spreadsheet.
+1|Il y a trop d'étapes.|There are too many steps.
+1|Il y a beaucoup de ressaisies.|There's a lot of double handling.|"Double handling" = ressaisie, travail fait deux fois.
+1|C'est la première étape.|That's the first step.
+1|Quelle est l'étape suivante ?|What's the next step?
+1|Qui valide ?|Who approves it?
+1|Le dossier attend la signature du directeur.|The file is waiting for the director's signature.
+1|On reçoit cent demandes par jour.|We get a hundred requests a day.
+1|C'est le processus actuel.|That's the current process.
+1|C'est le processus cible.|That's the future process.
+1|Pouvez-vous me montrer votre poste de travail ?|Could you show me how you work at your desk?
+1|Je peux vous observer pendant une heure ?|Could I sit with you for an hour and watch?
+2|J'ai cartographié le processus actuel.|I've mapped the current process.
+2|Le processus compte quatorze étapes et six validations.|The process has fourteen steps and six approvals.
+2|La moitié des étapes n'apportent pas de valeur.|Half the steps don't add any value.
+2|Le dossier passe entre cinq services différents.|The file goes through five different teams.
+2|Le délai vient surtout des temps d'attente entre les étapes.|Most of the delay comes from waiting time between steps.
+2|Le travail réel ne prend que deux heures sur un délai de trois semaines.|The actual work only takes two hours out of a three-week turnaround.
+2|Les agents ont créé leurs propres contournements.|Staff have come up with their own workarounds.
+2|Chaque agence applique la règle différemment.|Each office applies the rule differently.
+2|Il n'y a pas de procédure écrite.|There's no written procedure.
+2|La procédure écrite ne correspond pas à la pratique.|The written procedure doesn't match what actually happens.
+2|On doit simplifier avant d'automatiser.|We need to simplify before we automate.
+2|Automatiser un mauvais processus ne fait que produire des erreurs plus vite.|Automating a bad process just makes mistakes faster.
+2|On a identifié trois goulets d'étranglement.|We've identified three bottlenecks.
+2|Le principal irritant pour les usagers, c'est de devoir renvoyer des pièces.|The main pain point for customers is having to resend documents.
+2|Trente pour cent des dossiers sont incomplets au dépôt.|Thirty percent of applications are incomplete when they come in.
+2|Les dossiers incomplets génèrent beaucoup d'appels.|Incomplete applications generate a lot of calls.
+2|On peut vérifier les pièces automatiquement au moment du dépôt.|We can check the documents automatically when they're submitted.
+2|Ce contrôle est-il exigé par la loi ?|Is this check required by law?
+2|Cette validation a-t-elle encore une utilité ?|Does this approval still serve a purpose?
+2|Pourquoi faites-vous cette étape ?|Why do you do this step?
+2|On a toujours fait comme ça.|We've always done it this way.
+2|Que se passe-t-il quand il y a une exception ?|What happens when there's an exception?
+2|Combien de cas sont des exceptions ?|How many cases are exceptions?
+2|Les règles de gestion ne sont pas documentées.|The business rules aren't documented.
+2|Les règles sont dans la tête de quelques agents expérimentés.|The rules are in the heads of a few experienced staff.
+2|L'analyste métier fait le lien entre le métier et l'équipe technique.|The business analyst is the link between the business and the tech team.
+2|J'ai rédigé les cas d'usage.|I've written the use cases.
+2|Voici le parcours de l'usager étape par étape.|Here's the customer journey, step by step.
+2|On a interviewé quinze agents et dix usagers.|We interviewed fifteen staff and ten customers.
+2|On a fait un atelier de cartographie avec les équipes.|We ran a process mapping workshop with the teams.
+2|On utilise la notation BPMN.|We use BPMN notation.
+2|Le processus cible supprime quatre étapes.|The future process cuts out four steps.
+2|Le délai cible est de cinq jours.|The target turnaround is five days.
+2|On mesure le délai de bout en bout.|We measure the end-to-end turnaround time.
+2|Chaque service mesure seulement sa propre partie.|Each team only measures its own part.
+2|Personne n'est responsable du processus dans son ensemble.|Nobody owns the process end to end.
+2|Il faut nommer un propriétaire du processus.|We need to appoint a process owner.
+2|Les volumes varient beaucoup selon la saison.|The volumes vary a lot depending on the time of year.
+2|Le pic d'activité est en juillet.|The peak period is in July.
+2|On a besoin de plus de données avant de recommander une solution.|We need more data before we can recommend a solution.
+2|J'ai analysé six mois de données.|I've analysed six months of data.
+2|L'analyse montre que quatre-vingts pour cent des demandes sont simples.|The analysis shows that eighty percent of requests are straightforward.
+2|Les demandes simples pourraient être traitées automatiquement.|The simple requests could be processed automatically.
+2|Les cas complexes resteront traités par un agent.|Complex cases will still be handled by a staff member.
+2|On propose un traitement différencié selon la complexité.|We're proposing a tiered approach based on complexity.
+3|Avant de parler d'outil, je voudrais qu'on se mette d'accord sur le problème.|Before we talk about tools, I'd like us to agree on the problem.
+3|La vraie cause du délai n'est pas technique, elle est organisationnelle.|The real cause of the delay isn't technical, it's organisational.
+3|Changer l'outil sans changer le processus ne réglera rien.|Changing the tool without changing the process won't fix anything.
+3|Chaque étape de validation a été ajoutée après un incident, mais personne ne les a jamais retirées.|Each approval step was added after an incident, but nobody ever took any away.
+3|On a empilé les contrôles au point de ralentir tout le système.|We've layered on so many controls that the whole system has slowed down.
+3|La question n'est pas de supprimer les contrôles, mais de les placer au bon endroit.|The question isn't whether to remove controls, it's where to put them.
+3|Le processus a été conçu autour de l'organisation, pas autour de l'usager.|The process was designed around the organisation, not around the customer.
+3|Les agents de terrain ont des idées très concrètes pour améliorer le processus.|Frontline staff have some very practical ideas for improving the process.
+3|Les données confirment ce que les agents nous disaient depuis des années.|The data confirms what staff have been telling us for years.
+3|Je propose de tester le nouveau processus sur un petit volume avant de le généraliser.|I suggest we trial the new process on a small volume before rolling it out.
+3|On ne peut pas supprimer cette étape sans modifier le texte réglementaire.|We can't remove this step without changing the regulations.
+3|La règle a une raison d'être, mais son application est disproportionnée.|There's a reason for the rule, but the way it's applied is out of proportion.
+3|Quatre-vingts pour cent de l'effort est consacré à vingt pour cent des dossiers.|Eighty percent of the effort goes into twenty percent of the cases.
+3|Les indicateurs actuels encouragent la vitesse au détriment de la qualité.|The current metrics reward speed at the expense of quality.
+3|Il faudrait mesurer le taux de résolution au premier contact plutôt que le volume traité.|We should be measuring first-contact resolution rather than volume processed.
+3|L'analyse du parcours révèle que l'usager doit raconter son histoire quatre fois.|The journey analysis shows customers have to tell their story four times.
+3|Le gain attendu doit être démontré, pas supposé.|The expected benefit needs to be demonstrated, not assumed.
+3|Je vous propose une version simplifiée du processus, que nous affinerons avec les équipes.|Here's a simplified version of the process, which we'll refine with the teams.
+3|Ce projet est d'abord un projet de simplification, l'informatique viendra ensuite.|This is a simplification project first. The IT comes second.
+3|Je comprends l'attachement à l'ancien processus, il a fonctionné pendant longtemps.|I understand the attachment to the old process. It worked for a long time.

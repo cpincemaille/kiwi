@@ -1,0 +1,155 @@
+# Pièges du français
+1|Je vous envoie un mail pour confirmer.|I'll email you to confirm.
+1|Nous avons eu une réunion la semaine dernière.|We had a meeting last week.|Moment passé précis : prétérit, pas "we have had".
+1|Je travaille sur ce projet depuis six mois.|I've been working on this project for six months.|Depuis + durée : present perfect continu + "for".
+1|Je travaille ici depuis 2022.|I've been working here since 2022.|Depuis + date : "since".
+1|Actuellement, nous sommes en phase de test.|We're currently in the testing phase.|"Actually" veut dire "en fait".
+1|En fait, le projet est en avance.|Actually, the project is ahead of schedule.
+1|Éventuellement, on pourrait ajouter une ressource.|We could possibly add a resource.|"Eventually" veut dire "finalement".
+1|Finalement, nous avons choisi l'option deux.|In the end, we chose option two.
+1|Je vais assister à la réunion.|I'm going to attend the meeting.|"Assist" veut dire "aider".
+1|Je dois contrôler les chiffres.|I need to check the figures.|"Control" veut dire "maîtriser, diriger".
+1|Les informations sont dans le document.|The information is in the document.|"Information" est indénombrable : pas de "s".
+1|On a fait beaucoup de progrès.|We've made a lot of progress.|"Progress" est indénombrable, et on dit "make progress".
+1|Ça dépend du budget.|It depends on the budget.|"Depend on", jamais "depend of".
+1|Le projet a été livré en retard.|The project was delivered late.
+1|J'ai une question sur le planning.|I have a question about the schedule.
+1|J'ai trente-cinq ans.|I'm thirty-five.|"Be", pas "have" pour l'âge.
+1|J'ai raison.|I'm right.|"Be right", pas "have reason".
+1|J'ai faim.|I'm hungry.
+1|J'ai froid.|I'm cold.
+1|Je suis d'accord avec vous.|I agree with you.|Jamais "I am agree".
+1|Je suis en train de travailler dessus.|I'm working on it.
+1|Il est arrivé hier.|He arrived yesterday.
+1|Je l'ai vu ce matin.|I saw him this morning.
+1|Je suis allé à Sydney l'année dernière.|I went to Sydney last year.
+1|Je suis déjà allé à Sydney.|I've been to Sydney before.
+1|Je n'ai jamais travaillé en anglais.|I've never worked in English.
+1|Il y a deux semaines.|Two weeks ago.
+1|Dans deux semaines.|In two weeks' time.
+1|Pendant deux semaines.|For two weeks.
+1|Pendant la réunion.|During the meeting.
+1|Les gens sont contents.|People are happy.|"People" est pluriel : "people are".
+1|L'équipe est contente.|The team is happy.
+1|Les données sont fiables.|The data is reliable.|En anglais courant, "data" est le plus souvent singulier.
+1|Beaucoup de travail.|A lot of work.|"Work" est indénombrable : pas "a work" ni "works".
+1|Un conseil.|A piece of advice.|"Advice" est indénombrable.
+1|Des conseils.|Some advice.
+1|Un logiciel.|A piece of software.|"Software" est indénombrable.
+1|Des équipements.|Equipment.|"Equipment" est indénombrable.
+1|Je vais vous expliquer le problème.|Let me explain the problem to you.|"Explain something to someone", jamais "explain me".
+1|Pouvez-vous me dire où en est le projet ?|Can you tell me where the project's at?
+1|Il m'a dit que c'était prêt.|He told me it was ready.|"Tell someone", "say something".
+1|Il a dit que c'était prêt.|He said it was ready.
+1|Je cherche le document.|I'm looking for the document.|"Look for", pas "search the document" dans ce sens.
+1|J'attends votre réponse.|I'm waiting for your reply.|"Wait for something".
+1|J'écoute la présentation.|I'm listening to the presentation.
+1|Je vous rappelle demain.|I'll call you back tomorrow.
+1|Il faut que je parte.|I have to go.
+1|C'est la première fois que je fais ça.|It's the first time I've done this.
+2|Je vous propose de faire un point lundi.|I suggest we catch up on Monday.|"Suggest + we", jamais "propose you to".
+2|Je propose une nouvelle date.|I'd like to propose a new date.|"Propose" avec un nom est correct.
+2|Merci de me tenir au courant.|Please keep me posted.
+2|Merci de m'envoyer le rapport.|Could you please send me the report?|"Merci de" ne se traduit pas par "thank you to".
+2|C'est une bonne opportunité pour l'équipe.|It's a good opportunity for the team.
+2|Le projet a été réalisé par une équipe de six personnes.|The project was delivered by a team of six.|"Realise" veut dire "se rendre compte".
+2|Je me suis rendu compte de mon erreur.|I realised my mistake.
+2|Nous allons mettre en place un nouveau processus.|We're going to put a new process in place.
+2|La formation est prévue en mars.|The training is planned for March.|"Formation" se dit "training", pas "formation".
+2|Je suis responsable de la recette.|I'm in charge of user acceptance testing.|"Recette" n'a pas d'équivalent direct : on dit "UAT".
+2|Le cahier des charges est validé.|The requirements specification has been signed off.
+2|Les livrables sont prêts.|The deliverables are ready.
+2|On a une réunion de lancement demain.|We have a kick-off meeting tomorrow.
+2|Il a été licencié.|He was made redundant.|Pour un licenciement économique. "Fired" = renvoyé pour faute.
+2|Il a démissionné.|He resigned.
+2|C'est une librairie de composants.|It's a component library.|Ici "library" est correct. Mais une librairie (magasin) = "bookshop".
+2|Je vais prendre une décision.|I'm going to make a decision.|"Make a decision" est l'usage standard.
+2|Je vais faire une pause.|I'm going to take a break.
+2|Faire une erreur.|To make a mistake.
+2|Faire un effort.|To make an effort.
+2|Faire une présentation.|To give a presentation.
+2|Poser une question.|To ask a question.
+2|Prendre des notes.|To take notes.
+2|Faire des économies.|To save money.
+2|Prendre rendez-vous.|To make an appointment.
+2|Passer un examen.|To sit an exam.|"Pass an exam" = réussir l'examen.
+2|Je suis sensible à vos remarques.|I appreciate your comments.|"Sensitive" veut dire "sensible" au sens de fragile ou confidentiel.
+2|C'est un sujet sensible.|It's a sensitive topic.
+2|Il est très sympathique.|He's really nice.|"Sympathetic" veut dire "compatissant".
+2|La réunion a été annulée.|The meeting has been cancelled.|Orthographe AU/NZ : "cancelled" avec deux L.
+2|Je vous remercie de votre patience.|Thank you for your patience.
+2|Je suis désolé pour le retard.|I'm sorry for the delay.
+2|C'est une grande entreprise.|It's a large company.|"Big" ou "large" pour la taille. "Great" signifie "excellent".
+2|Le projet est en cours.|The project is under way.
+2|La décision est prise.|The decision has been made.
+2|Les résultats sont disponibles.|The results are available.
+2|Il faut que tu le fasses.|You need to do it.
+2|Je préfère que tu le fasses.|I'd rather you did it.
+2|Je veux que tu le fasses.|I want you to do it.|Jamais "I want that you do it".
+2|J'aimerais que vous validiez le document.|I'd like you to sign off the document.
+2|Il est important que tout le monde soit là.|It's important that everyone's there.
+2|Ça fait trois jours que j'attends.|I've been waiting for three days.
+2|C'est la troisième fois que je le demande.|This is the third time I've asked.
+2|Si j'avais su, je vous aurais prévenu.|If I'd known, I would have told you.
+2|Si on a le budget, on le fera.|If we get the budget, we'll do it.|Pas de "will" après "if".
+2|Quand le contrat sera signé, on commencera.|When the contract is signed, we'll start.|Pas de "will" après "when" pour le futur.
+2|Dès que j'aurai la réponse, je vous appelle.|As soon as I get the answer, I'll call you.
+2|On s'est rencontrés il y a deux ans.|We met two years ago.
+2|Ça fait longtemps que je ne l'ai pas vu.|I haven't seen him for a long time.
+2|Le projet est plus important que prévu.|The project is bigger than expected.
+2|C'est le projet le plus important de l'année.|It's the biggest project of the year.
+2|C'est moins cher.|It's cheaper.
+2|C'est beaucoup plus simple.|It's much simpler.
+2|De plus en plus d'usagers utilisent le site.|More and more customers are using the website.
+2|Je ne suis pas habitué à travailler en anglais.|I'm not used to working in English.|"Be used to + -ing".
+2|J'avais l'habitude de travailler en français.|I used to work in French.
+2|J'ai hâte de commencer.|I'm looking forward to starting.|"Look forward to + -ing".
+2|Ça vaut la peine d'essayer.|It's worth trying.
+2|Je n'arrive pas à me connecter.|I can't log in.
+2|Il est en train d'écrire le rapport.|He's writing the report.
+2|La réunion est à 14 h.|The meeting's at 2 pm.|À l'oral, on utilise surtout l'heure sur 12 heures.
+2|Le 3 mars.|The third of March.|À l'oral en AU/NZ : "the third of March" ou "March the third".
+2|En 2026.|In twenty twenty-six.
+3|Je comptais vous en parler.|I was going to mention it to you.
+3|Il aurait fallu prévenir l'équipe.|We should have told the team.
+3|On n'aurait pas dû accepter cette date.|We shouldn't have agreed to that date.
+3|Vous auriez pu me le dire plus tôt.|You could have told me sooner.
+3|Il se peut que le fournisseur soit en retard.|The vendor might be late.
+3|Il doit être en réunion.|He must be in a meeting.|"Must" pour une déduction : "il doit être".
+3|Il a dû oublier.|He must have forgotten.
+3|Je me demande si c'est la bonne approche.|I wonder whether this is the right approach.
+3|Je ne sais pas si le budget sera validé.|I don't know whether the budget will be approved.
+3|C'est à vous de décider.|It's up to you.
+3|Ce n'est pas la peine de venir.|There's no need to come.
+3|Ça ne sert à rien d'insister.|There's no point pushing it.
+3|Il vaut mieux attendre.|We'd better wait.
+3|Il s'agit d'un projet de transformation.|It's a transformation project.|"Il s'agit de" ne se traduit pas mot à mot.
+3|Quant au budget, il est validé.|As for the budget, it's been approved.
+3|Par rapport au planning, on est en retard.|In terms of the schedule, we're behind.|"Compared to" seulement pour une vraie comparaison.
+3|Au niveau du budget, ça va.|Budget-wise, we're fine.
+3|En ce qui me concerne, je suis d'accord.|As far as I'm concerned, I'm fine with it.
+3|D'une part c'est rapide, d'autre part c'est risqué.|On the one hand it's quick, but on the other hand it's risky.
+3|Effectivement, vous avez raison.|Yes, you're right.|"Effectively" veut dire "efficacement" ou "dans les faits".
+3|Le projet a été efficace.|The project was effective.
+3|L'équipe est efficace.|The team is efficient.|"Effective" = qui atteint son but. "Efficient" = qui utilise peu de ressources.
+3|Je vais vous rappeler les règles.|Let me remind you of the rules.|"Remind someone of something".
+3|Ce projet me rappelle le précédent.|This project reminds me of the last one.
+3|Je me souviens de cette réunion.|I remember that meeting.
+3|N'oubliez pas d'envoyer le rapport.|Don't forget to send the report.
+3|Je n'ai pas eu le temps de le faire.|I didn't get the chance to do it.
+3|Ça m'a pris deux heures.|It took me two hours.
+3|J'ai mis du temps à comprendre.|It took me a while to understand.
+3|Il manque deux personnes.|Two people are missing.
+3|Il nous manque deux testeurs.|We're two testers short.
+3|Tu me manques.|I miss you.|Ordre inversé par rapport au français.
+3|J'ai raté la réunion.|I missed the meeting.
+3|Ça ne me dérange pas.|I don't mind.
+3|Ça vous dérange si j'enregistre ?|Do you mind if I record this?
+3|Je m'attendais à plus de retours.|I was expecting more feedback.
+3|Le résultat est conforme à nos attentes.|The result is in line with our expectations.
+3|Il est censé livrer vendredi.|He's supposed to deliver on Friday.
+3|Le projet est censé se terminer en juin.|The project is meant to finish in June.
+3|Je suis en mesure de vous répondre.|I'm in a position to answer that.
+3|Je ne suis pas en mesure de m'engager.|I'm not in a position to commit.
+3|Nous avons pris en compte vos remarques.|We've taken your comments into account.
+3|Ça vaut le coup de demander.|It's worth asking.

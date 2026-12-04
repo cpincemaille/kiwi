@@ -1,0 +1,138 @@
+# Expressions idiomatiques pro (AU/NZ)
+2|On fait le point ?|Shall we touch base?
+2|On se cale un point rapide.|Let's have a quick catch-up.
+2|Je vais creuser la question.|I'll dig into it.
+2|On en reparle hors réunion.|Let's take it offline.
+2|On est sur la même longueur d'onde.|We're on the same page.
+2|On n'est pas sur la même longueur d'onde.|We're not on the same page.
+2|Je te tiens au courant.|I'll keep you in the loop.
+2|Mets-moi dans la boucle.|Loop me in.
+2|Tu peux me mettre en copie ?|Can you cc me in?
+2|Je reviens vers toi.|I'll circle back to you.
+2|C'est une priorité absolue.|It's top of the list.
+2|C'est en bonne voie.|It's on track.
+2|On garde le cap.|We're staying the course.
+2|C'est la dernière ligne droite.|We're on the home stretch.
+2|On touche au but.|We're nearly there.
+2|C'est du travail en plus.|It's extra work on top.
+2|C'est une petite victoire.|It's a quick win.
+2|C'est le cadet de nos soucis.|That's the least of our worries.
+2|Ça ne coûte rien d'essayer.|There's no harm in trying.
+2|On va essayer.|We'll give it a go.|"Give it a go" : très courant en AU/NZ.
+2|On tente le coup.|Let's give it a crack.|"Give it a crack" : expression typique AU/NZ.
+2|C'est faisable.|It's doable.
+2|Ce n'est pas sorcier.|It's not rocket science.
+2|C'est un casse-tête.|It's a real headache.
+2|On a du pain sur la planche.|We've got our work cut out for us.
+2|On est dans le rush.|We're flat out.
+2|Je suis sous l'eau.|I'm snowed under.
+2|On est en sous-effectif.|We're short-staffed.
+2|C'est le bazar.|It's a bit of a mess.
+2|Ça s'est mal passé.|It didn't go well.
+2|Ça a mal tourné.|It went pear-shaped.|"Go pear-shaped" = mal tourner, courant en AU/NZ et UK.
+2|C'est n'importe quoi.|That's a load of rubbish.
+2|Pas de panique.|No need to panic.
+2|Tout va bien se passer.|It'll be fine.
+2|Ça va s'arranger.|She'll be right.|Expression typique AU/NZ, parfois perçue comme trop optimiste.
+2|Pas de souci.|No dramas.|"No dramas" = pas de problème, très AU.
+2|Ce n'est pas grave.|It's no big deal.
+2|C'est du sérieux.|It's a big deal.
+2|C'est dommage.|That's a shame.
+2|Tant pis.|Oh well.
+2|Bien joué.|Good on you.|"Good on you" (souvent "good on ya") = bravo, très AU/NZ.
+2|Bon travail, l'équipe.|Great work, team.
+2|Je te dois une fière chandelle.|I owe you one.
+2|Merci, tu m'as sauvé.|Thanks, you're a lifesaver.
+2|Je suis partant.|Count me in.
+2|Je ne suis pas partant.|Count me out.
+2|Je passe mon tour.|I'll pass.
+2|On verra bien.|We'll see how it goes.
+2|On avisera.|We'll cross that bridge when we come to it.
+2|On fait au mieux.|We're doing our best.
+2|C'est mieux que rien.|It's better than nothing.
+2|On fait avec.|We'll make do.
+2|Ce n'est pas mon rayon.|It's not my area.
+2|Je ne suis pas au courant.|I'm not across that.|"Be across something" = être au fait, expression très AU.
+2|Je suis au courant du dossier.|I'm across the detail.
+2|Il faut que je me mette à jour.|I need to get across it.
+2|Je jette un œil.|I'll have a look.
+2|Je te fais un retour rapide.|I'll give you some quick feedback.
+2|Je te donne un coup de main.|I'll give you a hand.
+2|On se répartit le travail.|Let's divide and conquer.
+2|C'est à toi de jouer.|The ball's in your court.
+2|Ce n'est pas de mon ressort.|It's out of my hands.
+2|Je n'ai pas la main là-dessus.|I don't have a say in that.
+2|C'est le chef qui décide.|The boss calls the shots.
+2|Il faut trancher.|We need to make a call.
+2|On tire un trait dessus.|Let's draw a line under it.
+2|On repart de zéro.|We're back to square one.
+2|On reprend depuis le début.|Let's start from scratch.
+2|On n'est pas sortis de l'auberge.|We're not out of the woods yet.
+2|C'est la goutte d'eau qui fait déborder le vase.|That's the last straw.
+2|Il faut voir le verre à moitié plein.|Let's look on the bright side.
+2|On a mis la charrue avant les bœufs.|We put the cart before the horse.
+2|Ça saute aux yeux.|It's pretty obvious.
+2|C'est le nœud du problème.|That's the crux of the problem.
+2|C'est une autre paire de manches.|That's a whole different ball game.
+2|Il ne faut pas réinventer la roue.|We don't need to reinvent the wheel.
+2|On ne peut pas avoir le beurre et l'argent du beurre.|We can't have our cake and eat it too.
+2|Ça tombe à pic.|That's perfect timing.
+2|Je suis pris entre deux feux.|I'm caught in the middle.
+2|On marche sur des œufs.|We're walking on eggshells.
+2|C'est un sujet brûlant.|It's a hot topic.
+2|Il faut battre le fer pendant qu'il est chaud.|We need to strike while the iron's hot.
+2|Le jeu n'en vaut pas la chandelle.|It's not worth the effort.
+2|On va dans le mur.|We're heading for a train wreck.
+2|C'est la pagaille.|It's chaos.
+2|Ne te prends pas la tête.|Don't stress about it.
+2|Prends ton temps.|No rush.
+2|C'est pour hier.|They want it yesterday.
+2|Je fais au plus vite.|I'll get onto it ASAP.|"ASAP" se prononce souvent lettre par lettre ou "ay-sap".
+2|Je m'y mets.|I'll get onto it.|"Get onto it" = s'y mettre, très AU/NZ.
+2|C'est réglé.|It's sorted.
+2|C'est dans la boîte.|It's in the bag.
+2|On a bouclé le dossier.|We've wrapped it up.
+3|On va droit dans le mur si on ne change rien.|We're heading for disaster if nothing changes.
+3|Il faut appeler un chat un chat.|We need to call a spade a spade.
+3|Il ne faut pas tourner autour du pot.|Let's not beat around the bush.
+3|Je vais être franc avec vous.|I'll be straight with you.
+3|Je vais vous dire les choses telles qu'elles sont.|I'll tell it like it is.
+3|C'est l'éléphant dans la pièce.|That's the elephant in the room.
+3|On a perdu de vue l'essentiel.|We've lost sight of the bigger picture.
+3|Prenons du recul.|Let's take a step back.
+3|Voyons la situation dans son ensemble.|Let's look at the big picture.
+3|Le diable est dans les détails.|The devil's in the detail.
+3|On a mis tous nos œufs dans le même panier.|We've put all our eggs in one basket.
+3|On joue avec le feu.|We're playing with fire.
+3|C'est une épée de Damoclès.|It's hanging over our heads.
+3|On court deux lièvres à la fois.|We're trying to do too many things at once.
+3|On remet ça à plus tard.|Let's park that for now.
+3|Ce n'est pas gravé dans le marbre.|It's not set in stone.
+3|On va s'en tenir au plan.|We'll stick to the plan.
+3|C'est trop beau pour être vrai.|It's too good to be true.
+3|On ne fait pas d'omelette sans casser des œufs.|You can't make an omelette without breaking eggs.
+3|Les paroles s'envolent, les écrits restent.|Get it in writing.
+3|Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.|Let's not count our chickens before they hatch.
+3|Chat échaudé craint l'eau froide.|Once bitten, twice shy.
+3|Mieux vaut prévenir que guérir.|Better safe than sorry.
+3|Le mieux est l'ennemi du bien.|Perfect is the enemy of good.
+3|Il ne faut pas jeter le bébé avec l'eau du bain.|Let's not throw the baby out with the bathwater.
+3|On n'a qu'une seule chance de faire bonne impression.|You only get one chance to make a first impression.
+3|Il a un poil dans la main.|He's not pulling his weight.
+3|Il se tire une balle dans le pied.|He's shooting himself in the foot.
+3|Elle a toujours un temps d'avance.|She's always one step ahead.
+3|Il faut ménager la chèvre et le chou.|We need to keep everyone happy.
+3|Ça passe ou ça casse.|It's make or break.
+3|Les carottes sont cuites.|The writing's on the wall.
+3|C'est cousu de fil blanc.|It's pretty transparent.
+3|Il a retourné sa veste.|He's done a backflip.|"Backflip" = revirement, très utilisé en politique australienne.
+3|Le ministre a fait volte-face.|The Minister did a U-turn.
+3|On a frôlé la catastrophe.|That was a close call.
+3|Il a mis les pieds dans le plat.|He put his foot in it.
+3|On ne lâche rien.|We're not giving up.
+3|C'est un travail de longue haleine.|It's a long haul.
+3|Rome ne s'est pas faite en un jour.|Rome wasn't built in a day.
+3|On récolte ce qu'on a semé.|We're reaping what we sowed.
+3|Les bons comptes font les bons amis.|Let's get the commercials clear up front.
+3|C'est le moment de vérité.|It's crunch time.
+3|Je vous renvoie l'ascenseur.|I'll return the favour.|Orthographe AU/NZ : "favour".

@@ -1,0 +1,87 @@
+# Technique : cloud, infra, data, sécurité
+1|Le serveur est en panne.|The server is down.
+1|Le réseau est lent.|The network is slow.
+1|On migre vers le cloud.|We're moving to the cloud.
+1|Les données sont dans le cloud.|The data is in the cloud.
+1|On a une base de données Oracle.|We have an Oracle database.
+1|L'application tourne sur des serveurs internes.|The application runs on our own servers.
+1|C'est une application web.|It's a web application.
+1|C'est une application mobile.|It's a mobile app.
+1|On a besoin d'une nouvelle licence.|We need a new licence.
+1|Le logiciel est obsolète.|The software is out of date.
+1|Il faut faire la mise à jour.|We need to do the upgrade.
+1|Le mot de passe a expiré.|The password has expired.
+1|Activez l'authentification à deux facteurs.|Turn on two-factor authentication.|"MFA" (multi-factor authentication) est le terme le plus courant.
+1|Les données sont sauvegardées chaque nuit.|The data is backed up every night.
+1|Les deux systèmes communiquent par une API.|The two systems talk to each other through an API.
+1|Le fichier est trop gros.|The file is too big.
+1|On utilise Microsoft 365.|We use Microsoft 365.
+1|Le portable est chiffré.|The laptop is encrypted.
+2|On a une architecture hybride, une partie dans le cloud, une partie sur site.|We've got a hybrid setup, partly in the cloud and partly on-premises.
+2|On migre l'application vers Azure.|We're migrating the application to Azure.
+2|On utilise des services managés pour réduire la maintenance.|We use managed services to reduce maintenance.
+2|Le cloud permet de monter en charge rapidement.|The cloud lets us scale up quickly.
+2|Il faut surveiller les coûts du cloud.|We need to keep an eye on cloud costs.
+2|Les données doivent rester dans la région Australie.|The data has to stay in the Australian region.
+2|Le fournisseur doit respecter les exigences de sécurité du gouvernement.|The provider has to meet the government's security requirements.|AU : Information Security Manual (ISM), Essential Eight. NZ : NZISM.
+2|On applique les huit mesures essentielles de sécurité.|We apply the Essential Eight.|"Essential Eight" : référentiel de cybersécurité de l'Australian Signals Directorate.
+2|On doit corriger cette vulnérabilité sous quarante-huit heures.|We need to patch this vulnerability within forty-eight hours.
+2|Les correctifs de sécurité sont appliqués chaque mois.|Security patches are applied monthly.
+2|L'équipe sécurité doit valider l'architecture.|The security team needs to sign off on the architecture.
+2|On a besoin d'une homologation de sécurité avant la mise en production.|We need security accreditation before go-live.|AU : on parle d'"authority to operate" (ATO) ou d'"IRAP assessment".
+2|L'évaluation de sécurité est prévue en mars.|The security assessment is scheduled for March.
+2|Les accès sont gérés par rôle.|Access is managed by role.
+2|On applique le principe du moindre privilège.|We apply the principle of least privilege.
+2|Les comptes à privilèges doivent être surveillés.|Privileged accounts need to be monitored.
+2|On a un plan de reprise après sinistre.|We've got a disaster recovery plan.
+2|Le site de secours est à Melbourne.|The disaster recovery site is in Melbourne.
+2|Le temps de reprise visé est de quatre heures.|The recovery time objective is four hours.
+2|On peut perdre au maximum une heure de données.|The recovery point objective is one hour.
+2|L'ancien système n'a pas de documentation.|The legacy system isn't documented.
+2|Personne ne sait vraiment comment fonctionne le système historique.|Nobody really knows how the legacy system works.
+2|Le système historique est en COBOL.|The legacy system is written in COBOL.
+2|On doit intégrer le nouveau système avec dix applications existantes.|We need to integrate the new system with ten existing applications.
+2|Les interfaces sont la partie la plus risquée.|The interfaces are the riskiest part.
+2|L'API n'est pas encore documentée.|The API isn't documented yet.
+2|Le format des données n'est pas le même dans les deux systèmes.|The data format is different in the two systems.
+2|La qualité des données est mauvaise.|The data quality is poor.
+2|On doit nettoyer les données avant la migration.|We need to cleanse the data before the migration.
+2|Il y a beaucoup de doublons dans la base.|There are a lot of duplicates in the database.
+2|On fait une migration en plusieurs passes.|We're doing the migration in several passes.
+2|On vérifie que toutes les données ont été migrées.|We're reconciling the data to make sure it's all been migrated.
+2|Qui est propriétaire de ces données ?|Who owns this data?
+2|On doit définir la gouvernance des données.|We need to set up data governance.
+2|Les données personnelles doivent être anonymisées pour les tests.|Personal data has to be de-identified for testing.
+2|On a un entrepôt de données pour les rapports.|We have a data warehouse for reporting.
+2|Le tableau de bord se met à jour toutes les nuits.|The dashboard refreshes every night.
+2|On utilise Power BI pour les rapports.|We use Power BI for reporting.
+2|On a choisi une solution SaaS.|We've gone with a SaaS solution.
+2|On configure la solution plutôt que de la personnaliser.|We configure the product rather than customising it.
+2|Chaque personnalisation complique les mises à jour futures.|Every customisation makes future upgrades harder.
+2|L'éditeur sort une nouvelle version deux fois par an.|The vendor releases a new version twice a year.
+2|On utilise une chaîne d'intégration continue.|We use a CI/CD pipeline.
+2|Le code est stocké dans Git.|The code is stored in Git.
+2|On utilise des conteneurs.|We use containers.
+2|L'environnement de développement est sur le cloud.|The development environment is in the cloud.
+2|On teste l'intelligence artificielle sur un cas d'usage limité.|We're trialling AI on a limited use case.
+2|L'usage de l'IA doit respecter le cadre gouvernemental.|Any use of AI has to comply with the government framework.
+3|La dette technique accumulée rend chaque évolution plus coûteuse.|The technical debt we've built up makes every change more expensive.
+3|Moderniser ce système revient à changer les moteurs d'un avion en vol.|Modernising this system is like changing the engines on a plane mid-flight.
+3|Le choix du cloud doit être guidé par le besoin, pas par la mode.|The move to the cloud should be driven by the need, not by the trend.
+3|Le cloud n'est pas forcément moins cher, surtout si on ne revoit pas l'architecture.|The cloud isn't necessarily cheaper, especially if we don't rethink the architecture.
+3|Une simple migration à l'identique ne nous apportera pas les bénéfices attendus.|A straight lift-and-shift won't give us the benefits we're expecting.
+3|On doit trouver le bon équilibre entre sécurité et facilité d'usage.|We need to strike the right balance between security and usability.
+3|Si la sécurité rend l'outil inutilisable, les agents trouveront des contournements plus risqués.|If security makes the tool unusable, staff will find workarounds that are even riskier.
+3|La sécurité doit être intégrée dès la conception, pas ajoutée à la fin.|Security has to be built in from the start, not bolted on at the end.
+3|Le principal risque de sécurité reste l'erreur humaine.|The biggest security risk is still human error.
+3|La migration des données est souvent sous-estimée, alors qu'elle concentre les risques.|Data migration is often underestimated, even though that's where the risk is.
+3|La qualité des données est un problème métier, pas seulement technique.|Data quality is a business problem, not just a technical one.
+3|Sans données fiables, le nouveau système ne fera que reproduire les erreurs plus vite.|Without reliable data, the new system will just make the same mistakes faster.
+3|L'architecture doit permettre de changer de fournisseur sans tout reconstruire.|The architecture should let us change vendors without rebuilding everything.
+3|On privilégie les standards ouverts pour éviter la dépendance.|We favour open standards to avoid lock-in.
+3|L'intelligence artificielle peut aider, mais une décision qui touche un citoyen doit rester explicable.|AI can help, but any decision affecting a person has to stay explainable.
+3|Je ne suis pas expert technique, pouvez-vous m'expliquer l'impact en termes métier ?|I'm not a technical expert. Could you explain the impact in business terms?
+3|Quelle est la conséquence concrète pour les utilisateurs si on ne fait pas cette mise à jour ?|What's the actual impact on users if we don't do this upgrade?
+3|Je propose qu'on documente les décisions d'architecture pour ceux qui viendront après nous.|I suggest we document our architecture decisions for whoever comes after us.
+3|Ce choix technique engage le ministère pour au moins dix ans.|This technical choice locks the department in for at least ten years.
+3|L'architecte et l'équipe de développement ne sont pas d'accord, il faut arbitrer.|The architect and the dev team don't agree, so we need to make a call.

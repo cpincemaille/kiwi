@@ -1,0 +1,72 @@
+# Entretiens & carrière
+1|Je suis chef de projet informatique.|I'm an IT project manager.
+1|J'ai dix ans d'expérience.|I've got ten years' experience.
+1|J'ai travaillé dans le secteur public.|I've worked in the public sector.
+1|J'ai géré des projets de cinq millions de dollars.|I've managed projects worth five million dollars.
+1|J'ai géré une équipe de huit personnes.|I've managed a team of eight.
+1|Je parle français et anglais.|I speak French and English.
+1|Je suis disponible à partir de janvier.|I'm available from January.
+1|Je cherche un nouveau défi.|I'm looking for a new challenge.
+1|Pourquoi ce poste vous intéresse ?|Why are you interested in this role?
+1|Parlez-moi de vous.|Tell me about yourself.
+1|Quelles sont vos qualités ?|What are your strengths?
+1|Quels sont vos points faibles ?|What are your weaknesses?
+1|J'ai une certification PRINCE2.|I'm PRINCE2 certified.
+1|J'ai une certification Scrum Master.|I'm a certified Scrum Master.
+1|Merci pour votre temps.|Thanks for your time.
+1|Quand aurai-je une réponse ?|When can I expect to hear back?
+2|J'ai commencé ma carrière comme développeur.|I started my career as a developer.
+2|Ensuite, je suis devenu chef de projet.|After that, I moved into project management.
+2|Ces cinq dernières années, j'ai piloté des projets de transformation numérique.|For the past five years, I've been leading digital transformation projects.
+2|Mon dernier projet consistait à dématérialiser un service public.|My last project was taking a public service online.
+2|J'ai livré le projet dans les temps et dans le budget.|I delivered the project on time and on budget.
+2|J'ai l'habitude de travailler avec des équipes pluridisciplinaires.|I'm used to working with cross-functional teams.
+2|Je suis à l'aise en agile comme en cycle en V.|I'm comfortable with both agile and waterfall.
+2|J'ai beaucoup travaillé avec des directions métier.|I've worked a lot with business areas.
+2|Je sais gérer des parties prenantes exigeantes.|I'm good at managing demanding stakeholders.
+2|Ma principale qualité, c'est ma capacité à garder le cap sous pression.|My main strength is staying focused under pressure.
+2|Je suis très organisé.|I'm very organised.
+2|J'ai parfois du mal à déléguer, mais j'y travaille.|I sometimes find it hard to delegate, but I'm working on it.
+2|Mon anglais professionnel progresse rapidement.|My professional English is improving quickly.
+2|Je m'entraîne tous les jours.|I practise every day.|"Practise" (verbe) en orthographe AU/NZ, "practice" (nom).
+2|Je suis prêt à m'installer en Australie.|I'm willing to relocate to Australia.
+2|Quelles sont les principales priorités du poste ?|What are the main priorities for the role?
+2|Comment est organisée l'équipe ?|How is the team structured?
+2|Quels sont les plus grands défis du projet ?|What are the biggest challenges on the project?
+2|À qui le poste est-il rattaché ?|Who does the role report to?
+2|Quelles sont les prochaines étapes du recrutement ?|What are the next steps in the process?
+2|Le poste est-il en CDI ou en contrat ?|Is this an ongoing role or a contract?|"Ongoing" = permanent dans la fonction publique AU.
+2|Quel est le niveau de rémunération ?|What's the salary range?
+2|Le poste est au niveau EL1.|The role is at EL1 level.|Grades de la fonction publique australienne : APS1 à APS6, EL1, EL2, puis SES.
+2|J'ai rédigé ma réponse aux critères de sélection.|I've written my response to the selection criteria.|En AU, les candidatures publiques exigent souvent une réponse écrite aux critères.
+2|Le format de l'entretien est un panel de trois personnes.|The interview is with a panel of three.
+2|On m'a demandé une présentation de dix minutes.|They've asked me to give a ten-minute presentation.
+2|J'ai besoin d'une habilitation de sécurité pour ce poste.|I need a security clearance for this role.
+2|Pouvez-vous me donner deux références ?|Could you give me two referees?|"Referee" = personne qui donne une référence.
+2|Mon ancienne responsable peut me recommander.|My former manager is happy to be a referee.
+2|J'ai eu une offre.|I've had an offer.
+2|J'ai accepté le poste.|I've accepted the role.
+2|Je commence le mois prochain.|I start next month.
+2|J'ai demandé une formation en anglais.|I've asked for English training.
+2|J'aimerais évoluer vers un rôle de directeur de programme.|I'd like to move into a program director role.
+2|Je cherche un mentor.|I'm looking for a mentor.
+3|Je vais vous donner un exemple concret avec la méthode STAR.|I'll give you a real example using the STAR method.|STAR = Situation, Task, Action, Result. Attendu dans les entretiens publics AU/NZ.
+3|La situation : un projet en retard de six mois, avec un sponsor qui avait perdu confiance.|The situation was a project running six months late, with a sponsor who'd lost confidence.
+3|Ma mission était de redresser le projet en moins d'un an.|My task was to turn the project around in under a year.
+3|J'ai commencé par réévaluer le périmètre avec le sponsor.|I started by reassessing the scope with the sponsor.
+3|Le résultat : le projet a été livré en neuf mois, avec un périmètre réduit mais validé.|The result was that we delivered in nine months, with a smaller scope that everyone had agreed to.
+3|Ce que j'en ai retenu, c'est l'importance de dire les mauvaises nouvelles tôt.|What I took away from it was how important it is to share bad news early.
+3|Je n'ai encore jamais travaillé en anglais, mais je m'y prépare activement.|I haven't worked in English yet, but I'm actively preparing for it.
+3|Mon expérience en Nouvelle-Calédonie m'a appris à travailler dans un contexte multiculturel.|My experience in New Caledonia taught me how to work in a multicultural setting.
+3|Je connais bien les contraintes de la commande publique.|I know the constraints of government procurement well.
+3|Je pense apporter un regard différent grâce à mon expérience dans un autre système administratif.|I think I'd bring a fresh perspective from working in a different system of government.
+3|J'ai eu un conflit avec un sponsor, et je l'ai réglé en revenant aux objectifs communs.|I had a conflict with a sponsor, and I resolved it by going back to our shared goals.
+3|Mon plus grand échec m'a appris à mieux évaluer les risques en amont.|My biggest failure taught me to assess risks better at the start.
+3|Je ne me présenterais pas comme un expert technique, mais comme quelqu'un qui fait le lien.|I wouldn't call myself a technical expert. I'm more of a bridge between the business and IT.
+3|Ce qui m'attire dans ce poste, c'est l'impact direct sur les citoyens.|What draws me to this role is the direct impact on people.
+3|Je suis à l'aise avec l'ambiguïté et les priorités qui changent.|I'm comfortable with ambiguity and shifting priorities.
+3|Je voudrais comprendre comment vous mesurez la réussite dans ce poste.|I'd like to understand how you measure success in this role.
+3|Qu'est-ce qui distingue les personnes qui réussissent dans votre équipe ?|What sets apart the people who do well in your team?
+3|Je suis très intéressé, et je pense que mon profil correspond bien à vos besoins.|I'm really keen on this role, and I think my background is a good fit.
+3|Je préfère être honnête : mon anglais n'est pas encore parfait, mais je progresse vite.|To be honest, my English isn't perfect yet, but I'm improving fast.
+3|Je serais ravi d'avoir un retour, même si ma candidature n'est pas retenue.|I'd really appreciate some feedback, even if I'm not successful.

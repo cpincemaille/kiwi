@@ -1,0 +1,84 @@
+# Tests, recette & mise en production
+1|On commence les tests lundi.|We start testing on Monday.
+1|Les tests sont terminés.|Testing is complete.
+1|Les tests ne sont pas terminés.|Testing isn't finished.
+1|Le test a échoué.|The test failed.
+1|Le test a réussi.|The test passed.
+1|J'ai trouvé un bug.|I've found a bug.
+1|Le bug est corrigé.|The bug has been fixed.
+1|Le bug n'est pas reproductible.|The bug can't be reproduced.
+1|Pouvez-vous me montrer le problème ?|Can you show me the issue?
+1|Quelle est la gravité ?|How severe is it?
+1|C'est bloquant.|It's a showstopper.
+1|Ce n'est pas bloquant.|It's not a blocker.
+1|On a besoin de données de test.|We need some test data.
+1|L'environnement de test est prêt.|The test environment is ready.
+1|La mise en production est ce week-end.|Go-live is this weekend.
+1|Le système est en ligne.|The system is live.
+1|Tout s'est bien passé.|Everything went smoothly.
+1|On a eu un problème pendant le déploiement.|We had an issue during deployment.
+1|On a annulé le déploiement.|We've rolled back the deployment.
+1|Le site est indisponible ce soir pour maintenance.|The website will be down for maintenance tonight.
+2|Le plan de test couvre toutes les exigences.|The test plan covers all the requirements.
+2|On a écrit deux cents cas de test.|We've written two hundred test cases.
+2|Quatre-vingt-dix pour cent des cas de test sont passés.|Ninety percent of the test cases have passed.
+2|Il reste quatre anomalies majeures ouvertes.|There are still four major defects open.
+2|Les anomalies sont classées par gravité.|Defects are ranked by severity.
+2|C'est une anomalie de priorité un.|It's a priority one defect.
+2|L'anomalie a été réouverte.|The defect has been reopened.
+2|Le correctif sera livré demain.|The fix will be delivered tomorrow.
+2|On doit refaire les tests de non-régression.|We need to rerun the regression tests.
+2|Les tests automatisés tournent toutes les nuits.|The automated tests run every night.
+2|Les tests de performance ont révélé un problème.|Performance testing has uncovered an issue.
+2|Le système ne supporte pas mille utilisateurs simultanés.|The system can't handle a thousand concurrent users.
+2|Les tests de sécurité sont prévus la semaine prochaine.|Penetration testing is scheduled for next week.
+2|Le test d'intrusion a révélé deux vulnérabilités.|The pen test found two vulnerabilities.
+2|La recette utilisateur commence lundi.|User acceptance testing starts on Monday.
+2|Les testeurs métier sont-ils disponibles ?|Are the business testers available?
+2|Les utilisateurs n'ont pas eu le temps de tester.|The users haven't had time to test.
+2|La recette utilisateur est validée.|User acceptance testing has been signed off.
+2|On attend le procès-verbal de recette.|We're waiting for the UAT sign-off.
+2|Le go / no-go est demain à 9 h.|The go/no-go meeting is tomorrow at 9 am.
+2|Avons-nous un plan de retour arrière ?|Do we have a rollback plan?
+2|Le plan de retour arrière a été testé.|The rollback plan has been tested.
+2|On bascule ce week-end.|We're cutting over this weekend.
+2|Le plan de bascule est validé.|The cutover plan has been approved.
+2|La migration des données prend douze heures.|The data migration takes twelve hours.
+2|On a fait une répétition générale de la bascule.|We've done a dress rehearsal of the cutover.
+2|On recommande de décaler la mise en production.|We recommend postponing go-live.
+2|On a un critère de sortie clair pour la recette.|We have clear exit criteria for testing.
+2|Les critères de mise en production ne sont pas atteints.|The go-live criteria haven't been met.
+2|On met en production par étapes.|We're doing a phased go-live.
+2|On ouvre d'abord à cent utilisateurs pilotes.|We're opening it to a hundred pilot users first.
+2|On a une équipe d'assistance renforcée la première semaine.|We've got extra support on hand for the first week.|"Hypercare" = période d'assistance renforcée.
+2|La période d'assistance renforcée dure deux semaines.|The hypercare period lasts two weeks.
+2|On surveille les performances en temps réel.|We're monitoring performance in real time.
+2|Aucun incident majeur depuis la mise en production.|No major incidents since go-live.
+2|Les usagers ont été prévenus de l'interruption de service.|Customers have been told about the outage.
+2|Le service sera interrompu de 22 h à 2 h.|The service will be unavailable from 10 pm to 2 am.
+2|La fenêtre de maintenance a été validée.|The maintenance window has been approved.
+2|Le déploiement a été validé par le comité des changements.|The release has been approved by the change advisory board.
+2|On déploie en dehors des heures ouvrées.|We deploy outside business hours.
+2|On a un point de contrôle toutes les deux heures pendant la nuit.|We've got a checkpoint every two hours overnight.
+2|Qui est d'astreinte ce week-end ?|Who's on call this weekend?
+2|Je serai joignable toute la nuit.|I'll be contactable all night.
+3|On peut mettre en production, mais avec deux anomalies connues et un contournement documenté.|We can go live, but with two known defects and a documented workaround.
+3|Je ne recommande pas la mise en production tant que l'anomalie sur la paie n'est pas corrigée.|I don't recommend going live until the payroll defect is fixed.
+3|Le risque de mettre en production est plus faible que le risque de décaler, compte tenu de la fin de support.|Given the end of support, the risk of going live is lower than the risk of delaying.
+3|Les tests ont été réduits pour tenir la date, ce qui augmente le risque.|Testing was cut back to meet the date, which increases the risk.
+3|On ne teste pas la qualité à la fin, on la construit tout au long du projet.|You don't test quality in at the end, you build it in all the way through.
+3|La recette est le seul moment où le métier vérifie que le système répond au besoin.|UAT is the only point where the business checks the system actually meets their needs.
+3|Les utilisateurs testent les scénarios prévus, mais pas leurs cas réels.|Users are testing the planned scenarios, but not their real-life cases.
+3|Je propose d'ajouter des tests avec de vrais dossiers anonymisés.|I suggest we add tests using real, de-identified cases.
+3|Si la bascule échoue, on doit pouvoir revenir à l'ancien système avant lundi 7 h.|If the cutover fails, we have to be able to roll back to the old system before 7 am Monday.
+3|Le point de non-retour est fixé à 4 h du matin.|The point of no return is 4 am.
+3|Passé ce point, il sera impossible de revenir en arrière sans perte de données.|After that point, we can't roll back without losing data.
+3|Tous les responsables ont confirmé leur feu vert, sauf la sécurité.|Every lead has confirmed they're a go, except security.
+3|Je préfère décaler d'une semaine que de mettre les usagers en difficulté.|I'd rather delay by a week than cause problems for customers.
+3|La mise en production s'est bien passée, mais on surveille de près la montée en charge lundi matin.|Go-live went well, but we're keeping a close eye on load on Monday morning.
+3|On a eu un incident mineur pendant la nuit, rapidement résolu.|We had a minor incident overnight, which was quickly resolved.
+3|Merci à toute l'équipe pour cette nuit de bascule, c'est un vrai succès collectif.|Thanks to everyone for a long night of cutover. It's a real team effort.
+3|Je propose qu'on fasse un retour d'expérience sur la bascule dans deux semaines.|I suggest we do a lessons-learned session on the cutover in two weeks.
+3|La stabilisation prend plus de temps que prévu, je propose de prolonger l'assistance renforcée.|Stabilisation is taking longer than expected, so I suggest we extend hypercare.
+3|On va désactiver l'ancien système seulement quand le nouveau sera stable.|We'll only decommission the old system once the new one is stable.
+3|L'environnement de test ne reflète pas la production, ce qui fausse les résultats.|The test environment doesn't reflect production, so the results are misleading.

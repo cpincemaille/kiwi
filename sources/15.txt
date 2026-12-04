@@ -1,0 +1,90 @@
+# Désaccord & négociation
+1|Je ne suis pas d'accord.|I don't agree.
+1|Je ne suis pas tout à fait d'accord.|I don't quite agree.|Jamais "I am not agree".
+1|Je comprends votre point de vue.|I understand your point of view.
+1|Je vois ce que vous voulez dire.|I see what you mean.
+1|Vous avez raison.|You're right.
+1|Vous avez raison sur ce point.|You're right about that.
+1|Ce n'est pas possible.|That's not possible.
+1|C'est difficile pour nous.|That's difficult for us.
+1|Je ne peux pas accepter.|I can't accept that.
+1|On peut trouver une solution.|We can find a solution.
+1|Qu'est-ce que vous proposez ?|What do you suggest?
+1|J'ai une proposition.|I've got a suggestion.
+1|C'est une bonne proposition.|That's a good offer.
+1|On peut en discuter.|We can talk about it.
+1|J'ai besoin d'y réfléchir.|I need to think about it.
+1|Je dois en parler à ma direction.|I need to check with my manager.
+1|C'est mon dernier mot.|That's my final offer.
+1|Ça me paraît juste.|That seems fair.
+1|Ça ne me paraît pas juste.|That doesn't seem fair.
+1|Marché conclu.|It's a deal.
+2|Je comprends votre point de vue, mais je vois les choses autrement.|I understand where you're coming from, but I see it differently.
+2|Je vois votre point, mais il y a un autre aspect à considérer.|I take your point, but there's another side to consider.
+2|Je ne suis pas sûr que ce soit la meilleure approche.|I'm not sure that's the best approach.
+2|Je me permets de ne pas être d'accord.|I'd have to disagree with you there.
+2|J'ai un avis un peu différent.|I have a slightly different view.
+2|Je vois les choses un peu différemment.|I see things a bit differently.
+2|Je comprends la logique, mais je m'inquiète de l'impact.|I see the logic, but I'm worried about the impact.
+2|Qu'est-ce qui vous ferait changer d'avis ?|What would change your mind?
+2|Trouvons un compromis.|Let's find a middle ground.
+2|Coupons la poire en deux.|Let's meet halfway.
+2|Je ne peux pas m'engager là-dessus aujourd'hui.|I can't commit to that today.
+2|Je reviens vers vous après en avoir parlé à l'équipe.|I'll get back to you once I've talked to the team.
+2|Qu'est-ce qui compte le plus pour vous : la date ou le périmètre ?|What matters most to you: the date or the scope?
+2|Qu'est-ce qui est négociable pour vous ?|What's negotiable for you?
+2|Qu'est-ce qui n'est pas négociable ?|What's non-negotiable?
+2|Si on accepte ça, qu'est-ce que vous pouvez faire de votre côté ?|If we agree to that, what can you do on your side?
+2|On peut accepter, à condition que la date soit garantie.|We can agree to that, as long as the date is guaranteed.
+2|C'est notre position, mais on reste ouverts à la discussion.|That's our position, but we're open to discussion.
+2|Pouvez-vous m'aider à comprendre votre contrainte ?|Can you help me understand your constraint?
+2|Pourquoi est-ce si important pour vous ?|Why is that so important to you?
+2|Je ne pense pas qu'on parle de la même chose.|I don't think we're talking about the same thing.
+2|Je crois qu'il y a un malentendu.|I think there's been a misunderstanding.
+2|Ce n'est pas ce que j'ai dit.|That's not what I said.
+2|Ce n'est pas ce qu'on avait convenu.|That's not what we agreed.
+2|Revenons aux faits.|Let's stick to the facts.
+2|Regardons les chiffres ensemble.|Let's look at the numbers together.
+2|Je préfère qu'on se mette d'accord par écrit.|I'd prefer we put the agreement in writing.
+2|Je ne peux pas aller plus loin.|I can't go any further than that.
+2|C'est notre limite.|That's our bottom line.
+2|On a fait un pas vers vous.|We've moved towards you.
+2|À vous de faire un pas maintenant.|Now it's your turn to move.
+2|Je crois qu'on y est presque.|I think we're nearly there.
+2|On peut accepter cette proposition, avec une petite modification.|We can accept that, with one small change.
+2|Je vous propose une solution intermédiaire.|Let me suggest a compromise.
+2|Je ne veux pas que ce désaccord bloque le projet.|I don't want this disagreement to hold up the project.
+2|On peut ne pas être d'accord et avancer quand même.|We can disagree and still move forward.
+2|J'accepte la décision, même si je ne la partage pas.|I'll go with the decision, even though I don't agree with it.|Principe "disagree and commit".
+2|Je veux bien essayer votre approche.|I'm happy to try your approach.
+2|On essaie pendant un mois et on fait le bilan.|Let's try it for a month and then review.
+3|Je comprends votre frustration, et je pense qu'elle est en partie justifiée.|I understand your frustration, and I think some of it is justified.
+3|Je ne remets pas en cause votre expertise, je m'interroge sur le calendrier.|I'm not questioning your expertise. I'm questioning the timing.
+3|Je crains qu'on ne se focalise sur la solution avant d'être d'accord sur le problème.|I'm worried we're jumping to the solution before we've agreed on the problem.
+3|Si je comprends bien, votre principale préoccupation est le risque pour les usagers.|If I've understood correctly, your main concern is the risk to customers.
+3|Je partage votre objectif, c'est sur le moyen d'y arriver que nous divergeons.|I share your goal. Where we differ is on how to get there.
+3|Je préfère être honnête avec vous plutôt que de promettre quelque chose qu'on ne pourra pas tenir.|I'd rather be honest with you than promise something we can't deliver.
+3|Avec tout le respect que je vous dois, je ne pense pas que ce soit réaliste.|With respect, I don't think that's realistic.
+3|Ce que vous demandez est légitime, mais pas dans le cadre de ce projet.|What you're asking for is reasonable, just not within this project.
+3|Je ne peux pas dire oui à tout le monde sans mettre le projet en danger.|I can't say yes to everyone without putting the project at risk.
+3|Je vous propose d'exposer chacun nos contraintes avant de chercher une solution.|Let's each lay out our constraints before we look for a solution.
+3|Nous ne sommes pas adversaires, nous cherchons tous la réussite du projet.|We're not on opposite sides here. We all want the project to succeed.
+3|Il me semble que le désaccord porte moins sur le fond que sur la façon dont la décision a été prise.|I don't think the disagreement is so much about the substance as about how the decision was made.
+3|Je reconnais que nous aurions dû vous consulter plus tôt.|I accept that we should have consulted you earlier.
+3|Je ne suis pas en mesure de céder sur ce point, mais je peux faire un geste ailleurs.|I can't give ground on this point, but I can be flexible elsewhere.
+3|Si nous n'arrivons pas à nous entendre, je propose de remonter le sujet au sponsor.|If we can't agree, I suggest we take it to the sponsor.
+3|Je préfère qu'on règle ça entre nous plutôt que de l'escalader.|I'd rather we sort this out between us than escalate it.
+3|Votre proposition résout votre problème, mais elle en crée un pour l'équipe d'exploitation.|Your proposal solves your problem, but it creates one for the operations team.
+3|Je comprends la pression que vous subissez, et je veux vous aider à y répondre.|I understand the pressure you're under, and I want to help you deal with it.
+3|J'ai besoin de temps pour analyser votre proposition avant de vous répondre.|I need some time to look at your proposal properly before I respond.
+3|Je ne peux pas vous donner une réponse définitive sans connaître le coût réel.|I can't give you a firm answer without knowing the real cost.
+3|Mettons de côté les positions et parlons des intérêts de chacun.|Let's set aside our positions and talk about what each of us actually needs.
+3|Je vous propose de chercher une option à laquelle personne n'a encore pensé.|Let's look for an option nobody's thought of yet.
+3|Ce compromis n'est idéal pour personne, mais il est acceptable pour tous.|This compromise isn't perfect for anyone, but everyone can live with it.
+3|Je préfère un accord imparfait aujourd'hui qu'un accord parfait dans trois mois.|I'd rather have an imperfect agreement today than a perfect one in three months.
+3|Votre remarque est juste, et je vais revoir ma position.|That's a fair point, and I'll reconsider my position.
+3|Vous m'avez convaincu.|You've convinced me.
+3|Je n'ai pas changé d'avis, mais je comprends mieux votre position.|I haven't changed my mind, but I understand your position better.
+3|Je tiens à ce que notre relation reste bonne, quelle que soit l'issue de cette discussion.|Whatever comes out of this, I want us to keep a good working relationship.
+3|Je ne prends pas cette décision à la légère, et j'en assume les conséquences.|I'm not making this decision lightly, and I'll own the consequences.
+3|Je vais être ferme sur ce point, car la sécurité des données n'est pas négociable.|I'm going to hold firm on this, because data security isn't negotiable.

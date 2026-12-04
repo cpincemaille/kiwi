@@ -1,0 +1,45 @@
+# Déplacements professionnels
+1|J'arrive à Sydney lundi matin.|I'm arriving in Sydney on Monday morning.
+1|Mon vol a du retard.|My flight's delayed.
+1|Mon vol a été annulé.|My flight's been cancelled.
+1|Je suis à l'aéroport.|I'm at the airport.
+1|J'ai réservé un hôtel près du bureau.|I've booked a hotel near the office.
+1|Je reste trois jours.|I'm staying for three days.
+1|Je repars jeudi soir.|I'm flying back on Thursday night.
+1|Où est le bureau ?|Where's the office?
+1|Comment je fais pour venir au bureau ?|How do I get to the office?
+1|Je prends un taxi.|I'll grab a taxi.
+1|Je suis à l'accueil.|I'm at reception.
+1|J'ai rendez-vous avec Sarah Jones.|I've got a meeting with Sarah Jones.
+1|J'ai besoin d'un badge visiteur.|I need a visitor pass.
+1|Il y a le wifi ?|Is there wifi?
+1|Quel est le mot de passe du wifi ?|What's the wifi password?
+2|J'ai besoin d'un visa pour l'Australie ?|Do I need a visa for Australia?
+2|J'ai une autorisation de voyage électronique.|I've got an ETA.|ETA = Electronic Travel Authority, autorisation de voyage australienne.
+2|Je dois déclarer la nourriture à la douane.|I need to declare food at customs.|La biosécurité est très stricte en Australie et en NZ.
+2|Ma demande de déplacement a été validée.|My travel request has been approved.
+2|Je dois faire valider mes frais.|I need to get my expenses approved.
+2|J'ai gardé tous les reçus.|I've kept all the receipts.
+2|Le ministère prend en charge le billet et l'hôtel.|The department's covering the flight and the hotel.
+2|J'ai une indemnité journalière.|I get a daily allowance.
+2|Je suis en déplacement toute la semaine.|I'm travelling all week.
+2|Je travaille depuis l'hôtel ce matin.|I'm working from the hotel this morning.
+2|Je peux me connecter au réseau depuis l'extérieur ?|Can I connect to the network remotely?
+2|J'ai besoin d'un bureau pour la journée.|I need a desk for the day.
+2|Je peux réserver un bureau partagé ?|Can I book a hot desk?
+2|On peut se retrouver dans le hall à 8 h 30 ?|Shall we meet in the lobby at 8:30?
+2|Je vous invite à déjeuner pour vous remercier de l'accueil.|Let me take you to lunch to say thanks for having me.
+2|Merci de m'avoir reçu dans vos bureaux.|Thanks for hosting me.
+2|C'était très utile de vous rencontrer en personne.|It was really useful to meet you in person.
+2|J'ai eu beaucoup de rendez-vous en deux jours.|I've had a lot of meetings in two days.
+2|J'ai le décalage horaire, excusez-moi si je suis un peu lent.|I'm a bit jet-lagged, so sorry if I'm slow today.
+2|Mon vol de retour est à 18 h.|My flight home is at 6 pm.
+2|Il faut que je parte à 15 h pour l'aéroport.|I need to leave for the airport at 3 pm.
+2|J'ai raté ma correspondance à Brisbane.|I missed my connection in Brisbane.
+2|La compagnie m'a mis sur le vol suivant.|The airline's put me on the next flight.
+2|Je participerai à la réunion à distance depuis l'aéroport.|I'll join the meeting remotely from the airport.
+3|Je profite de ma venue pour rencontrer l'équipe en personne.|I'm taking the chance while I'm here to meet the team in person.
+3|Je voudrais passer une demi-journée avec les agents de terrain pour comprendre leur quotidien.|I'd like to spend half a day with frontline staff to understand their day-to-day work.
+3|Ce déplacement m'a permis de régler en deux jours ce qui aurait pris un mois à distance.|This trip let me sort out in two days what would have taken a month remotely.
+3|Je reviendrai pour l'atelier de lancement de la phase deux.|I'll come back for the phase two kick-off workshop.
+3|Je vous envoie un compte rendu de ma visite et les actions qui en découlent.|I'll send you a summary of my visit and the actions coming out of it.

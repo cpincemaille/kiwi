@@ -1,0 +1,67 @@
+# Documentation, formation & passation
+1|Où est la documentation ?|Where's the documentation?
+1|La documentation n'est pas à jour.|The documentation is out of date.
+1|J'ai mis à jour la documentation.|I've updated the documentation.
+1|Le document est sur SharePoint.|The document's on SharePoint.
+1|Quelle est la dernière version ?|Which is the latest version?
+1|J'ai fait une procédure.|I've written up a procedure.
+1|Il faut tout documenter.|We need to document everything.
+1|Je pars en congé, voici mes dossiers en cours.|I'm going on leave, so here's what I'm working on.
+1|Sarah me remplace pendant mon absence.|Sarah's covering for me while I'm away.
+1|Je vous forme demain.|I'll train you tomorrow.
+1|La formation commence à 9 h.|The training starts at 9 am.
+1|Vous avez des questions ?|Have you got any questions?
+1|Je vous montre comment faire.|Let me show you how to do it.
+1|Maintenant, essayez vous-même.|Now you have a go.
+1|C'est très bien.|That's spot on.
+2|J'ai préparé une note de passation.|I've prepared a handover note.
+2|La passation se fera sur deux semaines.|The handover will happen over two weeks.
+2|On fait trois sessions de passation.|We're doing three handover sessions.
+2|Voici la liste des contacts clés.|Here's the list of key contacts.
+2|Les dossiers sensibles sont signalés en rouge.|The sensitive matters are flagged in red.
+2|Les décisions importantes sont dans le registre des décisions.|The key decisions are in the decision log.
+2|Le contexte historique est dans ce document.|The background is in this document.
+2|Tous les accès ont été transférés.|All the access has been transferred.
+2|Je reste joignable pendant un mois si besoin.|I'm still contactable for a month if you need me.
+2|On a un wiki pour l'équipe.|We've got a team wiki.
+2|Tout le monde peut contribuer au wiki.|Everyone can contribute to the wiki.
+2|On a écrit un guide d'exploitation.|We've written an operations manual.
+2|L'équipe d'exploitation doit valider la documentation avant le transfert.|The operations team needs to sign off the documentation before handover.
+2|Le manuel utilisateur fait quarante pages.|The user manual is forty pages long.
+2|On a préféré des fiches pratiques d'une page.|We went for one-page quick reference guides instead.
+2|On a enregistré des tutoriels vidéo de trois minutes.|We've recorded three-minute video tutorials.
+2|La formation est adaptée à chaque profil d'utilisateur.|The training is tailored to each user group.
+2|On forme d'abord les formateurs.|We're training the trainers first.
+2|Les formateurs internes formeront ensuite leurs collègues.|The internal trainers will then train their colleagues.
+2|La formation se fait en ligne ou en présentiel.|Training is available online or face to face.
+2|On a prévu des sessions de rattrapage.|We've scheduled catch-up sessions.
+2|On évalue la formation à la fin de chaque session.|We evaluate the training at the end of each session.
+2|Les participants ont trouvé la formation trop théorique.|The participants found the training too theoretical.
+2|On va ajouter plus d'exercices pratiques.|We'll add more hands-on exercises.
+2|L'environnement de formation contient des données fictives.|The training environment has dummy data.
+2|On a une base de connaissances pour les questions fréquentes.|We've got a knowledge base for common questions.
+2|La documentation technique est rédigée par le fournisseur.|The technical documentation is written by the vendor.
+2|Le fournisseur doit nous livrer toute la documentation.|The vendor has to hand over all the documentation.
+2|Il manque la documentation des interfaces.|The interface documentation is missing.
+2|Le schéma d'architecture n'est pas à jour.|The architecture diagram is out of date.
+2|J'ai fait un modèle pour les comptes rendus.|I've created a template for the minutes.
+2|Merci d'utiliser le modèle officiel.|Please use the official template.
+2|Les documents doivent être classés selon le plan de classement.|Documents need to be filed according to the records plan.
+2|On archive le projet à la clôture.|We archive the project at closure.
+2|J'ai documenté les leçons apprises.|I've documented the lessons learned.
+2|On partage les leçons apprises avec le bureau des projets.|We share the lessons learned with the PMO.
+3|Une documentation que personne ne lit ne sert à rien.|Documentation nobody reads is useless.
+3|Je préfère une documentation courte et à jour qu'une documentation complète et obsolète.|I'd rather have short, up-to-date documentation than complete documentation that's out of date.
+3|Le savoir est concentré sur deux personnes, c'est un risque majeur pour la continuité.|The knowledge sits with two people, which is a big risk for continuity.
+3|La passation ne se limite pas aux documents, il faut aussi transmettre les relations.|A handover isn't just about documents. You need to hand over the relationships too.
+3|Je vous présenterai personnellement aux principales parties prenantes.|I'll introduce you personally to the key stakeholders.
+3|Ce qui n'est pas écrit, c'est l'historique politique du projet, je vais vous le raconter.|What isn't written down is the political history of the project, so let me fill you in.
+3|Il y a quelques sujets sensibles que je préfère vous expliquer de vive voix.|There are a few sensitive issues I'd rather explain to you in person.
+3|La formation ne suffit pas, il faut un accompagnement dans les premières semaines d'usage.|Training isn't enough. People need support in the first few weeks of using it.
+3|Les gens retiennent mieux en pratiquant qu'en écoutant.|People learn better by doing than by listening.
+3|La formation doit avoir lieu juste avant la mise en production, pas trois mois avant.|Training needs to happen just before go-live, not three months earlier.
+3|Je propose qu'on intègre l'aide directement dans l'outil plutôt que dans un manuel séparé.|I suggest we build help into the tool itself rather than into a separate manual.
+3|La qualité de la passation conditionne la réussite de l'exploitation.|The quality of the handover will make or break ongoing operations.
+3|L'équipe d'exploitation n'a pas été associée assez tôt, ce qui complique la passation.|The operations team wasn't brought in early enough, which makes handover harder.
+3|Je voudrais que la prochaine personne puisse reprendre le projet sans dépendre de moi.|I want whoever comes next to be able to pick up the project without relying on me.
+3|On doit pouvoir justifier dans cinq ans pourquoi on a pris cette décision.|We need to be able to explain in five years' time why we made this decision.

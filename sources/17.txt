@@ -1,0 +1,90 @@
+# Parties prenantes & conduite du changement
+1|Qui sont les parties prenantes ?|Who are the stakeholders?
+1|Les utilisateurs sont inquiets.|The users are worried.
+1|Les utilisateurs sont contents.|The users are happy.
+1|Il faut informer les équipes.|We need to let the teams know.
+1|On envoie une newsletter chaque mois.|We send out a monthly newsletter.
+1|On organise une réunion d'information.|We're holding an information session.
+1|Le changement commence en mars.|The change starts in March.
+1|Les gens n'aiment pas le changement.|People don't like change.
+1|Il faut former les utilisateurs.|We need to train the users.
+1|La formation dure deux heures.|The training takes two hours.
+1|La formation est obligatoire.|The training is mandatory.
+1|Le guide utilisateur est en ligne.|The user guide is online.
+1|On a une FAQ.|We've got an FAQ.
+1|Qui est le référent dans votre service ?|Who's the champion in your team?
+1|Les référents aident leurs collègues.|The champions help their colleagues.
+1|On a besoin de votre soutien.|We need your support.
+1|Merci pour vos retours.|Thanks for your feedback.
+2|J'ai fait une cartographie des parties prenantes.|I've done a stakeholder map.
+2|On classe les parties prenantes selon leur influence et leur intérêt.|We map stakeholders by influence and interest.
+2|Ce directeur a beaucoup d'influence, mais peu d'intérêt pour le projet.|This director has a lot of influence but not much interest in the project.
+2|Il faut l'impliquer davantage.|We need to get him more involved.
+2|Le syndicat a demandé à être consulté.|The union has asked to be consulted.
+2|On a un plan de communication.|We have a communications plan.
+2|Chaque message doit être adapté à son public.|Each message needs to be tailored to its audience.
+2|Les managers doivent relayer le message à leurs équipes.|Managers need to cascade the message to their teams.
+2|On a un réseau de référents dans chaque direction.|We've got a network of change champions in every division.
+2|Les référents sont nos relais sur le terrain.|The champions are our eyes and ears on the ground.
+2|On a fait une analyse d'impact du changement.|We've done a change impact assessment.
+2|Quatre cents agents sont concernés par le changement.|Four hundred staff are affected by the change.
+2|Leur façon de travailler va changer en profondeur.|The way they work is going to change significantly.
+2|Certaines tâches vont disparaître.|Some tasks will go away.
+2|Personne ne perdra son emploi.|Nobody will lose their job.
+2|Les rôles vont évoluer.|Roles are going to change.
+2|On accompagnera chaque équipe.|We'll support every team through the change.
+2|On mesure l'adoption du nouvel outil.|We're tracking adoption of the new tool.
+2|Le taux d'adoption est de soixante-dix pour cent.|The adoption rate is seventy percent.
+2|Les utilisateurs continuent d'utiliser l'ancien outil.|Users are still using the old tool.
+2|On va désactiver l'ancien système en juin.|We're switching off the old system in June.
+2|On a reçu beaucoup de questions après l'annonce.|We got a lot of questions after the announcement.
+2|Les questions les plus fréquentes sont dans la FAQ.|The most common questions are in the FAQ.
+2|On a créé une adresse mail dédiée pour les questions.|We've set up a dedicated inbox for questions.
+2|On fait des sessions de démonstration ouvertes à tous.|We're running drop-in demo sessions.
+2|Les utilisateurs peuvent tester l'outil dans un environnement de formation.|Users can try the tool in a training environment.
+2|On a formé deux cents personnes la semaine dernière.|We trained two hundred people last week.
+2|La formation en ligne est disponible sur la plateforme interne.|The e-learning module is available on the intranet.
+2|Il faut tenir compte des agents qui travaillent en horaires décalés.|We need to think about staff who work shifts.
+2|On a besoin d'un message de la direction générale.|We need a message from the executive.
+2|La directrice va annoncer le changement lors de la réunion générale.|The director will announce the change at the all-staff meeting.
+2|On prépare des éléments pour les managers.|We're preparing a manager's toolkit.
+2|Les managers sont-ils prêts à accompagner leurs équipes ?|Are managers ready to support their teams?
+2|On a fait un sondage auprès des utilisateurs.|We ran a survey with the users.
+2|Les résultats du sondage sont encourageants.|The survey results are encouraging.
+2|Les gens se sentent mal informés.|People feel they haven't been kept in the loop.
+2|On doit communiquer plus souvent.|We need to communicate more often.
+2|On doit expliquer le pourquoi, pas seulement le quoi.|We need to explain the why, not just the what.
+2|Ce service est réticent au changement.|This team is resistant to the change.
+2|Il faut comprendre d'où viennent les résistances.|We need to understand where the resistance is coming from.
+2|J'ai rencontré le directeur pour comprendre ses inquiétudes.|I met with the director to understand his concerns.
+2|Il soutient le projet maintenant.|He's on board with the project now.|"On board" = convaincu, impliqué.
+2|On a besoin de quelques succès rapides.|We need some quick wins.
+2|On va mettre en avant les premiers utilisateurs satisfaits.|We'll showcase the early users who are happy with it.
+3|Le changement technique est la partie facile, le changement humain prend plus de temps.|The technology change is the easy part. The people side takes longer.
+3|Si les managers ne sont pas convaincus, leurs équipes ne le seront pas non plus.|If managers aren't convinced, their teams won't be either.
+3|La résistance au changement est souvent le signe d'une inquiétude légitime.|Resistance to change is often a sign of a genuine concern.
+3|Plutôt que de convaincre, essayons d'abord d'écouter.|Rather than trying to convince people, let's start by listening.
+3|Ce que les agents craignent surtout, c'est de perdre leur expertise.|What staff are most worried about is losing their expertise.
+3|Il faut leur montrer ce que le changement leur apporte concrètement.|We need to show them what's in it for them.|"What's in it for me" (WIIFM) : formule classique de la conduite du changement.
+3|On a sous-estimé l'effort de conduite du changement.|We underestimated the change management effort.
+3|Le calendrier de déploiement ne laisse pas assez de temps pour l'appropriation.|The rollout timeline doesn't leave enough time for people to adjust.
+3|Lancer le nouvel outil pendant la période la plus chargée de l'année serait une erreur.|Launching the new tool during the busiest time of the year would be a mistake.
+3|Je recommande de décaler le déploiement de ce service après leur pic d'activité.|I recommend delaying the rollout in that team until after their peak period.
+3|Ce directeur peut faire échouer le projet s'il n'est pas impliqué.|This director could derail the project if he isn't brought on board.
+3|Je vais chercher à comprendre ce qui compte vraiment pour lui.|I'm going to try to understand what really matters to him.
+3|On ne peut pas satisfaire tout le monde, mais on peut expliquer nos choix.|We can't keep everyone happy, but we can explain our choices.
+3|Les parties prenantes n'ont pas toutes le même niveau d'information, c'est source de tensions.|Not all stakeholders have the same information, and that's causing friction.
+3|Je préfère une communication honnête sur les difficultés plutôt qu'un discours trop positif.|I'd rather be honest about the challenges than put too positive a spin on things.
+3|Les utilisateurs ont perdu confiance après le dernier projet, il faut la regagner.|Users lost trust after the last project, so we need to win it back.
+3|On doit associer les utilisateurs à la conception, pas seulement les former à la fin.|We need to involve users in the design, not just train them at the end.
+3|Les retours du terrain doivent réellement influencer le produit, sinon les gens arrêteront d'en donner.|Feedback from the front line has to actually shape the product, or people will stop giving it.
+3|Je vous propose de faire du directeur métier le visage du projet, plutôt que l'équipe informatique.|I suggest we make the business director the face of the project, rather than the IT team.
+3|Le projet est perçu comme un projet informatique, alors que c'est un projet de transformation métier.|The project is seen as an IT project, when it's really a business transformation.
+3|Il faut célébrer les étapes franchies pour maintenir l'élan.|We need to celebrate the milestones to keep the momentum going.
+3|La fatigue du changement est réelle, plusieurs projets touchent les mêmes équipes en même temps.|Change fatigue is real. Several projects are hitting the same teams at once.
+3|Je propose de coordonner nos calendriers avec les autres projets pour éviter la saturation.|I suggest we line up our timelines with the other projects to avoid overload.
+3|Les gens ne résistent pas au changement, ils résistent à ce qu'on leur impose.|People don't resist change. They resist having it imposed on them.
+3|Cette partie prenante est influente et sceptique, je propose de la rencontrer en tête-à-tête.|This stakeholder is influential and sceptical, so I'd suggest meeting with her one-on-one.
+3|Il faut que les utilisateurs se sentent propriétaires du nouvel outil.|Users need to feel they own the new tool.
+3|L'accompagnement doit continuer plusieurs mois après la mise en production.|Support needs to continue for several months after go-live.
+3|Sans soutien visible de la direction, le changement ne tiendra pas.|Without visible support from leadership, the change won't stick.

@@ -1,0 +1,75 @@
+# Cycle en V & hybride
+1|On travaille en cycle en V.|We use a waterfall approach.|"Waterfall" est le terme courant. "V-model" existe mais est moins utilisé à l'oral.
+1|Le projet a cinq phases.|The project has five phases.
+1|On est en phase de conception.|We're in the design phase.
+1|On est en phase de réalisation.|We're in the build phase.
+1|On commence la phase de test.|We're starting the testing phase.
+1|La phase d'initialisation est terminée.|The initiation phase is complete.
+1|On a besoin d'une validation pour passer à la phase suivante.|We need approval to move to the next phase.
+1|Les spécifications sont validées.|The specifications have been signed off.
+1|Les spécifications ne sont pas encore validées.|The specifications haven't been signed off yet.
+1|Le dossier de conception est en relecture.|The design document is being reviewed.
+1|Qui doit relire ce document ?|Who needs to review this document?
+1|Merci de faire vos commentaires d'ici vendredi.|Please send your comments by Friday.
+1|C'est la version 2 du document.|It's version 2 of the document.
+1|J'ai intégré vos commentaires.|I've incorporated your comments.
+1|On fait les tests unitaires.|We're doing unit testing.
+1|On passe aux tests d'intégration.|We're moving on to integration testing.
+1|La recette commence lundi.|User acceptance testing starts on Monday.
+1|Le projet se termine par la mise en production.|The project finishes with go-live.
+1|Après, le projet passe en maintenance.|After that, the project moves into support.
+2|On a un point de passage à la fin de chaque phase.|There's a stage gate at the end of each phase.
+2|Le comité doit valider le passage en phase de réalisation.|The board needs to approve the move into the build phase.
+2|Les livrables de la phase sont tous validés.|All the deliverables for this phase have been signed off.
+2|Il manque un livrable pour passer le jalon.|We're missing one deliverable to pass the gate.
+2|Les spécifications fonctionnelles décrivent ce que le système doit faire.|The functional specifications describe what the system has to do.
+2|Les spécifications techniques décrivent comment on va le faire.|The technical specifications describe how we're going to do it.
+2|Le document d'architecture doit être validé par le comité d'architecture.|The architecture document has to be approved by the architecture review board.
+2|Chaque exigence doit être tracée jusqu'aux tests.|Each requirement needs to be traced through to testing.
+2|On utilise une matrice de traçabilité.|We use a traceability matrix.
+2|Tout changement après validation passe par une demande de changement.|Any change after sign-off goes through a change request.
+2|Revenir en arrière coûte cher à ce stade.|Going back at this stage is expensive.
+2|Une erreur dans les spécifications coûte dix fois plus cher à corriger en test.|An error in the specs costs ten times more to fix in testing.
+2|Le cycle en V convient bien aux projets avec des exigences stables.|Waterfall works well for projects with stable requirements.
+2|Le contrat impose une approche en cycle en V.|The contract requires a waterfall approach.
+2|Les utilisateurs ne voient le produit qu'à la fin.|The users only see the product at the end.
+2|On a choisi une approche hybride.|We've chosen a hybrid approach.
+2|La conception est en cycle en V, la réalisation est en sprints.|Design is done waterfall, and the build is done in sprints.
+2|On fait des itérations à l'intérieur de la phase de réalisation.|We run iterations within the build phase.
+2|On garde les jalons de gouvernance, mais on livre de façon itérative.|We keep the governance gates, but we deliver iteratively.
+2|Chaque itération se termine par une démonstration aux utilisateurs clés.|Each iteration ends with a demo to the key users.
+2|On a un plan global en phases et un backlog pour la réalisation.|We have an overall phased plan and a backlog for the build.
+2|La phase de cadrage dure six semaines.|The discovery phase runs for six weeks.|"Discovery" est très utilisé dans les administrations AU/NZ, inspiré du modèle britannique.
+2|Après le cadrage, on passe en phase alpha.|After discovery, we move into alpha.
+2|La phase bêta est ouverte à un groupe d'utilisateurs pilotes.|The beta is open to a group of pilot users.
+2|Le service passe ensuite en production complète.|The service then goes live in full.
+2|On fait un pilote dans une seule agence avant le déploiement général.|We're running a pilot in one office before the full rollout.
+2|Le déploiement se fera par vagues.|The rollout will happen in waves.
+2|La vague 1 concerne trois régions.|Wave one covers three regions.
+2|Le dossier de clôture est en préparation.|The closure report is being prepared.
+2|On fait un bilan de fin de projet.|We're doing a post-implementation review.
+2|Les enseignements seront partagés avec les autres projets.|The lessons learned will be shared with other projects.
+2|Le transfert vers les équipes d'exploitation est prévu en juin.|The handover to operations is planned for June.
+2|On utilise PRINCE2 comme méthode de gestion de projet.|We use PRINCE2 as our project management method.|PRINCE2 est très répandu dans les administrations australiennes et néo-zélandaises.
+2|Le plan de management du projet est validé.|The project management plan has been approved.
+2|Le dossier d'initialisation du projet est prêt.|The project initiation document is ready.
+3|Le cycle en V nous donne de la visibilité, mais peu de souplesse.|Waterfall gives us visibility but not much flexibility.
+3|Le risque du cycle en V, c'est de découvrir les problèmes trop tard.|The risk with waterfall is that we find the problems too late.
+3|L'approche hybride permet de rassurer la gouvernance tout en restant souple.|A hybrid approach reassures governance while keeping us flexible.
+3|On applique l'agile là où le besoin est incertain, et le cycle en V là où il est stable.|We use agile where the requirements are uncertain and waterfall where they're stable.
+3|L'infrastructure suit un plan classique, l'application est développée en itérations.|Infrastructure follows a traditional plan, while the application is built iteratively.
+3|Les spécifications ont été écrites il y a deux ans et ne reflètent plus le besoin.|The specs were written two years ago and no longer reflect the need.
+3|Plutôt que de tout spécifier en amont, je propose de spécifier au fil des itérations.|Rather than specifying everything upfront, I suggest we specify as we go, iteration by iteration.
+3|Le contrat au forfait rend difficile tout changement de périmètre.|The fixed-price contract makes any change in scope difficult.
+3|Il faudrait un contrat qui permette de travailler de façon itérative.|We need a contract that allows us to work iteratively.
+3|Les jalons de gouvernance doivent porter sur la valeur livrée, pas sur les documents produits.|Governance gates should focus on value delivered, not on documents produced.
+3|On a passé six mois à écrire des spécifications que personne n'a lues en entier.|We spent six months writing specs that nobody read all the way through.
+3|La validation formelle protège le projet, mais elle ne garantit pas que le besoin est bien compris.|Formal sign-off protects the project, but it doesn't guarantee the need is understood.
+3|Je recommande une phase de cadrage courte pour valider l'idée avant d'engager le budget complet.|I recommend a short discovery phase to test the idea before committing the full budget.
+3|Passer d'un modèle en V à l'agile demande un vrai changement culturel, pas seulement de méthode.|Moving from waterfall to agile takes real cultural change, not just a new method.
+3|La recette en fin de projet concentre tous les risques sur les dernières semaines.|Leaving acceptance testing to the end piles all the risk into the last few weeks.
+3|En livrant tôt une première version, on réduit le risque global du projet.|Delivering an early first version reduces the overall project risk.
+3|Le point de passage ne doit pas devenir une formalité administrative.|The stage gate shouldn't become a box-ticking exercise.
+3|On garde un plan directeur pour la gouvernance et un backlog vivant pour l'équipe.|We keep a master plan for governance and a living backlog for the team.
+3|Le document de conception sera mis à jour au fil de l'eau, pas figé.|The design document will be updated as we go rather than frozen.
+3|Je propose de réduire le nombre de livrables documentaires au strict nécessaire.|I suggest we cut the documentation deliverables down to what's genuinely needed.

@@ -1,0 +1,87 @@
+# Achats & fournisseurs
+1|Qui est notre fournisseur ?|Who's our vendor?
+1|Le fournisseur est en retard.|The vendor is running late.
+1|Le fournisseur a livré hier.|The vendor delivered yesterday.
+1|J'ai une réunion avec le fournisseur.|I've got a meeting with the vendor.
+1|Le contrat est signé.|The contract has been signed.
+1|Le contrat n'est pas encore signé.|The contract hasn't been signed yet.
+1|Le contrat se termine en juin.|The contract ends in June.
+1|Quel est le prix ?|What's the price?
+1|Pouvez-vous nous envoyer un devis ?|Could you send us a quote?
+1|Nous avons reçu trois devis.|We've received three quotes.
+1|Le devis est trop élevé.|The quote is too high.
+1|Nous avons choisi ce fournisseur.|We've chosen this supplier.
+1|Le fournisseur ne répond pas.|The vendor isn't responding.
+1|Qui est notre interlocuteur chez vous ?|Who's our contact on your side?
+1|Le consultant commence lundi.|The consultant starts on Monday.
+1|Le contrat du prestataire est renouvelé.|The contractor's contract has been renewed.
+2|Nous lançons un appel d'offres.|We're going out to tender.|"Go to tender" / "go to market" = lancer un appel d'offres.
+2|L'appel d'offres est publié sur AusTender.|The tender is published on AusTender.|AusTender (AU) et GETS (NZ) sont les plateformes officielles d'appels d'offres.
+2|La date limite de réponse est le 12 mai.|Responses close on 12 May.
+2|Nous avons reçu huit réponses.|We've received eight responses.
+2|L'évaluation des offres dure trois semaines.|The evaluation will take three weeks.
+2|Le comité d'évaluation se réunit demain.|The evaluation panel meets tomorrow.
+2|Chaque membre du comité doit signer une déclaration de confidentialité.|Each panel member has to sign a confidentiality declaration.
+2|On évalue les offres selon des critères pondérés.|We assess the bids against weighted criteria.
+2|Le prix compte pour trente pour cent de la note.|Price makes up thirty percent of the score.
+2|Le fournisseur retenu sera notifié la semaine prochaine.|The preferred supplier will be notified next week.
+2|On ne peut pas parler aux candidats pendant la consultation.|We can't talk to the bidders during the tender process.
+2|Toutes les questions doivent passer par la plateforme officielle.|All questions have to go through the official portal.
+2|On passe par un accord-cadre existant.|We're using an existing panel arrangement.|"Panel" = liste de fournisseurs pré-qualifiés, très utilisé en AU/NZ.
+2|Le fournisseur est sur le panel du gouvernement.|The vendor is on the government panel.
+2|On a besoin de trois devis pour ce montant.|We need three quotes for this amount.
+2|Au-delà de ce seuil, une procédure formelle est obligatoire.|Above this threshold, a formal process is mandatory.
+2|Le service achats doit valider la procédure.|Procurement needs to approve the approach.
+2|Le contrat prévoit des niveaux de service.|The contract includes service levels.
+2|Vous ne respectez pas les niveaux de service.|You're not meeting the service levels.
+2|J'ai besoin d'un engagement ferme sur une date.|I need a firm commitment on a date.
+2|C'est la troisième fois que ça arrive.|This is the third time this has happened.
+2|Sinon, nous devrons appliquer les pénalités.|Otherwise, we'll have to apply the penalties.
+2|Pouvez-vous nous envoyer un plan d'action d'ici vendredi ?|Can you send us an action plan by Friday?
+2|Je vais devoir escalader.|I'll have to escalate this.
+2|Le contrat est au forfait.|It's a fixed-price contract.
+2|Le contrat est en régie.|It's a time-and-materials contract.
+2|Le contrat prévoit une période de garantie de trois mois.|The contract includes a three-month warranty period.
+2|Les livrables doivent être validés avant paiement.|The deliverables have to be accepted before payment.
+2|On fait un point contractuel tous les mois.|We have a monthly contract review.
+2|Le gestionnaire de contrat suit la performance du fournisseur.|The contract manager monitors the vendor's performance.
+2|Le fournisseur sous-traite une partie du travail.|The vendor is subcontracting part of the work.
+2|La sous-traitance doit être approuvée par nous.|Any subcontracting has to be approved by us.
+2|Le fournisseur a changé de chef de projet sans nous prévenir.|The vendor changed project manager without telling us.
+2|On a besoin d'un avenant au contrat.|We need a contract variation.|"Variation" = avenant en AU/NZ.
+2|L'avenant doit être signé avant de commencer le travail.|The variation has to be signed before any work starts.
+2|Les droits de propriété intellectuelle nous reviennent.|We own the intellectual property.
+2|Le code source doit nous être remis.|The source code has to be handed over to us.
+2|Nous voulons éviter la dépendance à un seul fournisseur.|We want to avoid vendor lock-in.
+2|Le contrat se renouvelle automatiquement.|The contract renews automatically.
+2|On peut résilier avec un préavis de trois mois.|We can terminate with three months' notice.
+2|Le fournisseur demande une hausse de prix de huit pour cent.|The vendor is asking for an eight percent price increase.
+2|Ce n'est pas ce qui était prévu dans le contrat.|That's not what was agreed in the contract.
+2|Pouvez-vous nous montrer où c'est écrit dans le contrat ?|Can you show us where that's in the contract?
+2|On a demandé une démonstration du produit.|We've asked for a product demo.
+2|On a contacté des références client.|We've checked the vendor's references.
+3|Nous apprécions la relation, mais la performance actuelle n'est pas acceptable.|We value the relationship, but the current performance isn't acceptable.
+3|Je préfère régler ce point entre nous avant d'en arriver à des mesures contractuelles.|I'd rather sort this out between us before it comes to contractual measures.
+3|Je comprends vos contraintes, mais notre engagement envers le ministre ne change pas.|I understand your constraints, but our commitment to the Minister hasn't changed.
+3|Ce qui m'inquiète le plus, ce n'est pas le retard, c'est le manque de transparence.|What worries me most isn't the delay, it's the lack of transparency.
+3|Nous avons besoin d'être informés dès qu'un risque apparaît, pas au moment où il se concrétise.|We need to hear about risks as soon as they come up, not when they've already happened.
+3|Je vous propose un point hebdomadaire jusqu'au retour à la normale.|I suggest we meet weekly until things are back on track.
+3|Si la situation ne s'améliore pas d'ici fin du mois, nous devrons revoir le contrat.|If things haven't improved by the end of the month, we'll need to review the contract.
+3|Cette demande sort du cadre du contrat et fera l'objet d'un avenant chiffré.|This request is outside the contract and will need a costed variation.
+3|Nous ne pouvons pas accepter un livrable qui ne respecte pas les critères convenus.|We can't accept a deliverable that doesn't meet the agreed criteria.
+3|La procédure d'achat doit être irréprochable, sinon elle sera contestée.|The procurement process has to be watertight, or it'll be challenged.
+3|Un candidat non retenu peut demander un débriefing.|An unsuccessful bidder can ask for a debrief.
+3|Nous devons pouvoir justifier notre choix si la décision est contestée.|We need to be able to justify our choice if the decision is challenged.
+3|Nous ne pouvons pas accepter d'invitation de la part d'un candidat pendant la consultation.|We can't accept any hospitality from a bidder during the tender.
+3|Le meilleur prix n'est pas forcément la meilleure valeur pour l'argent public.|The lowest price isn't necessarily the best value for money.
+3|Nous privilégions les fournisseurs locaux quand c'est possible.|We give preference to local suppliers where we can.
+3|La politique d'achat impose un pourcentage minimal de fournisseurs autochtones.|The procurement policy sets a minimum target for Indigenous suppliers.|AU : "Indigenous Procurement Policy". NZ : objectifs pour les entreprises māori.
+3|Le prestataire doit transférer ses compétences à nos équipes avant la fin du contrat.|The vendor has to transfer knowledge to our team before the contract ends.
+3|Je ne veux pas que le projet dépende entièrement de consultants externes.|I don't want the project to rely entirely on external consultants.
+3|Le fournisseur a tendance à promettre beaucoup en phase commerciale et à livrer moins.|The vendor tends to overpromise during the sales process and underdeliver.
+3|Nous allons nous en tenir strictement à ce qui est écrit dans le contrat.|We're going to stick strictly to what's written in the contract.
+3|Je vous propose de chercher une solution qui préserve les intérêts des deux parties.|Let's look for a solution that works for both sides.
+3|Nous pourrions accepter un décalage si vous prenez en charge les coûts supplémentaires.|We could accept a delay if you cover the additional costs.
+3|Votre équipe fait du bon travail, le problème se situe au niveau de l'organisation.|Your team's doing good work. The problem is at an organisational level.
+3|Je vous demande de nous confirmer ces engagements par écrit.|I'd ask you to confirm these commitments in writing.
+3|La sortie du contrat doit être préparée dès maintenant, même si on ne l'utilise pas.|We need to plan our exit strategy now, even if we never use it.

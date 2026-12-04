@@ -1,0 +1,121 @@
+## Préparer une note pour le ministre|2|Jane, directrice de cabinet adjointe. Pressée.
+The Minister's doing a press conference tomorrow. Is the new portal still launching on the first of July?|Dis que oui, la date est maintenue.|Yes, the date is still on track.
+Any risks I should know about?|Il reste un risque sur les tests de sécurité, résultats vendredi.|There's one remaining risk around security testing. We'll have the results on Friday.
+What if they're bad?|On pourrait décaler de deux semaines.|We may need to push it back by two weeks.
+Then I don't want the Minister to commit to a date.|Propose de dire "début juillet" plutôt qu'une date précise.|Then I suggest the Minister says early July rather than a specific date.
+Good. Can you send me two lines by five?|Accepte et confirme 17 h.|Sure, I'll send you two lines by five.
+
+## Atelier de priorisation|2|Tu animes un atelier avec trois directeurs métier.
+We all think our requests are the top priority.|Explique que vous n'avez la capacité que pour cinq demandes ce trimestre.|I understand. But we only have capacity for five requests this quarter.
+So how do we choose?|Propose de noter chaque demande sur la valeur pour les usagers et le coût.|Let's score each request on value for customers and on cost.
+Who does the scoring?|Vous le faites ensemble, maintenant.|We'll do it together, right now.
+And if we still disagree?|Le sponsor tranchera.|Then the sponsor will make the final call.
+
+## Entretien d'embauche|2|Rachel, recruteuse dans une agence fédérale australienne.
+Tell me a bit about yourself.|Tu es chef de projet IT depuis dix ans, surtout dans le secteur public.|I've been an IT project manager for ten years, mostly in the public sector.
+What kind of projects?|Des projets de dématérialisation de services publics.|Mainly projects taking public services online.
+Have you worked in agile?|Oui, en agile et en cycle en V, souvent en hybride.|Yes, both agile and waterfall, and often a hybrid of the two.
+Why do you want to work in Australia?|Tu veux travailler dans un contexte international et tu admires l'approche numérique australienne.|I want to work in an international setting, and I really admire the Australian approach to digital government.
+Your English is good. Is it your first language?|Non, ta langue maternelle est le français, et tu progresses vite.|No, my first language is French, but I'm improving quickly.
+
+## Négocier une date avec le métier|2|Sophie, directrice métier, veut la mise en production en mars.
+We need this live by March. No later.|Demande pourquoi mars est si important.|Can you help me understand why March is so important?
+New legislation starts on the first of April.|Explique que mars est possible, mais avec un périmètre réduit.|March is possible, but only with a reduced scope.
+What would we lose?|Les rapports et l'export de données arriveraient en mai.|Reporting and data export would come in May.
+Can my team live without them for six weeks?|Propose de vérifier ensemble avec ses chefs d'équipe.|Let's check that with your team leaders together.
+
+## Gérer un conflit dans l'équipe|3|Julia, développeuse, en tête-à-tête.
+I can't work with Dan anymore. He rewrites my code without telling me.|Remercie-la de t'en parler et demande depuis quand ça dure.|Thanks for telling me. How long has this been going on?
+About a month. It's really frustrating.|Dis que tu comprends et que ce n'est pas acceptable.|I understand, and that's not okay.
+Are you going to talk to him?|Oui, mais tu veux d'abord entendre son point de vue.|Yes, but I want to hear his side first.
+Fine. But something needs to change.|Propose ensuite une réunion à trois pour fixer des règles de revue de code.|Agreed. Then I'd like the three of us to sit down and agree on some code review rules.
+
+## Défendre une recommandation au comité|3|Le comité doute de ta recommandation de décaler.
+Why should we delay? The vendor says they're ready.|Les tests montrent encore deux anomalies critiques sur la paie.|Testing still shows two critical defects in payroll.
+Surely they can be fixed after go-live?|Si la paie est fausse, trois mille agents seront mal payés.|If payroll is wrong, three thousand staff will be paid incorrectly.
+That would be a disaster.|Une semaine de décalage coûte moins cher qu'un incident de paie.|Exactly. A one-week delay costs far less than a payroll incident.
+What do you need from us?|Une décision aujourd'hui, pour prévenir les équipes à temps.|A decision today, so we can let the teams know in time.
+
+## Annoncer une réorganisation|3|Tu annonces à ton équipe que deux projets sont fusionnés.
+So what's this meeting about?|Tu as une nouvelle importante : deux projets sont fusionnés.|I've got some important news. Our two projects are being merged.
+Does that mean job cuts?|Non, personne ne perd son poste.|No. Nobody's losing their job.
+Then what changes for us?|Certains rôles vont évoluer, tu verras chacun individuellement cette semaine.|Some roles will change, and I'll meet with each of you individually this week.
+Why weren't we consulted?|Reconnais que la décision a été prise rapidement, et que tu comprends la frustration.|You're right. The decision was made quickly, and I understand the frustration.
+
+## Incident majeur|3|Le directeur des SI t'appelle à 7 h du matin.
+The online service is down. What's going on?|L'incident a commencé à 5 h, après une mise à jour.|It started at five, after an overnight update.
+How many people are affected?|Tous les usagers en ligne, environ deux mille depuis 5 h.|All online customers. About two thousand since five.
+When will it be back?|On revient à la version précédente, rétablissement estimé à 8 h 30.|We're rolling back to the previous version. We expect it to be back by eight thirty.
+Has the Minister's office been told?|Pas encore. Tu proposes de les prévenir maintenant avec un message factuel.|Not yet. I suggest we brief them now with a short, factual update.
+
+## Refuser une demande du cabinet|3|Un conseiller du ministre veut une fonctionnalité en deux semaines.
+The Minister wants the new eligibility checker live in two weeks.|Explique que c'est techniquement possible, mais pas en toute sécurité.|It's technically possible, but not safely.
+What do you mean, not safely?|Sans tests, des usagers pourraient recevoir une réponse fausse sur leurs droits.|Without proper testing, people could get the wrong answer about their entitlements.
+That would be bad press.|Propose un lancement en six semaines, avec une version test pour un petit groupe en quatre.|We could launch in six weeks, with a trial for a small group in four.
+I'll have to take that back to the Minister.|Propose une note d'une page avec les deux options.|Of course. I'll send you a one-page note with both options.
+
+## Négocier un avenant|3|Tom, fournisseur, réclame un avenant de 90 000 dollars.
+The extra integration work is outside the contract. We need a variation of ninety thousand.|Tu reconnais que ce travail n'était pas prévu, mais le montant te paraît élevé.|I accept this work wasn't in the original scope, but the amount seems high.
+It's based on our standard day rates.|Demande le détail des jours par profil.|Could you send us a breakdown of the days by role?
+We can do that.|Rappelle qu'une partie du retard vient de leur côté.|We also need to factor in that some of the delay was on your side.
+That's debatable.|Propose de chercher un compromis après avoir vu le détail.|Let's look at the breakdown first and then find a middle ground.
+
+## Passation avant congés|2|Sarah te remplace pendant trois semaines.
+So what do I need to know while you're away?|Le point clé : le comité du 14, la note est presque finie.|The main thing is the steering committee on the fourteenth. The paper's nearly done.
+Anything sensitive?|Le directeur métier est tendu sur le planning, il faut le rassurer sans s'engager.|The business director is touchy about the schedule. Reassure him, but don't commit to anything.
+Who do I call if something goes wrong?|Tom pour la technique, et le sponsor pour les décisions.|Call Tom for anything technical, and the sponsor for decisions.
+Will you check your emails?|Non, mais tu restes joignable par téléphone en cas d'urgence.|No, but you can call me if it's really urgent.
+
+## Démo de fin de sprint|2|Tu présentes le sprint aux utilisateurs clés.
+Okay, what have you got for us today?|Trois nouvelles fonctionnalités, dont la recherche par numéro de dossier.|We've got three new features, including search by case number.
+Can you show us the search?|Oui, tu partages ton écran.|Sure, let me share my screen.
+That's much quicker than before.|Demande s'il manque quelque chose pour leur travail quotidien.|Great. Is there anything missing for your day-to-day work?
+It would be good to search by name too.|Dis que tu l'ajoutes au backlog et que le PO décidera de la priorité.|Good idea. I'll add it to the backlog, and the product owner will prioritise it.
+
+## Revue Gateway|3|Un évaluateur indépendant t'interroge.
+How confident are you that the project will deliver the expected benefits?|Raisonnablement confiant pour les gains de temps, moins pour les économies.|I'm reasonably confident on the time savings, less so on the cost savings.
+Why less confident on the savings?|Elles supposent qu'on éteigne l'ancien système, ce qui n'est pas encore planifié.|They depend on switching off the old system, and that isn't scheduled yet.
+Who owns that decision?|Le directeur métier, et tu as déjà soulevé le sujet en comité.|The business director. I've already raised it at the steering committee.
+What would you recommend?|Fixer une date de décommissionnement dans le plan dès maintenant.|I'd recommend locking a decommissioning date into the plan now.
+
+## Appel avec une équipe en Nouvelle-Zélande|2|Aroha, cheffe de projet à Wellington.
+Kia ora, Paul. Can you hear me okay?|Salue-la et confirme que tu l'entends bien.|Kia ora, Aroha. Yes, I can hear you fine.
+Great. We're two hours ahead, so I'll keep this quick.|Dis que tu as deux points : les interfaces et le planning de tests.|Thanks. I've got two things: the interfaces and the test schedule.
+Go ahead.|Demande si son équipe peut livrer les fichiers de test d'ici le 10.|Can your team deliver the test files by the tenth?
+The tenth is tight. The fifteenth is more realistic.|Accepte le 15, et demande une confirmation écrite.|The fifteenth works. Could you confirm that by email?
+
+## Donner un feedback difficile|3|Mark, chef de projet junior, a présenté des chiffres faux au comité.
+You wanted to see me?|Tu veux parler de la présentation d'hier.|Yes, I wanted to talk about yesterday's presentation.
+Did something go wrong?|Les chiffres du budget étaient faux, et le comité l'a remarqué.|The budget figures were wrong, and the committee noticed.
+Oh no. I didn't check them properly.|Dis que l'erreur arrive, mais que l'impact sur la crédibilité est réel.|Mistakes happen, but it does affect our credibility.
+What should I do?|Propose qu'il envoie un correctif au comité aujourd'hui, et que vous mettiez en place une relecture.|Send a correction to the committee today, and from now on we'll double-check the numbers together.
+
+## Consultation d'une communauté|3|Une réunion avec des représentants d'une communauté aborigène.
+Why should we trust this new system?|Tu comprends la méfiance, et tu es là pour écouter avant de présenter.|I understand why you might not, and I'm here to listen before I present anything.
+Last time, nobody asked us anything.|Reconnais que ce n'était pas acceptable.|That wasn't good enough, and I'm sorry.
+What will be different this time?|Vous voulez concevoir le service avec eux, pas pour eux.|This time we want to design the service with you, not for you.
+How?|Propose des ateliers dans la communauté, au moment qui leur convient.|We'd like to run workshops here in the community, at times that suit you.
+
+## Recrutement d'un prestataire|2|Tu fais passer un entretien à un consultant.
+Thanks for having me. I've read the brief.|Demande-lui de décrire un projet similaire.|Thanks for coming in. Could you tell us about a similar project you've worked on?
+I led a data migration for a state agency last year.|Demande quelle a été la principale difficulté.|What was the biggest challenge?
+Data quality. We had to clean a million records.|Demande comment il a géré le métier pendant le nettoyage.|How did you work with the business during the clean-up?
+We set up weekly sessions with data owners to make decisions quickly.|Remercie-le et explique la suite du processus.|Thanks. We'll be making a decision by the end of next week.
+
+## Réunion de lancement en anglais pour la première fois|1|Tu ouvres ta première réunion en anglais.
+(Silence. Everyone is waiting for you.)|Salue tout le monde et remercie-les d'être là.|Hi everyone, thanks for coming.
+(Nods.)|Présente-toi : chef de projet, et l'anglais n'est pas ta langue maternelle.|I'm Paul, the project manager. English isn't my first language, so thanks for your patience.
+No problem at all. Your English is fine.|Présente l'ordre du jour : trois points.|Thanks. We've got three items on the agenda today.
+Sounds good.|Commence par le premier point : le planning.|Let's start with the first item: the schedule.
+
+## Comité d'architecture|3|Ben, architecte en chef, conteste le choix d'une solution SaaS.
+Why SaaS? We've always built these systems in-house.|Le SaaS réduit la maintenance et les délais de livraison.|SaaS reduces maintenance and gets us to market faster.
+But we lose control over the data.|Les données restent hébergées en Australie et le contrat garantit leur restitution.|The data stays hosted in Australia, and the contract guarantees we can get it back.
+What about customisation?|Vous configurez sans personnaliser, pour pouvoir suivre les mises à jour.|We'll configure it rather than customise it, so we can keep up with upgrades.
+And if the vendor goes under?|Il y a un plan de sortie et une clause d'entiercement.|We've got an exit plan and a source code escrow clause.
+
+## Fin de semaine avec le sponsor|1|Richard, sponsor, le vendredi après-midi.
+How did the week go?|Plutôt bien. Vous avez livré le premier lot.|Pretty well, thanks. We delivered the first release.
+Great news. Any issues?|Un petit problème de connexion, déjà corrigé.|Just a small login issue, and it's already fixed.
+Anything you need from me?|Une réponse sur le budget de formation d'ici mercredi.|Yes, an answer on the training budget by Wednesday.
+I'll look at it on Monday. Have a good weekend.|Remercie-le et souhaite-lui un bon week-end.|Thanks, Richard. You too, have a good one.
